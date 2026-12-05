@@ -1563,13 +1563,12 @@
   .big-val{font-weight:700;font-size:var(--fs-body);min-width:64px;text-align:right;}
 
   .app.wide{max-width:none;}
-  body.ins-open .bottom-nav{display:none !important;}
   .app.wide .ins-legend{margin-bottom:24px;}
-  body.ins-open .ins-wrap{max-height:calc(100vh - 230px);max-height:calc(100dvh - 230px);}
+  body.ins-open .ins-wrap{max-height:calc(100vh - 300px);max-height:calc(100dvh - 300px);}
   #insights-screen{padding-left:12px;padding-right:12px;}
   @media (max-width:600px){
     #insights-screen .ins-title{display:none;}
-    body.ins-open .ins-wrap{max-height:calc(100vh - 290px);max-height:calc(100dvh - 290px);}
+    body.ins-open .ins-wrap{max-height:calc(100vh - 360px);max-height:calc(100dvh - 360px);}
   }
   .ins-lists{gap:6px;flex-wrap:wrap;}
   .ins-lists .subtab-btn{padding:7px 10px;font-size:12px;white-space:nowrap;}
@@ -1705,6 +1704,15 @@ button.primary,.secondary-btn,.quiz-intro-btn{min-height:var(--tap);padding:12px
 #big-sectors select{font-size:var(--fs-body);min-height:var(--tap);}
 #scenario-info-toggle{margin-top:var(--sp-2) !important;}
 #playdata-screen .whatif-card{margin-bottom:0;}
+#welcome-continue-btn{margin-top:32px;}
+
+/* Play: quieter */
+.trade-result-highlight{background:none;border:0;padding:0;margin-top:var(--sp-2);text-align:center;}
+.trade-result-highlight.neg{background:none;border:0;}
+#examples-info-toggle,#scenario-info-toggle{background:none !important;border:0 !important;min-height:var(--tap);width:auto;display:block;margin:var(--sp-1) auto 0;padding:8px 12px;color:var(--ink-soft);font-size:var(--fs-small);font-weight:600;text-decoration:underline;border-radius:8px;}
+.big-sub{display:none;}
+#playdata-screen .play-more summary{font-size:var(--fs-small);}
+.trade-result-highlight .trade-result-desc,.whatif-compare-line{text-align:center;}
 /* 8. calmer text */
 p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.trade-result-desc,.whatif-compare-line{text-align:left;}
 .cross-link-note p,.trade-result-desc,.ins-asof,.big-sub,.progress-sub{font-size:var(--fs-small);}

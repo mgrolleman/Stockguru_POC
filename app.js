@@ -2084,7 +2084,7 @@
   }
 
   function buildChartSVG(data, lineColor, fillColor, heightOverride){
-    var w = 460, h = heightOverride || 210, padL = 46, padR = 8, padT = 14, padB = 40;
+    var w = 460, h = heightOverride || 210, padL = 46, padR = 8, padT = 14, padB = 28;
     var values = data.map(function(d){ return d.value; });
     var min = Math.min.apply(null, values);
     var max = Math.max.apply(null, values);
@@ -2100,16 +2100,8 @@
     var segs = yearSegments(data);
     var yearLabels = segs.map(function(seg){
       var mid = (seg.first + seg.last) / 2;
-      var startVal = data[seg.first].value;
-      var endVal = data[seg.last].value;
-      var pct = ((endVal/startVal) - 1) * 100;
-      var sign = pct >= 0 ? '+' : '';
-      var color = pct >= 0 ? '#1F7A5C' : '#B5473B';
       var x = px(mid);
-      return (
-        '<text x="'+x+'" y="'+(h-20)+'" font-size="10" fill="#4B564E" font-family="IBM Plex Sans, sans-serif" text-anchor="middle">'+seg.year+'</text>' +
-        '<text x="'+x+'" y="'+(h-6)+'" font-size="9.5" font-weight="600" fill="'+color+'" font-family="IBM Plex Mono, monospace" text-anchor="middle">'+sign+pct.toFixed(1)+'%</text>'
-      );
+      return '<text x="'+x+'" y="'+(h-6)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Sans, sans-serif" text-anchor="middle">'+seg.year+'</text>';
     }).join('');
 
     return (
@@ -2117,15 +2109,15 @@
       '<line x1="'+padL+'" y1="'+(padT+plotH)+'" x2="'+(w-padR)+'" y2="'+(padT+plotH)+'" stroke="#C7CCC2" stroke-width="1"/>' +
       '<polygon points="'+areaPoints+'" fill="'+fillColor+'" opacity="0.7"/>' +
       '<polyline points="'+linePoints+'" fill="none" stroke="'+lineColor+'" stroke-width="2"/>' +
-      '<text x="'+padL+'" y="'+(padT+7)+'" font-size="10" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+Math.round(max).toLocaleString()+'</text>' +
-      '<text x="'+padL+'" y="'+(padT+plotH-2)+'" font-size="10" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+Math.round(min).toLocaleString()+'</text>' +
+      '<text x="'+padL+'" y="'+(padT+10)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+Math.round(max).toLocaleString()+'</text>' +
+      '<text x="'+padL+'" y="'+(padT+plotH-2)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+Math.round(min).toLocaleString()+'</text>' +
       yearLabels +
       '</svg>'
     );
   }
 
   function buildComparisonChartSVG(dataA, colorA, dataB, colorB, heightOverride){
-    var w = 460, h = heightOverride || 210, padL = 46, padR = 8, padT = 14, padB = 40;
+    var w = 460, h = heightOverride || 210, padL = 46, padR = 8, padT = 14, padB = 28;
     var allValues = dataA.map(function(d){ return d.value; }).concat(dataB.map(function(d){ return d.value; }));
     var min = Math.min.apply(null, allValues);
     var max = Math.max.apply(null, allValues);
@@ -2148,10 +2140,10 @@
       '<line x1="'+padL+'" y1="'+(padT+plotH)+'" x2="'+(w-padR)+'" y2="'+(padT+plotH)+'" stroke="#C7CCC2" stroke-width="1"/>' +
       '<polyline points="'+lineB+'" fill="none" stroke="'+colorB+'" stroke-width="2"/>' +
       '<polyline points="'+lineA+'" fill="none" stroke="'+colorA+'" stroke-width="2"/>' +
-      '<text x="'+padL+'" y="'+(padT+7)+'" font-size="10" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+Math.round(max).toLocaleString()+'</text>' +
-      '<text x="'+padL+'" y="'+(padT+plotH-2)+'" font-size="10" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+Math.round(min).toLocaleString()+'</text>' +
-      '<text x="'+padL+'" y="'+(h-4)+'" font-size="10" fill="#4B564E" font-family="IBM Plex Sans, sans-serif">'+dataA[0].label+'</text>' +
-      '<text x="'+(w-padR)+'" y="'+(h-4)+'" font-size="10" fill="#4B564E" font-family="IBM Plex Sans, sans-serif" text-anchor="end">'+dataA[dataA.length-1].label+'</text>' +
+      '<text x="'+padL+'" y="'+(padT+10)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+Math.round(max).toLocaleString()+'</text>' +
+      '<text x="'+padL+'" y="'+(padT+plotH-2)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+Math.round(min).toLocaleString()+'</text>' +
+      '<text x="'+padL+'" y="'+(h-6)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Sans, sans-serif">'+dataA[0].label+'</text>' +
+      '<text x="'+(w-padR)+'" y="'+(h-6)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Sans, sans-serif" text-anchor="end">'+dataA[dataA.length-1].label+'</text>' +
       '</svg>'
     );
   }
@@ -2162,7 +2154,7 @@
     var svg = container.querySelector('svg');
     if(!svg) return;
 
-    var w = 460, h = 210, padL = 46, padR = 8, padT = 14, padB = 40;
+    var w = 460, h = 210, padL = 46, padR = 8, padT = 14, padB = 28;
     var viewBoxAttr = svg.getAttribute && svg.getAttribute('viewBox');
     if(viewBoxAttr){
       var vbParts = viewBoxAttr.split(' ');
@@ -2259,6 +2251,8 @@
     if(!el || el.dataset.rendered) return;
     el.innerHTML = buildChartSVG(data, lineColor, fillColor);
     el.dataset.rendered = '1';
+    var cardTitle = el.parentNode && el.parentNode.querySelector('.spx-chart-title');
+    if(cardTitle && data.length){ cardTitle.textContent = cardTitle.textContent + ' \u00b7 ' + data[0].label + ' \u2013 ' + data[data.length-1].label; }
     attachChartInteraction(containerId, function(){ return data; }, lineColor);
   }
 
