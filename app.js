@@ -1148,6 +1148,8 @@
       'playdata.sellLabel': 'Sold in',
       'playdata.tradeInvalidRange': 'The sell month must be the same as or after the buy month.',
       'playdata.showExplanation': 'Show explanation',
+      'playdata.more': 'More',
+      'playdata.customize': 'Customize',
       'playdata.hideExplanation': 'Hide explanation',
       'playdata.showIntroduction': 'Show introduction',
       'playdata.hideIntroduction': 'Hide introduction',
@@ -1218,7 +1220,7 @@
       'progress.levelIntermediate': 'Intermediate',
       'progress.levelAdvanced': 'Advanced',
       'guide.shortlist': 'Investment shortlist',
-      'insights.hint': 'Swipe sideways to see more companies. Tap a row name to sort.',
+      'insights.hint': 'Tap a row name to sort.',
       'guide.endText': 'Apply your knowledge and prepare for investing by further reviewing your shortlist.',
       'guide.showDetails': 'Show details',
       'guide.hideDetails': 'Hide details',
@@ -1233,7 +1235,7 @@
       'guide.tabTable': "All stocks table",
       'insights.back': "← Guide",
       'insights.title': "All stocks table",
-      'insights.asof': "Data as of {date} · filled in for {m} of {n} companies",
+      'insights.asof': "Refresh date: {date}",
       'insights.sortWeek': "Biggest weekly change",
       'insights.sortName': "A–Z",
       'insights.favOnly': "★ Favorites only",
@@ -1445,6 +1447,8 @@
       'playdata.sellLabel': 'Verkocht in',
       'playdata.tradeInvalidRange': 'De verkoopmaand moet gelijk aan of na de koopmaand liggen.',
       'playdata.showExplanation': 'Toon uitleg',
+      'playdata.more': 'Meer',
+      'playdata.customize': 'Aanpassen',
       'playdata.hideExplanation': 'Verberg uitleg',
       'playdata.showIntroduction': 'Toon introductie',
       'playdata.hideIntroduction': 'Verberg introductie',
@@ -1515,7 +1519,7 @@
       'progress.levelIntermediate': 'Intermediate',
       'progress.levelAdvanced': 'Advanced',
       'guide.shortlist': 'Beleggingsshortlist',
-      'insights.hint': 'Veeg opzij voor meer bedrijven. Tik op een rijnaam om te sorteren.',
+      'insights.hint': 'Tik op een rijnaam om te sorteren.',
       'guide.endText': 'Pas je kennis toe en bereid je voor op beleggen door je shortlist verder te bekijken.',
       'guide.showDetails': 'Toon details',
       'guide.hideDetails': 'Verberg details',
@@ -1530,7 +1534,7 @@
       'guide.tabTable': "Alle aandelen-tabel",
       'insights.back': "← Guide",
       'insights.title': "Alle aandelen-tabel",
-      'insights.asof': "Data per {date} · ingevuld voor {m} van {n} bedrijven",
+      'insights.asof': "Verversdatum: {date}",
       'insights.sortWeek': "Grootste weekverandering",
       'insights.sortName': "A–Z",
       'insights.favOnly': "★ Alleen favorieten",
@@ -2479,6 +2483,22 @@
     if(btn) btn.addEventListener('click', function(){ switchPlaydataSubtab('scenario'); });
   });
 
+  var playPills = document.getElementById('play-chart-pills');
+  if(playPills) playPills.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-card]') : null;
+    if(!b) return;
+    var k = b.getAttribute('data-card');
+    [].forEach.call(playPills.querySelectorAll('[data-card]'), function(x){ x.classList.toggle('active', x === b); });
+    [].forEach.call(document.querySelectorAll('.play-card'), function(c){ c.classList.toggle('hidden', c.id !== 'play-card-' + k); });
+  });
+  var customBtn = document.getElementById('whatif-custom-toggle');
+  if(customBtn) customBtn.addEventListener('click', function(){
+    var box = document.getElementById('whatif-custom');
+    if(!box) return;
+    var open = box.classList.toggle('hidden') === false;
+    customBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
   var bigTabBtn = document.getElementById('subtab-biggest');
   if(bigTabBtn) bigTabBtn.addEventListener('click', function(){ switchPlaydataSubtab('biggest'); });
 
@@ -3255,6 +3275,7 @@
     var pc = function(v, fn){ return v === null ? insNa() : insPill(insSigned(v), fn(v)); };
     // one entry per metric: each metric is a ROW, each company a COLUMN
     var METRICS = [
+      ['ins-th-app','apprank','eq',null,function(r){ return r.app ? insPill(r.app, insAppCls(r.app)) : insNa(); }],
       ['ins-th-price','price',null,null,function(r){ return money(r.price); }],
       ['ins-th-max1','max1',null,null,function(r){ return money(r.max1); }],
       ['ins-th-max3','max3',null,null,function(r){ return money(r.max3); }],
@@ -3270,7 +3291,6 @@
       ['ins-th-om','om','eq',null,function(r){ return mCell(r.s.om); }],
       ['ins-th-eps','eps','eq',null,function(r){ return r.eps === null ? insNa() : insFmtEur(r.eps); }],
       ['ins-th-rating','rating','eq',null,function(r){ return r.s.r || insNa(); }],
-      ['ins-th-app','apprank','eq',null,function(r){ return r.app ? insPill(r.app, insAppCls(r.app)) : insNa(); }],
       ['ins-th-outlook','outlook','eq','ins-comment',function(r){ return (state.lang === 'nl' ? r.s.cn : r.s.c) || insNa(); }],
       ['ins-th-acc','accr','etf',null,function(r){ var s = r.s; return s.acc ? insPill(t('insights.acc.' + s.acc), s.acc === 'Acc' ? 'good' : (s.acc === 'Dist' ? 'warn' : 'neu')) : insNa(); }],
       ['ins-th-r1','r1','etf',null,function(r){ return pc(r.r1, insRetCls); }],
@@ -3306,6 +3326,8 @@
       });
       body.appendChild(tr);
     });
+    var lg = document.getElementById('ins-legend'), lgb = document.getElementById('ins-legend-toggle');
+    if(lg && lgb) lgb.textContent = t(lg.classList.contains('hidden') ? 'playdata.showExplanation' : 'playdata.hideExplanation');
     var empty = document.getElementById('ins-empty');
     if(empty) empty.classList.toggle('hidden', rows.length > 0 || !insFavOnly);
     ['sp100','sp500','eurostoxx50','etf'].forEach(function(k){ var lb = document.getElementById('ins-list-' + k); if(lb) lb.classList.toggle('active', insList === k); });
@@ -3334,6 +3356,11 @@
       on('ins-list-' + k, function(){ insList = k; insSector = ''; renderInsights(); });
     });
     on('ins-fav-only', function(){ insFavOnly = !insFavOnly; renderInsights(); });
+    on('ins-legend-toggle', function(){
+      var lg = document.getElementById('ins-legend');
+      if(lg) lg.classList.toggle('hidden');
+      renderInsights();
+    });
     var tbl = document.querySelector('.ins-table');
     if(tbl) tbl.addEventListener('click', function(e){
       var tg = e.target;

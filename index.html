@@ -1613,6 +1613,25 @@
   .guide-table th{color:var(--ink-soft);font-weight:600;white-space:normal;vertical-align:bottom;line-height:1.2;}
   .guide-table .gt-name{text-align:left;white-space:nowrap;padding-right:4px;}
   .guide-table td.gt-empty{color:var(--ink-soft);}
+  #playdata-heading{display:none;}
+  #playdata-screen{padding-top:6px;}
+  #playdata-screen .wip-wrap{padding-top:0;}
+  #playdata-subtabs{position:sticky;top:48px;z-index:4;background:var(--paper);padding:8px 0;margin-bottom:14px;}
+  .play-pills{justify-content:center;margin-bottom:14px;}
+  .play-pills .subtab-btn{padding:7px 12px;font-size:12px;}
+  .play-pills .subtab-btn.active{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .play-more{margin-top:10px;text-align:left;}
+  .play-more summary{cursor:pointer;color:var(--ink-soft);font-size:var(--fs-small);font-weight:600;}
+  .spx-chart-wrap{border:0;}
+  .whatif-card{border:0;padding:0;background:transparent;}
+  .play-custom-btn{margin:14px 0 10px;}
+  .play-custom-btn::after{content:' \25BE';}
+  .play-custom-btn[aria-expanded=true]::after{content:' \25B4';}
+  .trade-result-pct{font-size:32px;}
+  .trade-result-col .trade-result-pct{font-size:28px;}
+  .trade-result-desc{font-size:var(--fs-small);color:var(--ink-soft);}
+  .cross-link-note{background:none;border:0;padding:0;margin-top:20px;}
+  .cross-link-note p{font-size:var(--fs-small);color:var(--ink-soft);text-align:left;margin:0 0 4px;}
 </style>
 </head>
 <body>
@@ -1824,58 +1843,62 @@
         <p data-i18n="playdata.dataScopeNote">This app includes the largest individual stocks, the 3 largest cryptocurrencies, and the 3 largest ETFs, alongside gold and silver.</p>
       </div>
 
-      <div class="spx-chart-wrap">
+      <div class="big-pills play-pills" id="play-chart-pills">
+        <button class="subtab-btn active" data-card="allworld" data-i18n="playdata.allworldTitle">x</button>
+        <button class="subtab-btn" data-card="spx" data-i18n="playdata.spxTitle">x</button>
+        <button class="subtab-btn" data-card="gold" data-i18n="playdata.goldTitle">x</button>
+        <button class="subtab-btn" data-card="nflx" data-i18n="playdata.nflxTitle">x</button>
+        <button class="subtab-btn" data-card="btc" data-i18n="playdata.btcTitle">x</button>
+      </div>
+      <div class="spx-chart-wrap play-card" id="play-card-allworld">
         <div class="spx-chart-title" data-i18n="playdata.allworldTitle">All World ETF</div>
-        <p class="spx-chart-explainer" style="margin-top:0;" data-i18n="playdata.allworldIntro">The All World ETF is a fund that invests in thousands of stocks worldwide at once, spread across dozens of countries.</p>
         <div id="allworld-chart"></div>
         <p class="spx-chart-explainer" data-i18n="playdata.allworldInsight">Steady growth over the last 5 years, with a clear dip in 2022 as interest rates rose and inflation fears spread.</p>
+        <details class="play-more"><summary data-i18n="playdata.more">More</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.allworldIntro">The All World ETF is a fund that invests in thousands of stocks worldwide at once, spread across dozens of countries.</p></details>
       </div>
 
-      <div class="spx-chart-wrap">
+      <div class="spx-chart-wrap play-card hidden" id="play-card-spx">
         <div class="spx-chart-title" data-i18n="playdata.spxTitle">S&P 500</div>
-        <p class="spx-chart-explainer" style="margin-top:0;" data-i18n="playdata.spxIntro">The S&P 500 is an index of 500 large U.S. companies, often used as a benchmark for the American stock market.</p>
         <div id="spx-chart"></div>
         <p class="spx-chart-explainer" data-i18n="playdata.spxInsight">Strong growth, largely driven by tech stocks, with a clear dip in 2022 when interest rates rose sharply.</p>
+        <details class="play-more"><summary data-i18n="playdata.more">More</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.spxIntro">The S&P 500 is an index of 500 large U.S. companies, often used as a benchmark for the American stock market.</p></details>
       </div>
 
-      <div class="spx-chart-wrap">
+      <div class="spx-chart-wrap play-card hidden" id="play-card-gold">
         <div class="spx-chart-title" data-i18n="playdata.goldTitle">Gold</div>
-        <p class="spx-chart-explainer" style="margin-top:0;" data-i18n="playdata.goldIntro">Gold is a precious metal many investors use as a hedge against inflation and uncertainty, rather than for growth.</p>
         <div id="gold-chart"></div>
         <p class="spx-chart-explainer" data-i18n="playdata.goldInsight">A strong rise, especially from 2024 onward, as uncertainty and high inflation pushed investors toward safe havens.</p>
+        <details class="play-more"><summary data-i18n="playdata.more">More</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.goldIntro">Gold is a precious metal many investors use as a hedge against inflation and uncertainty, rather than for growth.</p></details>
       </div>
 
-      <div class="spx-chart-wrap">
+      <div class="spx-chart-wrap play-card hidden" id="play-card-nflx">
         <div class="spx-chart-title" data-i18n="playdata.nflxTitle">Netflix</div>
-        <p class="spx-chart-explainer" style="margin-top:0;" data-i18n="playdata.nflxIntro">Netflix is a single company's stock, not a spread-out fund like the examples above — so its price moves entirely on its own story.</p>
         <div id="netflix-chart"></div>
         <p class="spx-chart-explainer" data-i18n="playdata.nflxInsight">A hard climb, but also a crash of over 70% in 2022 after a shock subscriber loss, before rallying over 600% to a new high, then dropping again. A single well-known stock can swing far harder than a diversified fund. This is just one example of a well known stock, you can analyse more under simulation.</p>
+        <details class="play-more"><summary data-i18n="playdata.more">More</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.nflxIntro">Netflix is a single company's stock, not a spread-out fund like the examples above — so its price moves entirely on its own story.</p></details>
       </div>
 
-      <div class="spx-chart-wrap">
+      <div class="spx-chart-wrap play-card hidden" id="play-card-btc">
         <div class="spx-chart-title" data-i18n="playdata.btcTitle">Bitcoin</div>
-        <p class="spx-chart-explainer" style="margin-top:0;" data-i18n="playdata.btcIntro">Bitcoin is a cryptocurrency with no underlying company or government, whose value rests entirely on supply, demand, and belief. It's the best-known cryptocurrency by far — but there are over 10,000 different cryptocurrencies out there.</p>
         <div id="btc-chart"></div>
         <p class="spx-chart-explainer" data-i18n="playdata.btcInsight">Huge swings — sharp peaks like late 2024, but also steep drops, like the 2022 "crypto winter".</p>
+        <details class="play-more"><summary data-i18n="playdata.more">More</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.btcIntro">Bitcoin is a cryptocurrency with no underlying company or government, whose value rests entirely on supply, demand, and belief. It's the best-known cryptocurrency by far — but there are over 10,000 different cryptocurrencies out there.</p></details>
       </div>
 
       <div class="cross-link-note">
         <p data-i18n="playdata.crossLinkTypes">Want to understand the difference between ETFs, stocks, gold, and crypto in more depth? Check the "Investment types" section in the quiz.</p>
         <p data-i18n="playdata.crossLinkMarkets">Curious why prices move the way they do? That's covered in the "How markets move" section.</p>
       </div>
-      <div class="subtab-row subtab-row-bottom">
-        <button class="subtab-btn active" id="subtab-examples-bottom" data-subtab="examples" data-i18n="playdata.subtabExamples">Examples</button>
-        <button class="subtab-btn" id="subtab-scenario-bottom" data-subtab="scenario" data-i18n="playdata.subtabScenario">Scenario</button>
-      </div>
       </div>
 
       <div id="playdata-scenario" class="hidden">
-      <div class="whatif-intro">
-        <h2 style="margin-bottom:8px;" data-i18n="playdata.whatifNewTitle">Simulations</h2>
-        <p data-i18n="playdata.whatifNewIntro">Beyond the historical charts above, try your own hypothetical investment below and see what it could be worth today.</p>
-      </div>
-
       <div class="whatif-card">
+        <div id="whatif-chart-legend" class="whatif-chart-legend hidden"></div>
+        <div id="whatif-chart" class="whatif-chart-large"></div>
+        <div id="whatif-chart-note" class="spx-chart-caption hidden" data-i18n="playdata.chartIndexedNote">Both lines indexed to 100 at the start, so they can be compared directly.</div>
+        <div id="whatif-result" class="trade-result-highlight"></div>
+        <button class="quiz-intro-btn play-custom-btn" id="whatif-custom-toggle" aria-expanded="false" data-i18n="playdata.customize">Customize</button>
+        <div id="whatif-custom" class="hidden">
         <div class="whatif-controls">
           <label class="whatif-field">
             <span data-i18n="playdata.assetLabel">Asset</span>
@@ -1970,14 +1993,6 @@
           </label>
         </div>
 
-        <div id="whatif-chart-legend" class="whatif-chart-legend hidden"></div>
-        <div id="whatif-chart" class="whatif-chart-large"></div>
-        <div id="whatif-chart-note" class="spx-chart-caption hidden" data-i18n="playdata.chartIndexedNote">Both lines indexed to 100 at the start, so they can be compared directly.</div>
-        <div id="whatif-result" class="trade-result-highlight"></div>
-
-        <div class="subtab-row subtab-row-bottom">
-          <button class="subtab-btn" id="subtab-examples-bottom2" data-subtab="examples" data-i18n="playdata.subtabExamples">Examples</button>
-          <button class="subtab-btn active" id="subtab-scenario-bottom2" data-subtab="scenario" data-i18n="playdata.subtabScenario">Scenario</button>
         </div>
       </div>
 
@@ -2125,7 +2140,7 @@
     </div>
     <h2 class="ins-title" data-i18n="insights.title">All stocks table</h2>
     <p class="ins-asof" id="ins-asof"></p>
-    <p class="ins-asof" data-i18n="insights.hint">Swipe sideways to see more companies. Tap a row name to sort.</p>
+    <p class="ins-asof" data-i18n="insights.hint">Tap a row name to sort.</p>
     <div class="ins-controls">
       <select id="ins-sector" class="ins-select" aria-label="Industry"></select>
       <button class="subtab-btn" id="ins-fav-only" data-i18n="insights.favOnly">&#9733; Favorites only</button>
@@ -2137,7 +2152,8 @@
       </table>
     </div>
     <p class="ins-empty hidden" id="ins-empty" data-i18n="insights.noFav">No favorites yet. Tap the star next to a stock to save it.</p>
-    <p class="ins-legend" data-i18n-html="insights.legend"><b>Colors:</b> green is strong, orange neutral, red weak. Drop vs max: green above &minus;10%, red below &minus;30%. Vs last week: green from +2%, red from &minus;2%. Vs last month (ETFs): green from +5%, red from &minus;5%. P/E: green up to 15, red above 30. Margins: green from 15%, red below 5%. All prices in euros.<br><b>App rating:</b> our own rating, calculated by the app from the drop vs the 3-year max, forward P/E, net margin and outlook. Strong Buy = drop over 30%, P/E under 20, margin over 20% and strong growth. Buy = drop over 20%, P/E under 25, margin over 15% and strong growth. Hold = drop over 20%, margin over 15%, but P/E 25 or higher or weaker growth. Sell = within 10% of the max, P/E over 30 and weaker growth. Neutral = none of these.<br><b>Analysts rating:</b> the consensus of the analysts covering the stock, taken from Yahoo Finance (Strong Buy, Buy, Hold or Sell). The app does not calculate it, and it is not part of the App rating. It only plays an indirect role: a Hold or Sell counts as a warning sign in the outlook text, which the App rating uses.</p>
+    <button class="quiz-intro-btn" id="ins-legend-toggle" style="margin-top:14px;"></button>
+    <p class="ins-legend hidden" id="ins-legend" data-i18n-html="insights.legend"><b>Colors:</b> green is strong, orange neutral, red weak. Drop vs max: green above &minus;10%, red below &minus;30%. Vs last week: green from +2%, red from &minus;2%. Vs last month (ETFs): green from +5%, red from &minus;5%. P/E: green up to 15, red above 30. Margins: green from 15%, red below 5%. All prices in euros.<br><b>App rating:</b> our own rating, calculated by the app from the drop vs the 3-year max, forward P/E, net margin and outlook. Strong Buy = drop over 30%, P/E under 20, margin over 20% and strong growth. Buy = drop over 20%, P/E under 25, margin over 15% and strong growth. Hold = drop over 20%, margin over 15%, but P/E 25 or higher or weaker growth. Sell = within 10% of the max, P/E over 30 and weaker growth. Neutral = none of these.<br><b>Analysts rating:</b> the consensus of the analysts covering the stock, taken from Yahoo Finance (Strong Buy, Buy, Hold or Sell). The app does not calculate it, and it is not part of the App rating. It only plays an indirect role: a Hold or Sell counts as a warning sign in the outlook text, which the App rating uses.</p>
   </div>
 
   <!-- FEEDBACK SCREEN -->
