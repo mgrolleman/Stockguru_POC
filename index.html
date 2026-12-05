@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AppName — learn to invest</title>
+<title>StockFoundation — learn to invest</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -1559,7 +1559,7 @@
   .big-row{display:grid;grid-template-columns:minmax(80px,28%) 1fr auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line);}
   .big-name{text-align:left;font-weight:600;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
   .big-barwrap{min-width:0;}
-  .big-bar{height:22px;border-radius:3px;background:linear-gradient(90deg,#7a82f7,#222ea3);}
+  .big-bar{height:22px;border-radius:3px;background:linear-gradient(90deg,#a78bfa,#6d3fd9);}
   .big-val{font-weight:700;font-size:13px;min-width:64px;text-align:right;}
 
   .app.wide{max-width:none;}
@@ -1632,6 +1632,21 @@
   .trade-result-desc{font-size:var(--fs-small);color:var(--ink-soft);}
   .cross-link-note{background:none;border:0;padding:0;margin-top:20px;}
   .cross-link-note p{font-size:var(--fs-small);color:var(--ink-soft);text-align:left;margin:0 0 4px;}
+  @media (max-width:420px){ .brand-name{font-size:17px;} .brand-mark{width:18px;height:18px;} .topbar{padding:12px 12px;} .stats{gap:7px;} .stat{white-space:nowrap;gap:3px;} .stat span{font-size:11px;} .stat strong{font-size:13px;} }
+  #playdata-subtabs .subtab-btn{padding:7px 12px;font-size:13px;white-space:nowrap;}
+  #playdata-subtabs{gap:6px;}
+  .play-stepper-wrap{margin:0 0 14px;}
+  .risk-scale{display:flex;align-items:center;gap:8px;font-size:var(--fs-small);color:var(--ink-soft);margin-bottom:8px;}
+  .risk-scale i{flex:1;height:2px;background:linear-gradient(90deg,var(--line),#8B5CF6);position:relative;}
+  .risk-scale i::after{content:'';position:absolute;right:0;top:-3px;border-left:6px solid #8B5CF6;border-top:4px solid transparent;border-bottom:4px solid transparent;}
+  .play-stepper{display:flex;align-items:center;gap:8px;}
+  .play-stepper select{flex:1;max-width:none;font-size:14px;padding:9px 14px;text-align:center;text-align-last:center;color:var(--ink);}
+  .play-stepper button{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line);background:var(--paper-raised);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;padding:0 0 3px;}
+  .play-stepper button:disabled{opacity:.3;cursor:default;}
+  #big-sectors{margin-bottom:14px;}
+  #big-sectors select{max-width:none;width:100%;}
+  .goal-card{font-size:13px;padding:14px 14px;}
+  .goal-card span{white-space:nowrap;}
 </style>
 </head>
 <body>
@@ -1645,7 +1660,7 @@
         <rect x="10" y="8" width="4" height="13" fill="#1F7A5C"/>
         <rect x="17" y="3" width="4" height="18" fill="#B8862F"/>
       </svg>
-      <span class="brand-name">AppName</span>
+      <span class="brand-name">StockFoundation</span>
     </button>
     <div class="stats" id="stats-btn" role="button" tabindex="0" aria-label="Progress">
       <div class="stat level" id="level-stat">
@@ -1666,7 +1681,7 @@
         <rect x="17" y="3" width="4" height="18" fill="#B8862F"/>
       </svg>
       <div class="welcome-kicker" data-i18n="welcome.kicker">Welcome to</div>
-      <h1 class="welcome-brand-title">AppName</h1>
+      <h1 class="welcome-brand-title">StockFoundation</h1>
       <p class="welcome-mission" data-i18n-html="welcome.mission"><span style="color:var(--gold);">Learn to invest</span>, from your first step to your next level.</p>
       <p class="welcome-tagline" id="welcome-tagline-el1" style="margin-bottom:2px;" data-i18n-html="welcome.taglineLine1">A quiz that <span style="color:var(--gold);">teaches</span>.</p>
       <p class="welcome-tagline" id="welcome-tagline-el2" style="margin-bottom:2px;" data-i18n-html="welcome.taglineLine2">Real data to <span style="color:var(--gold);">play</span>.</p>
@@ -1710,12 +1725,12 @@
         <div class="didyouknow-stat"><span class="didyouknow-num">75%</span><span data-i18n="experience.stat3">said a mixed investment strategy, spread across types, was unfamiliar to them.</span></div>
       </div>
       <div class="didyouknow">
-        <div class="didyouknow-title" data-i18n="experience.howTitle">How AppName works</div>
-        <p class="howitworks-line" data-i18n-html="experience.how0">AppName takes you on a <strong>journey</strong>: <strong>set goals</strong>, <strong>learn</strong> through videos, <strong>test</strong> your knowledge with a quiz, <strong>play</strong> with actual data, and use the <strong>guide</strong> to build a shortlist of interesting stock investments.</p>
+        <div class="didyouknow-title" data-i18n="experience.howTitle">How StockFoundation works</div>
+        <p class="howitworks-line" data-i18n-html="experience.how0">StockFoundation takes you on a <strong>journey</strong>: <strong>set goals</strong>, <strong>learn</strong> through videos, <strong>test</strong> your knowledge with a quiz, <strong>play</strong> with actual data, and use the <strong>guide</strong> to build a shortlist of interesting stock investments.</p>
         <p class="howitworks-line" data-i18n-html="experience.how1">Every section has <strong>three quiz levels</strong> — Beginner, Intermediate, and Advanced (Advanced is still coming) — each a bit harder than the last.</p>
         <p class="howitworks-line" data-i18n-html="experience.how3">You <strong>earn points</strong> as you go, and once every Beginner section is done, <strong>Intermediate unlocks</strong> — and next, <strong>Advanced</strong>.</p>
       </div>
-      <p class="welcome-disclaimer" data-i18n="welcome.disclaimer">AppName does not provide financial advice. It's built for education only.</p>
+      <p class="welcome-disclaimer" data-i18n="welcome.disclaimer">StockFoundation does not provide financial advice. It's built for education only.</p>
       <button class="primary go" id="experience-continue-btn" style="margin-top:24px;" disabled>Continue</button>
     </div>
   </div>
@@ -1836,66 +1851,65 @@
       </div>
 
       <div id="playdata-examples">
-      <button class="quiz-intro-btn" id="examples-info-toggle" style="margin-bottom:20px;" data-i18n="playdata.showIntroduction">Show introduction</button>
-      <div id="examples-info-block" class="hidden">
-        <p data-i18n="playdata.intro">A few real examples to get a feel for how different investment types have actually moved over the last years.</p>
-        <p data-i18n="playdata.riskOrderNote">These examples are ordered roughly from lower risk — broad and diversified — to higher risk, ending with a single stock and a single cryptocurrency.</p>
-        <p data-i18n="playdata.dataScopeNote">This app includes the largest individual stocks, the 3 largest cryptocurrencies, and the 3 largest ETFs, alongside gold and silver.</p>
-      </div>
-
-      <div class="big-pills play-pills" id="play-chart-pills">
-        <button class="subtab-btn active" data-card="allworld" data-i18n="playdata.allworldTitle">x</button>
-        <button class="subtab-btn" data-card="spx" data-i18n="playdata.spxTitle">x</button>
-        <button class="subtab-btn" data-card="gold" data-i18n="playdata.goldTitle">x</button>
-        <button class="subtab-btn" data-card="nflx" data-i18n="playdata.nflxTitle">x</button>
-        <button class="subtab-btn" data-card="btc" data-i18n="playdata.btcTitle">x</button>
+      <div class="play-stepper-wrap">
+        <div class="risk-scale"><span data-i18n="playdata.lowerRisk">Lower risk</span><i></i><span data-i18n="playdata.higherRisk">Increased risk</span></div>
+        <div class="play-stepper"><button id="play-prev" aria-label="Previous">&#8249;</button><select id="play-select" class="ins-select"><option value="allworld" data-i18n="playdata.allworldTitle">All World ETF</option><option value="spx" data-i18n="playdata.spxTitle">S&amp;P 500</option><option value="gold" data-i18n="playdata.goldTitle">Gold</option><option value="nflx" data-i18n="playdata.nflxTitle">Netflix</option><option value="btc" data-i18n="playdata.btcTitle">Bitcoin</option></select><button id="play-next" aria-label="Next">&#8250;</button></div>
       </div>
       <div class="spx-chart-wrap play-card" id="play-card-allworld">
         <div class="spx-chart-title" data-i18n="playdata.allworldTitle">All World ETF</div>
         <div id="allworld-chart"></div>
-        <p class="spx-chart-explainer" data-i18n="playdata.allworldInsight">Steady growth over the last 5 years, with a clear dip in 2022 as interest rates rose and inflation fears spread.</p>
-        <details class="play-more"><summary data-i18n="playdata.more">More</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.allworldIntro">The All World ETF is a fund that invests in thousands of stocks worldwide at once, spread across dozens of countries.</p></details>
+        <p class="spx-chart-explainer" data-i18n="playdata.allworldIntro">The All World ETF is a fund that invests in thousands of stocks worldwide at once, spread across dozens of countries.</p>
+        <details class="play-more"><summary data-i18n="playdata.insights">Insights</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.allworldInsight">Steady growth over the last 5 years, with a clear dip in 2022 as interest rates rose and inflation fears spread.</p></details>
       </div>
 
       <div class="spx-chart-wrap play-card hidden" id="play-card-spx">
         <div class="spx-chart-title" data-i18n="playdata.spxTitle">S&P 500</div>
         <div id="spx-chart"></div>
-        <p class="spx-chart-explainer" data-i18n="playdata.spxInsight">Strong growth, largely driven by tech stocks, with a clear dip in 2022 when interest rates rose sharply.</p>
-        <details class="play-more"><summary data-i18n="playdata.more">More</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.spxIntro">The S&P 500 is an index of 500 large U.S. companies, often used as a benchmark for the American stock market.</p></details>
+        <p class="spx-chart-explainer" data-i18n="playdata.spxIntro">The S&P 500 is an index of 500 large U.S. companies, often used as a benchmark for the American stock market.</p>
+        <details class="play-more"><summary data-i18n="playdata.insights">Insights</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.spxInsight">Strong growth, largely driven by tech stocks, with a clear dip in 2022 when interest rates rose sharply.</p></details>
       </div>
 
       <div class="spx-chart-wrap play-card hidden" id="play-card-gold">
         <div class="spx-chart-title" data-i18n="playdata.goldTitle">Gold</div>
         <div id="gold-chart"></div>
-        <p class="spx-chart-explainer" data-i18n="playdata.goldInsight">A strong rise, especially from 2024 onward, as uncertainty and high inflation pushed investors toward safe havens.</p>
-        <details class="play-more"><summary data-i18n="playdata.more">More</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.goldIntro">Gold is a precious metal many investors use as a hedge against inflation and uncertainty, rather than for growth.</p></details>
+        <p class="spx-chart-explainer" data-i18n="playdata.goldIntro">Gold is a precious metal many investors use as a hedge against inflation and uncertainty, rather than for growth.</p>
+        <details class="play-more"><summary data-i18n="playdata.insights">Insights</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.goldInsight">A strong rise, especially from 2024 onward, as uncertainty and high inflation pushed investors toward safe havens.</p></details>
       </div>
 
       <div class="spx-chart-wrap play-card hidden" id="play-card-nflx">
         <div class="spx-chart-title" data-i18n="playdata.nflxTitle">Netflix</div>
         <div id="netflix-chart"></div>
-        <p class="spx-chart-explainer" data-i18n="playdata.nflxInsight">A hard climb, but also a crash of over 70% in 2022 after a shock subscriber loss, before rallying over 600% to a new high, then dropping again. A single well-known stock can swing far harder than a diversified fund. This is just one example of a well known stock, you can analyse more under simulation.</p>
-        <details class="play-more"><summary data-i18n="playdata.more">More</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.nflxIntro">Netflix is a single company's stock, not a spread-out fund like the examples above — so its price moves entirely on its own story.</p></details>
+        <p class="spx-chart-explainer" data-i18n="playdata.nflxIntro">Netflix is a single company's stock, not a spread-out fund like the examples above — so its price moves entirely on its own story.</p>
+        <details class="play-more"><summary data-i18n="playdata.insights">Insights</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.nflxInsight">A hard climb, but also a crash of over 70% in 2022 after a shock subscriber loss, before rallying over 600% to a new high, then dropping again. A single well-known stock can swing far harder than a diversified fund. This is just one example of a well known stock, you can analyse more under simulation.</p></details>
       </div>
 
       <div class="spx-chart-wrap play-card hidden" id="play-card-btc">
         <div class="spx-chart-title" data-i18n="playdata.btcTitle">Bitcoin</div>
         <div id="btc-chart"></div>
-        <p class="spx-chart-explainer" data-i18n="playdata.btcInsight">Huge swings — sharp peaks like late 2024, but also steep drops, like the 2022 "crypto winter".</p>
-        <details class="play-more"><summary data-i18n="playdata.more">More</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.btcIntro">Bitcoin is a cryptocurrency with no underlying company or government, whose value rests entirely on supply, demand, and belief. It's the best-known cryptocurrency by far — but there are over 10,000 different cryptocurrencies out there.</p></details>
+        <p class="spx-chart-explainer" data-i18n="playdata.btcIntro">Bitcoin is a cryptocurrency with no underlying company or government, whose value rests entirely on supply, demand, and belief. It's the best-known cryptocurrency by far — but there are over 10,000 different cryptocurrencies out there.</p>
+        <details class="play-more"><summary data-i18n="playdata.insights">Insights</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.btcInsight">Huge swings — sharp peaks like late 2024, but also steep drops, like the 2022 "crypto winter".</p></details>
       </div>
 
+      <button class="quiz-intro-btn" id="examples-info-toggle" style="margin-top:8px;" data-i18n="playdata.showIntroduction">Show introduction</button>
+      <div id="examples-info-block" class="hidden">
+        <p data-i18n="playdata.intro">A few real examples to get a feel for how different investment types have actually moved over the last years.</p>
+        <p data-i18n="playdata.riskOrderNote">These examples are ordered roughly from lower risk — broad and diversified — to higher risk, ending with a single stock and a single cryptocurrency.</p>
+        <p data-i18n="playdata.dataScopeNote">This app includes the largest individual stocks, the 3 largest cryptocurrencies, and the 3 largest ETFs, alongside gold and silver.</p>
       <div class="cross-link-note">
         <p data-i18n="playdata.crossLinkTypes">Want to understand the difference between ETFs, stocks, gold, and crypto in more depth? Check the "Investment types" section in the quiz.</p>
         <p data-i18n="playdata.crossLinkMarkets">Curious why prices move the way they do? That's covered in the "How markets move" section.</p>
       </div>
       </div>
+      </div>
 
       <div id="playdata-scenario" class="hidden">
       <div class="whatif-card">
+        <div class="spx-chart-wrap">
+          <div class="spx-chart-title" id="whatif-chart-title"></div>
         <div id="whatif-chart-legend" class="whatif-chart-legend hidden"></div>
         <div id="whatif-chart" class="whatif-chart-large"></div>
         <div id="whatif-chart-note" class="spx-chart-caption hidden" data-i18n="playdata.chartIndexedNote">Both lines indexed to 100 at the start, so they can be compared directly.</div>
+        </div>
         <div id="whatif-result" class="trade-result-highlight"></div>
         <button class="quiz-intro-btn play-custom-btn" id="whatif-custom-toggle" aria-expanded="false" data-i18n="playdata.customize">Customize</button>
         <div id="whatif-custom" class="hidden">
@@ -2140,7 +2154,6 @@
     </div>
     <h2 class="ins-title" data-i18n="insights.title">All stocks table</h2>
     <p class="ins-asof" id="ins-asof"></p>
-    <p class="ins-asof" data-i18n="insights.hint">Tap a row name to sort.</p>
     <div class="ins-controls">
       <select id="ins-sector" class="ins-select" aria-label="Industry"></select>
       <button class="subtab-btn" id="ins-fav-only" data-i18n="insights.favOnly">&#9733; Favorites only</button>
@@ -2176,7 +2189,7 @@
       <input type="text" id="name-vote-custom" style="margin-top:10px;" data-i18n-placeholder="feedback.nameVoteCustomPlaceholder" placeholder="Your own suggestion (optional)">
 
       <div class="feedback-section-label" style="margin-top:10px;" data-i18n="feedback.anythingElse">Anything else?</div>
-      <textarea id="general-feedback-input" rows="4" data-i18n-placeholder="feedback.placeholder" placeholder="What should AppName cover next, or what's not working?"></textarea>
+      <textarea id="general-feedback-input" rows="4" data-i18n-placeholder="feedback.placeholder" placeholder="What should StockFoundation cover next, or what's not working?"></textarea>
 
       <button class="primary go" id="general-feedback-submit" data-i18n="feedback.send">Send feedback</button>
       <div class="feedback-thanks hidden" id="general-feedback-thanks" data-i18n="feedback.thanks">Thanks — your feedback is saved.</div>

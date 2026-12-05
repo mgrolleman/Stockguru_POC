@@ -964,13 +964,13 @@
   ];
 
   var GOALS = [
-    { id:'what-is-stock', label:'Finance: what a stock actually is', unit:0 },
-    { id:'market-moves', label:'Markets: why prices move the way they do', unit:1 },
-    { id:'analyze-stocks', label:'Numbers: how to analyze a stock before buying', unit:2 },
-    { id:'investment-types', label:'Investment: which investment types exist', unit:3 },
-    { id:'build-portfolio', label:'Portfolio: how to diversify your investment', unit:4 },
-    { id:'getting-started', label:'Start: which platform to use and how', unit:5 },
-    { id:'playdata', label:'Play: how would my money have grown if I had invested it', unit:null, playdata:true }
+    { id:'what-is-stock', label:'Finance: what a stock is', unit:0 },
+    { id:'market-moves', label:'Markets: why prices move', unit:1 },
+    { id:'analyze-stocks', label:'Numbers: how to analyze a stock', unit:2 },
+    { id:'investment-types', label:'Investment: which types exist', unit:3 },
+    { id:'build-portfolio', label:'Portfolio: how to diversify', unit:4 },
+    { id:'getting-started', label:'Start: which platform to use', unit:5 },
+    { id:'playdata', label:'Play: how would my money have grown?', unit:null, playdata:true }
   ];
 
   var MAPPABLE_GOAL_COUNT = GOALS.filter(function(g){ return g.unit !== null; }).length;
@@ -1000,14 +1000,14 @@
       'welcome.getStarted': 'Get started',
       'welcome.introduction': 'Introduction',
       'welcome.proceed': 'Proceed',
-      'welcome.disclaimer': "AppName does not provide financial advice. It's built for education only.",
+      'welcome.disclaimer': "StockFoundation does not provide financial advice. It's built for education only.",
 
       'experience.title': "What's your experience?",
       'experience.question': 'Have you ever bought a stock or cryptocurrency on a platform before?',
       'experience.yes': 'Yes, I have',
       'experience.no': 'Not yet',
-      'experience.howTitle': 'How AppName works',
-      'experience.how0': 'AppName takes you on a <strong>journey</strong>: <strong>set goals</strong>, <strong>learn</strong> through videos, <strong>test</strong> your knowledge with a quiz, <strong>play</strong> with actual data, and use the <strong>guide</strong> to build a shortlist of interesting stock investments.',
+      'experience.howTitle': 'How StockFoundation works',
+      'experience.how0': 'StockFoundation takes you on a <strong>journey</strong>: <strong>set goals</strong>, <strong>learn</strong> through videos, <strong>test</strong> your knowledge with a quiz, <strong>play</strong> with actual data, and use the <strong>guide</strong> to build a shortlist of interesting stock investments.',
       'experience.how1': 'Every section has <strong>three quiz levels</strong> — Beginner, Intermediate, and Advanced (Advanced is still coming) — each a bit harder than the last.',
       'experience.how3': 'You <strong>earn points</strong> as you go, and once every Beginner section is done, <strong>Intermediate unlocks</strong> — and next, <strong>Advanced</strong>.',
       'experience.didYouKnowTitle': 'Did you know?',
@@ -1018,13 +1018,13 @@
       'experience.backToApp': 'Back to app',
 
       'goals.title': 'What brings you here?',
-      'goals.subtitle': 'Pick anything that fits — it just helps us point you to the right sections first.',
+      'goals.subtitle': 'Select and we guide you further.',
       'goals.continue': 'Continue',
 
       'home.title': 'Learn to invest',
       'home.defaultSub': 'Five-minute lessons on the fundamentals — work through each section at your own pace.',
-      'home.recommendAll': "For your set goals, it's recommended to look at all the sections below.",
-      'home.recommendSome': "For your set goals, it's recommended to at least look at {list}.",
+      'home.recommendAll': "For your goals: focus on all sections.",
+      'home.recommendSome': "For your goals: focus on {list}.",
       'home.sectionWord': 'section',
       'home.sectionsWord': 'sections',
       'home.and': 'and',
@@ -1149,6 +1149,9 @@
       'playdata.tradeInvalidRange': 'The sell month must be the same as or after the buy month.',
       'playdata.showExplanation': 'Show explanation',
       'playdata.more': 'More',
+      'playdata.insights': 'Insights',
+      'playdata.lowerRisk': 'Lower risk',
+      'playdata.higherRisk': 'Increased risk',
       'playdata.customize': 'Customize',
       'playdata.hideExplanation': 'Hide explanation',
       'playdata.showIntroduction': 'Show introduction',
@@ -1171,10 +1174,10 @@
       'feedback.nameVoteSubtitle': 'Pick as many as you like — or suggest your own below.',
       'feedback.nameVoteCustomPlaceholder': 'Your own suggestion (optional)',
       'feedback.anythingElse': 'Anything else?',
-      'feedback.placeholder': "What should AppName cover next, or what's not working?",
+      'feedback.placeholder': "What should StockFoundation cover next, or what's not working?",
       'feedback.send': 'Send feedback',
       'feedback.thanks': 'Thanks — your feedback is saved.',
-      'feedback.disclaimerConfigured': 'Your feedback is saved on this device, and shared with the AppName team so we can improve the app.',
+      'feedback.disclaimerConfigured': 'Your feedback is saved on this device, and shared with the StockFoundation team so we can improve the app.',
       'feedback.disclaimerLocal': "Feedback stays on this device for now — there's no server behind this proof of concept yet.",
       'feedback.avgRating': 'Average rating: <strong>{avg} \u2605</strong> ({n} rating{plural})',
 
@@ -1235,7 +1238,7 @@
       'guide.tabTable': "All stocks table",
       'insights.back': "← Guide",
       'insights.title': "All stocks table",
-      'insights.asof': "Refresh date: {date}",
+      'insights.asof': "Refresh date: {date} · Tap a row to sort.",
       'insights.sortWeek': "Biggest weekly change",
       'insights.sortName': "A–Z",
       'insights.favOnly': "★ Favorites only",
@@ -1277,8 +1280,8 @@
       'guide.th.max': '3yr max',
       'welcome.feedback': 'Give feedback',
       'learn.title': 'Learn',
-      'learn.subtitle': 'Short videos that give you the basics of each topic before you take the quiz.',
-      'learn.overview': 'How AppName works',
+      'learn.subtitle': 'Short videos as prep for the quiz.',
+      'learn.overview': 'How StockFoundation works',
       'learn.overviewSub': 'A quick tour of the app',
       'learn.comingSoon': 'Video coming soon',
       'learn.toQuiz': 'Go to the quiz',
@@ -1299,14 +1302,14 @@
       'welcome.getStarted': 'Aan de slag',
       'welcome.introduction': 'Introductie',
       'welcome.proceed': 'Doorgaan',
-      'welcome.disclaimer': 'AppName geeft geen financieel advies. De app is uitsluitend bedoeld voor educatie.',
+      'welcome.disclaimer': 'StockFoundation geeft geen financieel advies. De app is uitsluitend bedoeld voor educatie.',
 
       'experience.title': 'Wat is jouw ervaring?',
       'experience.question': 'Heb je ooit eerder een aandeel of cryptovaluta gekocht via een platform?',
       'experience.yes': 'Ja, dat heb ik',
       'experience.no': 'Nog niet',
-      'experience.howTitle': 'Hoe AppName werkt',
-      'experience.how0': 'AppName neemt je mee op een <strong>reis</strong>: <strong>stel doelen</strong>, <strong>leer</strong> met video\'s, <strong>test</strong> je kennis met een quiz, <strong>speel</strong> met echte data en gebruik de <strong>guide</strong> om een shortlist van interessante aandelen te maken.',
+      'experience.howTitle': 'Hoe StockFoundation werkt',
+      'experience.how0': 'StockFoundation neemt je mee op een <strong>reis</strong>: <strong>stel doelen</strong>, <strong>leer</strong> met video\'s, <strong>test</strong> je kennis met een quiz, <strong>speel</strong> met echte data en gebruik de <strong>guide</strong> om een shortlist van interessante aandelen te maken.',
       'experience.how1': 'Elke sectie heeft <strong>drie quizniveaus</strong> — Beginner, Intermediate en Advanced (Advanced volgt nog) — elk net iets moeilijker dan de vorige.',
       'experience.how3': 'Je <strong>verdient punten</strong> terwijl je leert, en zodra alle Beginner-secties zijn afgerond, <strong>ontgrendel je Intermediate</strong> — en daarna <strong>Advanced</strong>.',
       'experience.didYouKnowTitle': 'Wist je dat?',
@@ -1317,13 +1320,13 @@
       'experience.backToApp': 'Terug naar de app',
 
       'goals.title': 'Wat brengt je hier?',
-      'goals.subtitle': 'Kies wat op jou van toepassing is — dat helpt ons je naar de juiste secties te wijzen.',
+      'goals.subtitle': 'Kies en wij begeleiden je verder.',
       'goals.continue': 'Doorgaan',
 
       'home.title': 'Leer beleggen',
       'home.defaultSub': 'Lessen van vijf minuten over de basis — werk elke sectie op je eigen tempo door.',
-      'home.recommendAll': 'Op basis van jouw doelen wordt aangeraden om alle onderstaande secties te bekijken.',
-      'home.recommendSome': 'Op basis van jouw doelen wordt aangeraden om in ieder geval {list} te bekijken.',
+      'home.recommendAll': 'Voor jouw doelen: focus op alle secties.',
+      'home.recommendSome': 'Voor jouw doelen: focus op {list}.',
       'home.sectionWord': 'sectie',
       'home.sectionsWord': 'secties',
       'home.and': 'en',
@@ -1448,6 +1451,9 @@
       'playdata.tradeInvalidRange': 'De verkoopmaand moet gelijk aan of na de koopmaand liggen.',
       'playdata.showExplanation': 'Toon uitleg',
       'playdata.more': 'Meer',
+      'playdata.insights': 'Inzichten',
+      'playdata.lowerRisk': 'Lager risico',
+      'playdata.higherRisk': 'Hoger risico',
       'playdata.customize': 'Aanpassen',
       'playdata.hideExplanation': 'Verberg uitleg',
       'playdata.showIntroduction': 'Toon introductie',
@@ -1470,10 +1476,10 @@
       'feedback.nameVoteSubtitle': 'Kies er zoveel als je wilt — of stel hieronder je eigen naam voor.',
       'feedback.nameVoteCustomPlaceholder': 'Jouw eigen suggestie (optioneel)',
       'feedback.anythingElse': 'Nog iets anders?',
-      'feedback.placeholder': 'Wat moet AppName hierna behandelen, of wat werkt niet goed?',
+      'feedback.placeholder': 'Wat moet StockFoundation hierna behandelen, of wat werkt niet goed?',
       'feedback.send': 'Feedback versturen',
       'feedback.thanks': 'Bedankt — je feedback is opgeslagen.',
-      'feedback.disclaimerConfigured': 'Je feedback wordt op dit apparaat opgeslagen, en gedeeld met het AppName-team zodat we de app kunnen verbeteren.',
+      'feedback.disclaimerConfigured': 'Je feedback wordt op dit apparaat opgeslagen, en gedeeld met het StockFoundation-team zodat we de app kunnen verbeteren.',
       'feedback.disclaimerLocal': 'Feedback blijft voorlopig op dit apparaat — er zit nog geen server achter dit proof of concept.',
       'feedback.avgRating': 'Gemiddelde beoordeling: <strong>{avg} \u2605</strong> ({n} beoordeling{plural})',
 
@@ -1534,7 +1540,7 @@
       'guide.tabTable': "Alle aandelen-tabel",
       'insights.back': "← Guide",
       'insights.title': "Alle aandelen-tabel",
-      'insights.asof': "Verversdatum: {date}",
+      'insights.asof': "Verversdatum: {date} · Tik rij om te sorteren",
       'insights.sortWeek': "Grootste weekverandering",
       'insights.sortName': "A–Z",
       'insights.favOnly': "★ Alleen favorieten",
@@ -1576,8 +1582,8 @@
       'guide.th.max': '3-jr max',
       'welcome.feedback': 'Geef feedback',
       'learn.title': 'Leren',
-      'learn.subtitle': 'Korte video\'s met de basis van elk onderwerp, voordat je de quiz doet.',
-      'learn.overview': 'Hoe AppName werkt',
+      'learn.subtitle': 'Korte video\'s als voorbereiding op de quiz.',
+      'learn.overview': 'Hoe StockFoundation werkt',
       'learn.overviewSub': 'Een korte rondleiding door de app',
       'learn.comingSoon': 'Video komt eraan',
       'learn.toQuiz': 'Naar de quiz',
@@ -1596,13 +1602,13 @@
   ];
 
   var GOAL_I18N_NL = {
-    'what-is-stock': 'Financiën: wat een aandeel eigenlijk is',
-    'market-moves': 'Markten: waarom prijzen bewegen zoals ze doen',
-    'analyze-stocks': 'Cijfers: hoe je een aandeel analyseert voordat je koopt',
-    'investment-types': 'Investeren: welke soorten investeringen bestaan er',
-    'build-portfolio': 'Portefeuille: hoe je je beleggingen spreidt',
-    'getting-started': 'Start: welk platform te gebruiken en hoe',
-    'playdata': 'Spelen: hoeveel zou mijn geld gegroeid zijn als ik had geïnvesteerd'
+    'what-is-stock': 'Financiën: wat een aandeel is',
+    'market-moves': 'Markten: waarom prijzen bewegen',
+    'analyze-stocks': 'Cijfers: een aandeel analyseren',
+    'investment-types': 'Investeren: welke soorten er zijn',
+    'build-portfolio': 'Portefeuille: hoe je spreidt',
+    'getting-started': 'Start: welk platform te gebruiken',
+    'playdata': 'Spelen: hoe was mijn geld gegroeid?'
   };
 
   var WHATIF_ASSET_LABELS_NL = {
@@ -2141,8 +2147,8 @@
     return (
       '<svg viewBox="0 0 '+w+' '+h+'" width="100%" style="display:block;">' +
       '<line x1="'+padL+'" y1="'+(padT+plotH)+'" x2="'+(w-padR)+'" y2="'+(padT+plotH)+'" stroke="#C7CCC2" stroke-width="1"/>' +
-      '<polyline points="'+lineB+'" fill="none" stroke="'+colorB+'" stroke-width="2" opacity="0.85"/>' +
-      '<polyline points="'+lineA+'" fill="none" stroke="'+colorA+'" stroke-width="2.5"/>' +
+      '<polyline points="'+lineB+'" fill="none" stroke="'+colorB+'" stroke-width="2"/>' +
+      '<polyline points="'+lineA+'" fill="none" stroke="'+colorA+'" stroke-width="2"/>' +
       '<text x="'+padL+'" y="'+(padT+7)+'" font-size="10" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+Math.round(max).toLocaleString()+'</text>' +
       '<text x="'+padL+'" y="'+(padT+plotH-2)+'" font-size="10" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+Math.round(min).toLocaleString()+'</text>' +
       '<text x="'+padL+'" y="'+(h-4)+'" font-size="10" fill="#4B564E" font-family="IBM Plex Sans, sans-serif">'+dataA[0].label+'</text>' +
@@ -2431,15 +2437,19 @@
     all.forEach(function(s){ counts[s.s] = (counts[s.s] || 0) + 1; });
     var secs = Object.keys(counts).sort(function(a, b){ return insSectorLabel(a).localeCompare(insSectorLabel(b)); });
     if(secs.indexOf(bigSector) === -1) bigSector = '';
+    var sel = document.createElement('select');
+    sel.className = 'ins-select';
+    sel.setAttribute('aria-label', 'Industry');
     var mk = function(val, label){
-      var b = document.createElement('button');
-      b.className = 'subtab-btn' + (bigSector === val ? ' active' : '');
-      b.textContent = label;
-      b.addEventListener('click', function(){ bigSector = val; renderBiggest(); });
-      pills.appendChild(b);
+      var o = document.createElement('option');
+      o.value = val; o.textContent = label;
+      sel.appendChild(o);
     };
-    mk('', t('big.all'));
+    mk('', t('insights.allSectors'));
     secs.forEach(function(sc){ mk(sc, insSectorLabel(sc) + ' (' + counts[sc] + ')'); });
+    sel.value = bigSector;
+    sel.addEventListener('change', function(){ bigSector = sel.value; renderBiggest(); });
+    pills.appendChild(sel);
     var list = all.filter(function(s){ return !bigSector || s.s === bigSector; });
     list.sort(function(a, b){ return eur(b) - eur(a); });
     if(!bigSector) list = list.slice(0, 15);
@@ -2483,14 +2493,23 @@
     if(btn) btn.addEventListener('click', function(){ switchPlaydataSubtab('scenario'); });
   });
 
-  var playPills = document.getElementById('play-chart-pills');
-  if(playPills) playPills.addEventListener('click', function(e){
-    var b = e.target.closest ? e.target.closest('[data-card]') : null;
-    if(!b) return;
-    var k = b.getAttribute('data-card');
-    [].forEach.call(playPills.querySelectorAll('[data-card]'), function(x){ x.classList.toggle('active', x === b); });
+  var PLAY_ORDER = ['allworld','spx','gold','nflx','btc'];
+  function showPlayCard(k){
+    var i = PLAY_ORDER.indexOf(k); if(i === -1){ i = 0; k = PLAY_ORDER[0]; }
     [].forEach.call(document.querySelectorAll('.play-card'), function(c){ c.classList.toggle('hidden', c.id !== 'play-card-' + k); });
-  });
+    var sel = document.getElementById('play-select'), pv = document.getElementById('play-prev'), nx = document.getElementById('play-next');
+    if(sel) sel.value = k;
+    if(pv) pv.disabled = i === 0;
+    if(nx) nx.disabled = i === PLAY_ORDER.length - 1;
+  }
+  (function(){
+    var sel = document.getElementById('play-select'), pv = document.getElementById('play-prev'), nx = document.getElementById('play-next');
+    var cur = function(){ return sel ? sel.value : PLAY_ORDER[0]; };
+    if(sel) sel.addEventListener('change', function(){ showPlayCard(sel.value); });
+    if(pv) pv.addEventListener('click', function(){ showPlayCard(PLAY_ORDER[Math.max(0, PLAY_ORDER.indexOf(cur()) - 1)]); });
+    if(nx) nx.addEventListener('click', function(){ showPlayCard(PLAY_ORDER[Math.min(PLAY_ORDER.length - 1, PLAY_ORDER.indexOf(cur()) + 1)]); });
+    showPlayCard(PLAY_ORDER[0]);
+  })();
   var customBtn = document.getElementById('whatif-custom-toggle');
   if(customBtn) customBtn.addEventListener('click', function(){
     var box = document.getElementById('whatif-custom');
@@ -2609,12 +2628,17 @@
     var compareAsset = (compareKey && compareKey !== 'none' && compareKey !== assetEl.value) ? (WHATIF_ASSETS[compareKey] || null) : null;
     var compareResult = compareAsset ? computeReturn(compareAsset.data, buyIdx, sellIdx, strategy, amount) : null;
 
+    var titleEl = document.getElementById('whatif-chart-title');
+    if(titleEl){
+      var shortName = function(a){ var n = whatifAssetLabel(a).replace(/^(the|de|het)\s+/i, ''); return n.charAt(0).toUpperCase() + n.slice(1); };
+      titleEl.textContent = shortName(asset) + (compareAsset ? ' vs ' + shortName(compareAsset) : '') + ' · ' + buyLabel + ' – ' + sellLabel;
+    }
     var legendEl = document.getElementById('whatif-chart-legend');
     if(compareAsset && compareResult){
       var compareC = chartColor(compareAsset.key);
       var indexedA = primary.slice.map(function(d){ return { label: d.label, value: (d.value/primary.slice[0].value)*100 }; });
       var indexedB = compareResult.slice.map(function(d){ return { label: d.label, value: (d.value/compareResult.slice[0].value)*100 }; });
-      chartEl.innerHTML = buildComparisonChartSVG(indexedA, assetC.color, indexedB, compareC.color, 250);
+      chartEl.innerHTML = buildComparisonChartSVG(indexedA, assetC.color, indexedB, compareC.color);
       attachChartInteraction('whatif-chart', function(){ return indexedA; }, assetC.color);
       if(chartNoteEl) chartNoteEl.classList.remove('hidden');
       if(legendEl){
@@ -2624,7 +2648,7 @@
         legendEl.classList.remove('hidden');
       }
     } else {
-      chartEl.innerHTML = buildChartSVG(primary.slice, assetC.color, assetC.fill, 250);
+      chartEl.innerHTML = buildChartSVG(primary.slice, assetC.color, assetC.fill);
       attachChartInteraction('whatif-chart', function(){ return currentWhatifSlice; }, assetC.color);
       if(chartNoteEl) chartNoteEl.classList.add('hidden');
       if(legendEl) legendEl.classList.add('hidden');
