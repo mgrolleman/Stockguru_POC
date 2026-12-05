@@ -1192,13 +1192,13 @@
       'guide.title': 'Guide - from industry to shortlist',
       'guide.subtitle': 'Apply your knowledge and prepare for investing!',
       'guide.step1': 'Financial health',
-      'guide.step1Sub': 'Is the company healthy today?',
+      'guide.step1Sub': 'Eliminate: is the company unhealthy today?',
       'guide.step2': 'Competitor risk',
-      'guide.step2Sub': 'Can others take its place?',
+      'guide.step2Sub': 'Eliminate: can others take its place?',
       'guide.step3': 'Future outlook',
-      'guide.step3Sub': 'What do analysts expect?',
+      'guide.step3Sub': 'Eliminate: analyst with low expectation?',
       'guide.step4': 'Historical potential',
-      'guide.step4Sub': 'What did it achieve before?',
+      'guide.step4Sub': 'Eliminate: is it close to all time high?',
       'progress.headline': 'Well Done',
       'progress.sub': 'Congratulations, you are rocking it!',
       'progress.proceed': 'Proceed with achieving your next level!',
@@ -1217,6 +1217,8 @@
       'progress.levelBeginner': 'Beginner',
       'progress.levelIntermediate': 'Intermediate',
       'progress.levelAdvanced': 'Advanced',
+      'guide.shortlist': 'Investment shortlist',
+      'insights.hint': 'Swipe sideways to see more companies. Tap a row name to sort.',
       'guide.endText': 'Apply your knowledge and prepare for investing by further reviewing your shortlist.',
       'guide.showDetails': 'Show details',
       'guide.hideDetails': 'Hide details',
@@ -1487,13 +1489,13 @@
       'guide.title': 'Guide - van industrie tot shortlist',
       'guide.subtitle': 'Pas je kennis toe en bereid je voor op beleggen!',
       'guide.step1': 'Financiële gezondheid',
-      'guide.step1Sub': 'Is het bedrijf nu gezond?',
+      'guide.step1Sub': 'Elimineer: is het bedrijf vandaag ongezond?',
       'guide.step2': 'Concurrentierisico',
-      'guide.step2Sub': 'Kunnen anderen het overnemen?',
+      'guide.step2Sub': 'Elimineer: kunnen anderen de plek innemen?',
       'guide.step3': 'Toekomstverwachting',
-      'guide.step3Sub': 'Wat verwachten analisten?',
+      'guide.step3Sub': 'Elimineer: analist met lage verwachting?',
       'guide.step4': 'Historisch potentieel',
-      'guide.step4Sub': 'Wat heeft het eerder bereikt?',
+      'guide.step4Sub': 'Elimineer: dicht bij het hoogste punt ooit?',
       'progress.headline': 'Goed Gedaan',
       'progress.sub': 'Gefeliciteerd, je bent goed bezig!',
       'progress.proceed': 'Ga door met het bereiken van je volgende niveau!',
@@ -1512,6 +1514,8 @@
       'progress.levelBeginner': 'Beginner',
       'progress.levelIntermediate': 'Intermediate',
       'progress.levelAdvanced': 'Advanced',
+      'guide.shortlist': 'Beleggingsshortlist',
+      'insights.hint': 'Veeg opzij voor meer bedrijven. Tik op een rijnaam om te sorteren.',
       'guide.endText': 'Pas je kennis toe en bereid je voor op beleggen door je shortlist verder te bekijken.',
       'guide.showDetails': 'Toon details',
       'guide.hideDetails': 'Verberg details',
@@ -2392,7 +2396,7 @@
     document.body.appendChild(ov);
     insChartEl = ov;
     ov.querySelector('.ins-chart-name').textContent = s.n;
-    ov.querySelector('.ins-chart-sub').textContent = s.t + ' · ' + t('insights.chart.title');
+    ov.querySelector('.ins-chart-sub').textContent = s.t + ' · ' + insSectorLabel(s.s) + ' · ' + t('insights.chart.title');
     var body = ov.querySelector('.ins-chart-body');
     body.innerHTML = '<p class="ins-chart-msg">…</p>';
     insLoadHistory().then(function(all){
@@ -3195,7 +3199,6 @@
     return rows;
   }
 
-  var INS_SORT_BTNS = [['ins-sort-drop3','drop3'],['ins-sort-drop1','drop1'],['ins-sort-week','week'],['ins-sort-name','name']];
   var INS_SORT_THS = [
     ['ins-th-name','name','insights.th.stock'],['ins-th-price','price','insights.th.price'],
     ['ins-th-max1','max1','insights.th.max1'],['ins-th-max3','max3','insights.th.max3'],
@@ -3245,46 +3248,66 @@
     var wrapEl = document.querySelector('.ins-wrap');
     if(wrapEl) wrapEl.classList.toggle('etf-mode', insList === 'etf');
     var rows = insRows();
+    var head = document.getElementById('ins-head');
+    var peCell = function(v){ return (v === null || v <= 0) ? insNa() : insPill(String(Math.round(v)), insPeCls(v)); };
+    var mCell = function(v){ return v === null ? insNa() : insPill(Math.round(v) + '%', insMarginCls(v)); };
+    var money = function(v){ return v === null ? insNa() : insFmtEur(v); };
+    var pc = function(v, fn){ return v === null ? insNa() : insPill(insSigned(v), fn(v)); };
+    // one entry per metric: each metric is a ROW, each company a COLUMN
+    var METRICS = [
+      ['ins-th-price','price',null,null,function(r){ return money(r.price); }],
+      ['ins-th-max1','max1',null,null,function(r){ return money(r.max1); }],
+      ['ins-th-max3','max3',null,null,function(r){ return money(r.max3); }],
+      ['ins-th-min1','min1',null,null,function(r){ return money(r.min1); }],
+      ['ins-th-min3','min3',null,null,function(r){ return money(r.min3); }],
+      ['ins-th-drop1','drop1',null,null,function(r){ return pc(r.drop1, insDropCls); }],
+      ['ins-th-drop3','drop3',null,null,function(r){ return pc(r.drop3, insDropCls); }],
+      ['ins-th-week','week',null,null,function(r){ return pc(r.week, insWeekCls); }],
+      ['ins-th-mo','mo','etf',null,function(r){ return pc(r.mo, insMonthCls); }],
+      ['ins-th-pe','pe','eq',null,function(r){ return peCell(r.s.pe); }],
+      ['ins-th-pet','pet','eq',null,function(r){ return peCell(r.s.pet); }],
+      ['ins-th-mg','mg','eq',null,function(r){ return mCell(r.s.mg); }],
+      ['ins-th-om','om','eq',null,function(r){ return mCell(r.s.om); }],
+      ['ins-th-eps','eps','eq',null,function(r){ return r.eps === null ? insNa() : insFmtEur(r.eps); }],
+      ['ins-th-rating','rating','eq',null,function(r){ return r.s.r || insNa(); }],
+      ['ins-th-app','apprank','eq',null,function(r){ return r.app ? insPill(r.app, insAppCls(r.app)) : insNa(); }],
+      ['ins-th-outlook','outlook','eq','ins-comment',function(r){ return (state.lang === 'nl' ? r.s.cn : r.s.c) || insNa(); }],
+      ['ins-th-acc','accr','etf',null,function(r){ var s = r.s; return s.acc ? insPill(t('insights.acc.' + s.acc), s.acc === 'Acc' ? 'good' : (s.acc === 'Dist' ? 'warn' : 'neu')) : insNa(); }],
+      ['ins-th-r1','r1','etf',null,function(r){ return pc(r.r1, insRetCls); }],
+      ['ins-th-r3','r3','etf',null,function(r){ return pc(r.r3, insRetCls); }],
+      ['ins-th-top5','w5','etf','ins-top5',function(r){ var s = r.s; return (s.h5 && s.h5.length) ? (s.h5.map(insFirstWord).join('<br>') + (r.w5 === null ? '' : '<br>' + insPill(Math.round(r.w5) + '%', 'neu'))) : insNa(); }]
+    ];
+    if(head){
+      var htr = document.createElement('tr');
+      var corner = document.createElement('th');
+      corner.className = 'ins-corner ins-sortable'; corner.id = 'ins-th-name'; corner.setAttribute('data-sk', 'name');
+      htr.appendChild(corner);
+      rows.forEach(function(r){
+        var s = r.s, th = document.createElement('th');
+        th.className = 'ins-co';
+        th.innerHTML = '<button class="ins-star' + (r.fav ? ' on' : '') + '" data-t="' + s.t + '" aria-label="favorite">' + (r.fav ? '★' : '☆') + '</button><span class="ins-stock-link" data-t="' + s.t + '">' + s.n + '</span>';
+        htr.appendChild(th);
+      });
+      head.innerHTML = '';
+      head.appendChild(htr);
+    }
     body.innerHTML = '';
-    rows.forEach(function(r){
-      var s = r.s, tr = document.createElement('tr');
-      var peCell = function(v){ return (v === null || v <= 0) ? insNa() : insPill(String(Math.round(v)), insPeCls(v)); };
-      var mCell = function(v){ return v === null ? insNa() : insPill(Math.round(v) + '%', insMarginCls(v)); };
-      var money = function(v){ return v === null ? insNa() : insFmtEur(v); };
-      var cells = [
-        '<button class="ins-star' + (r.fav ? ' on' : '') + '" data-t="' + s.t + '" aria-label="favorite">' + (r.fav ? '★' : '☆') + '</button><span class="ins-stock-link" data-t="' + s.t + '">' + s.n + '</span><span class="ins-sector">' + insSectorLabel(s.s) + '</span>',
-        money(r.price), money(r.max1), money(r.max3), money(r.min1), money(r.min3),
-        r.drop1 === null ? insNa() : insPill(insSigned(r.drop1), insDropCls(r.drop1)),
-        r.drop3 === null ? insNa() : insPill(insSigned(r.drop3), insDropCls(r.drop3)),
-        r.week === null ? insNa() : insPill(insSigned(r.week), insWeekCls(r.week)),
-        r.mo === null ? insNa() : insPill(insSigned(r.mo), insMonthCls(r.mo)),
-        peCell(s.pe), peCell(s.pet), mCell(s.mg), mCell(s.om),
-        r.eps === null ? '<span class="ins-na">n/a</span>' : insFmtEur(r.eps),
-        s.r || insNa(),
-        r.app ? insPill(r.app, insAppCls(r.app)) : insNa(),
-        (state.lang === 'nl' ? s.cn : s.c) || insNa(),
-        s.acc ? insPill(t('insights.acc.' + s.acc), s.acc === 'Acc' ? 'good' : (s.acc === 'Dist' ? 'warn' : 'neu')) : insNa(),
-        r.r1 === null ? insNa() : insPill(insSigned(r.r1), insRetCls(r.r1)),
-        r.r3 === null ? insNa() : insPill(insSigned(r.r3), insRetCls(r.r3)),
-        (s.h5 && s.h5.length) ? (s.h5.map(insFirstWord).join(', ') + ' ' + (r.w5 === null ? '' : insPill(Math.round(r.w5) + '%', 'neu'))) : insNa()
-      ];
-      cells.forEach(function(html, i){
+    METRICS.forEach(function(m){
+      var tr = document.createElement('tr');
+      if(m[2]) tr.setAttribute('data-grp', m[2]);
+      var rh = document.createElement('th');
+      rh.className = 'ins-rowh ins-sortable'; rh.id = m[0]; rh.setAttribute('data-sk', m[1]);
+      tr.appendChild(rh);
+      rows.forEach(function(r){
         var td = document.createElement('td');
-        td.innerHTML = html;
-        if(i === 0) td.className = 'ins-name';
-        if(i === 17) td.className = 'ins-comment';
-        if(i >= 10 && i <= 17) td.setAttribute('data-grp', 'eq');
-        if(i === 9 || i >= 18) td.setAttribute('data-grp', 'etf');
-        if(i === 21) td.className = 'ins-top5';
+        if(m[3]) td.className = m[3];
+        td.innerHTML = m[4](r);
         tr.appendChild(td);
       });
       body.appendChild(tr);
     });
     var empty = document.getElementById('ins-empty');
     if(empty) empty.classList.toggle('hidden', rows.length > 0 || !insFavOnly);
-    INS_SORT_BTNS.forEach(function(p){
-      var b = document.getElementById(p[0]); if(b) b.classList.toggle('active', insSort.key === p[1]);
-    });
     ['sp100','sp500','eurostoxx50','etf'].forEach(function(k){ var lb = document.getElementById('ins-list-' + k); if(lb) lb.classList.toggle('active', insList === k); });
     var fb = document.getElementById('ins-fav-only'); if(fb) fb.classList.toggle('active', insFavOnly);
     INS_SORT_THS.forEach(function(p){
@@ -3305,34 +3328,32 @@
     var on = function(id, fn){ var el = document.getElementById(id); if(el) el.addEventListener('click', fn); };
     on('guide-tab-table', function(){ navigateTo('insights'); });
     on('ins-tab-visual', function(){ navigateTo('guide'); });
-    on('ins-sort-drop3', function(){ insSetSort('drop3'); });
-    on('ins-sort-drop1', function(){ insSetSort('drop1'); });
-    on('ins-sort-week', function(){ insSetSort('week'); });
-    on('ins-sort-name', function(){ insSort = { key:'name', dir:'asc' }; renderInsights(); });
-    INS_SORT_THS.forEach(function(p){
-      on(p[0], function(){
-        if(p[1] === 'name'){ insSort = (insSort.key === 'name' && insSort.dir === 'asc') ? { key:'name', dir:'desc' } : { key:'name', dir:'asc' }; renderInsights(); }
-        else insSetSort(p[1]);
-      });
-    });
     var secSel = document.getElementById('ins-sector');
     if(secSel) secSel.addEventListener('change', function(){ insSector = secSel.value; renderInsights(); });
     ['sp100','sp500','eurostoxx50','etf'].forEach(function(k){
       on('ins-list-' + k, function(){ insList = k; insSector = ''; renderInsights(); });
     });
     on('ins-fav-only', function(){ insFavOnly = !insFavOnly; renderInsights(); });
-    var body = document.getElementById('ins-body');
-    if(body) body.addEventListener('click', function(e){
-      var lk = e.target.closest ? e.target.closest('.ins-stock-link') : null;
+    var tbl = document.querySelector('.ins-table');
+    if(tbl) tbl.addEventListener('click', function(e){
+      var tg = e.target;
+      var lk = tg.closest ? tg.closest('.ins-stock-link') : null;
       if(lk){ openInsChart(lk.getAttribute('data-t')); return; }
-      var b = e.target.closest ? e.target.closest('.ins-star') : null;
-      if(!b) return;
-      var tk = b.getAttribute('data-t');
-      if(!state.favorites) state.favorites = [];
-      var i = state.favorites.indexOf(tk);
-      if(i === -1) state.favorites.push(tk); else state.favorites.splice(i, 1);
-      saveState();
-      renderInsights();
+      var b = tg.closest ? tg.closest('.ins-star') : null;
+      if(b){
+        var tk = b.getAttribute('data-t');
+        if(!state.favorites) state.favorites = [];
+        var i = state.favorites.indexOf(tk);
+        if(i === -1) state.favorites.push(tk); else state.favorites.splice(i, 1);
+        saveState();
+        renderInsights();
+        return;
+      }
+      var sk = tg.closest ? tg.closest('[data-sk]') : null;
+      if(!sk) return;
+      var key = sk.getAttribute('data-sk');
+      if(key === 'name'){ insSort = (insSort.key === 'name' && insSort.dir === 'asc') ? { key:'name', dir:'desc' } : { key:'name', dir:'asc' }; renderInsights(); }
+      else insSetSort(key);
     });
   })();
 

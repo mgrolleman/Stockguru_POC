@@ -1538,8 +1538,6 @@
   .ins-lists{margin:0 0 14px;justify-content:flex-start;}
   .ins-wrap.etf-mode [data-grp=eq]{display:none;}
   .ins-wrap:not(.etf-mode) [data-grp=etf]{display:none;}
-  .ins-wrap.etf-mode .ins-table{min-width:1180px;}
-  .ins-table td.ins-top5{white-space:nowrap;line-height:1.35;}
   .ins-stock-link{cursor:pointer;font-weight:600;border-bottom:1px dotted var(--ink-soft);}
   .ins-stock-link:hover{color:var(--ink);}
   .ins-chart-overlay{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px;}
@@ -1567,7 +1565,14 @@
   .app.wide{max-width:none;}
   body.ins-open .bottom-nav{display:none !important;}
   .app.wide .ins-legend{margin-bottom:24px;}
-  body.ins-open .ins-wrap{max-height:calc(100vh - 250px);}
+  body.ins-open .ins-wrap{max-height:calc(100vh - 230px);max-height:calc(100dvh - 230px);}
+  #insights-screen{padding-left:12px;padding-right:12px;}
+  @media (max-width:600px){
+    #insights-screen .ins-title{display:none;}
+    body.ins-open .ins-wrap{max-height:calc(100vh - 290px);max-height:calc(100dvh - 290px);}
+  }
+  .ins-lists{gap:6px;flex-wrap:wrap;}
+  .ins-lists .subtab-btn{padding:7px 10px;font-size:12px;white-space:nowrap;}
   .app.wide .bottom-nav{max-width:520px;}
   .ins-title{font-family:'Fraunces',serif;font-size:var(--fs-heading);margin:0 0 4px;color:var(--ink);}
   .ins-asof{font-size:var(--fs-small);color:var(--ink-soft);margin:0 0 12px;}
@@ -1575,18 +1580,20 @@
   .ins-controls .subtab-btn{padding:7px 12px;font-size:12px;}
   .ins-select{padding:7px 12px;font-size:12px;border-radius:20px;border:1.5px solid var(--line);background:var(--paper-raised);color:var(--ink-soft);font-family:'IBM Plex Sans',sans-serif;font-weight:600;cursor:pointer;max-width:230px;}
   .ins-controls .subtab-btn.active{background:var(--ink);color:var(--paper);}
-  .ins-wrap{overflow:auto;-webkit-overflow-scrolling:touch;max-height:calc(100vh - 290px);border:1px solid var(--line);border-radius:10px;}
-  .ins-table{border-collapse:separate;border-spacing:0;font-size:12px;min-width:1560px;width:100%;}
-  .ins-table th,.ins-table td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line);color:var(--ink);white-space:nowrap;}
-  .ins-table th{color:var(--ink-soft);font-weight:600;white-space:normal;vertical-align:bottom;line-height:1.2;background:var(--paper);position:sticky;top:0;z-index:3;}
-  .ins-table th.ins-name{z-index:5;}
-  .ins-table .ins-name{text-align:left;position:sticky;left:0;z-index:2;background:var(--paper);min-width:170px;border-right:1px solid var(--line);}
-  .ins-table td.ins-name{font-weight:600;}
-  .ins-table .ins-comment{text-align:left;min-width:210px;white-space:normal;}
-  .ins-table td.ins-comment{color:var(--ink-soft);}
+  .ins-wrap{overflow:auto;-webkit-overflow-scrolling:touch;max-height:calc(100vh - 250px);max-height:calc(100dvh - 250px);border:1px solid var(--line);border-radius:10px;}
+  .ins-table{border-collapse:separate;border-spacing:0;font-size:12px;width:auto;}
+  .ins-table th,.ins-table td{padding:8px 4px;text-align:center;border-bottom:1px solid var(--line);color:var(--ink);white-space:nowrap;}
+  .ins-table td{border-left:1px solid var(--line);}
+  .ins-table thead th{position:sticky;top:0;z-index:3;background:var(--paper);vertical-align:bottom;line-height:1.2;white-space:normal;}
+  .ins-table th.ins-co{min-width:100px;width:100px;max-width:100px;font-weight:600;border-left:1px solid var(--line);}
+  .ins-table th.ins-co .ins-star{display:block;margin:0 auto 2px;padding:0;}
+  .ins-table .ins-rowh,.ins-table .ins-corner{position:sticky;left:0;text-align:left;background:var(--paper);min-width:92px;width:92px;max-width:92px;white-space:normal;line-height:1.2;color:var(--ink-soft);font-weight:600;border-right:1px solid var(--line);z-index:2;}
+  .ins-table .ins-corner{top:0;z-index:5;vertical-align:bottom;}
+  .ins-table td .ins-pill{font-size:11px;padding:2px 3px;min-width:44px;}
+  .ins-table td.ins-comment{white-space:normal;color:var(--ink-soft);font-size:11px;text-align:left;line-height:1.3;vertical-align:top;}
+  .ins-table td.ins-top5{white-space:normal;font-size:11px;line-height:1.5;}
   .ins-sortable{cursor:pointer;text-decoration:underline dotted;}
   .ins-sortable.on{color:var(--ink);}
-  .ins-sector{display:block;font-weight:400;font-size:10px;color:var(--ink-soft);padding-left:28px;margin-top:1px;}
   .ins-star{background:none;border:0;cursor:pointer;font-size:16px;line-height:1;padding:0 6px 0 0;color:var(--ink-soft);}
   .ins-star.on{color:#F5B83D;}
   .ins-table,.ins-chart-card{--good:#34D399;--warn:#FB923C;--bad:#FB7185;--on-gb:#0B0D17;}
@@ -2079,6 +2086,7 @@
         <div class="funnel-chips" id="funnel-step-4"></div>
       </div>
       <div class="funnel-stage funnel-s5">
+        <div class="funnel-label" style="margin-bottom:6px;"><span data-i18n="guide.shortlist">Investment shortlist</span></div>
         <div class="funnel-chips funnel-chips-col" id="funnel-final"></div>
       </div>
     </div>
@@ -2117,40 +2125,14 @@
     </div>
     <h2 class="ins-title" data-i18n="insights.title">All stocks table</h2>
     <p class="ins-asof" id="ins-asof"></p>
+    <p class="ins-asof" data-i18n="insights.hint">Swipe sideways to see more companies. Tap a row name to sort.</p>
     <div class="ins-controls">
-      <button class="subtab-btn" id="ins-sort-drop3" data-i18n="insights.sortDrop3">Biggest drop vs 3yr max</button>
-      <button class="subtab-btn" id="ins-sort-drop1" data-i18n="insights.sortDrop1">Biggest drop vs 1yr max</button>
-      <button class="subtab-btn" id="ins-sort-week" data-i18n="insights.sortWeek">Biggest weekly change</button>
-      <button class="subtab-btn" id="ins-sort-name" data-i18n="insights.sortName">A&ndash;Z</button>
       <select id="ins-sector" class="ins-select" aria-label="Industry"></select>
       <button class="subtab-btn" id="ins-fav-only" data-i18n="insights.favOnly">&#9733; Favorites only</button>
     </div>
     <div class="ins-wrap">
       <table class="ins-table">
-        <thead><tr>
-          <th class="ins-name ins-sortable" id="ins-th-name" data-i18n="insights.th.stock">Stock</th>
-          <th class="ins-sortable" id="ins-th-price" data-i18n="insights.th.price">Price</th>
-          <th class="ins-sortable" id="ins-th-max1" data-i18n="insights.th.max1">1yr max</th>
-          <th class="ins-sortable" id="ins-th-max3" data-i18n="insights.th.max3">3yr max</th>
-          <th class="ins-sortable" id="ins-th-min1" data-i18n="insights.th.min1">1yr min</th>
-          <th class="ins-sortable" id="ins-th-min3" data-i18n="insights.th.min3">3yr min</th>
-          <th class="ins-sortable" id="ins-th-drop1" data-i18n="insights.th.drop1">% drop vs 1yr max</th>
-          <th class="ins-sortable" id="ins-th-drop3" data-i18n="insights.th.drop3">% drop vs 3yr max</th>
-          <th class="ins-sortable" id="ins-th-week" data-i18n="insights.th.week">% vs last week</th>
-          <th class="ins-sortable" id="ins-th-mo" data-grp="etf" data-i18n="insights.th.mo">% vs last month</th>
-          <th class="ins-sortable" id="ins-th-pe" data-i18n="insights.th.pe" data-grp="eq">P/E</th>
-          <th class="ins-sortable" id="ins-th-pet" data-i18n="insights.th.pet" data-grp="eq">P/E trail</th>
-          <th class="ins-sortable" id="ins-th-mg" data-i18n="insights.th.margin" data-grp="eq">Margin %</th>
-          <th class="ins-sortable" id="ins-th-om" data-i18n="insights.th.opm" data-grp="eq">Op. margin %</th>
-          <th class="ins-sortable" id="ins-th-eps" data-i18n="insights.th.eps" data-grp="eq">EPS</th>
-          <th class="ins-sortable" id="ins-th-rating" data-i18n="insights.th.rating" data-grp="eq">Analysts rating</th>
-          <th class="ins-sortable" id="ins-th-app" data-i18n="insights.th.apprating" data-grp="eq">App rating</th>
-          <th class="ins-comment ins-sortable" id="ins-th-outlook" data-i18n="insights.th.outlook" data-grp="eq">Future outlook</th>
-          <th class="ins-sortable" id="ins-th-acc" data-grp="etf" data-i18n="insights.th.acc">Dividend</th>
-          <th class="ins-sortable" id="ins-th-r1" data-grp="etf" data-i18n="insights.th.r1">Return 1yr</th>
-          <th class="ins-sortable" id="ins-th-r3" data-grp="etf" data-i18n="insights.th.r3">Return 3yr</th>
-          <th class="ins-sortable" id="ins-th-top5" data-grp="etf" data-i18n="insights.th.top5">Top 5 holdings</th>
-        </tr></thead>
+        <thead id="ins-head"></thead>
         <tbody id="ins-body"></tbody>
       </table>
     </div>
