@@ -1612,7 +1612,6 @@
   .guide-table th{color:var(--ink-soft);font-weight:600;white-space:normal;vertical-align:bottom;line-height:1.2;}
   .guide-table .gt-name{text-align:left;white-space:nowrap;padding-right:4px;}
   .guide-table td.gt-empty{color:var(--ink-soft);}
-  #playdata-heading{display:none;}
   #playdata-screen{padding-top:6px;}
   #playdata-screen .wip-wrap{padding-top:0;}
   #playdata-subtabs{position:sticky;top:48px;z-index:4;background:var(--paper);padding:8px 0;margin-bottom:14px;}
@@ -1713,6 +1712,195 @@ button.primary,.secondary-btn,.quiz-intro-btn{min-height:var(--tap);padding:12px
 .big-sub{display:none;}
 #playdata-screen .play-more summary{font-size:var(--fs-small);}
 .trade-result-highlight .trade-result-desc,.whatif-compare-line{text-align:center;}
+
+/* Learning path */
+.learn-list{gap:var(--sp-1);margin-top:var(--sp-2);}
+.learn-progress{margin:0 0 var(--sp-2);}
+.learn-progress-text{font-size:var(--fs-small);color:var(--ink-soft);margin-bottom:6px;}
+.learn-progress-track{height:6px;border-radius:3px;background:var(--paper-raised);border:1px solid var(--line);overflow:hidden;}
+.learn-progress-fill{height:100%;background:#8B5CF6;border-radius:3px;transition:width .4s ease;}
+.learn-card{background:var(--paper-raised);border:1px solid var(--line);border-radius:var(--radius);padding:0;overflow:hidden;}
+.learn-card.is-current{border-color:#8B5CF6;}
+.learn-head{width:100%;display:flex;align-items:center;gap:12px;padding:12px 14px;min-height:var(--tap);background:none;border:0;color:var(--ink);font-family:'IBM Plex Sans',sans-serif;text-align:left;cursor:pointer;}
+.learn-badge{flex:0 0 28px;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono',monospace;font-size:var(--fs-small);color:var(--ink-soft);}
+.is-current .learn-badge{border-color:#8B5CF6;color:var(--ink);}
+.is-done .learn-badge{background:#8B5CF6;border-color:#8B5CF6;color:#fff;}
+.learn-head-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;}
+.learn-head .learn-card-title{font-family:'IBM Plex Sans',sans-serif;font-size:var(--fs-body);font-weight:600;margin:0;}
+.learn-card-status{font-size:var(--fs-small);color:var(--ink-soft);}
+.is-current .learn-card-status{color:#8B5CF6;}
+.learn-chev::after{content:'\25BE';color:var(--ink-soft);}
+.is-open .learn-chev::after{content:'\25B4';}
+.learn-body{padding:0 14px 14px;}
+.learn-recommend{font-size:var(--fs-small);color:var(--ink-soft);margin:0 0 10px;}
+.learn-body .learn-quiz-btn{margin-top:12px;}
+
+/* Quiz: summary toggle below Check */
+.continue-bar{display:flex;flex-direction:column;gap:8px;}
+.continue-bar .quiz-intro-box{display:contents;margin:0;}
+.continue-bar .quiz-intro-box.hidden{display:none !important;}
+.continue-bar #quiz-intro-block{order:0;max-height:32vh;overflow:auto;padding:12px 14px;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-raised);}
+.continue-bar #quiz-intro-block.hidden{display:none !important;}
+.continue-bar #quiz-intro-block .spx-chart-explainer{margin:0 0 10px !important;}
+.continue-bar #continue-btn{order:1;}
+.continue-bar #quiz-intro-toggle{order:2;background:none;border:0;min-height:var(--tap);width:auto;align-self:center;padding:8px 12px;color:var(--ink-soft);font-size:var(--fs-small);text-decoration:underline;}
+.learn-more-card{margin-bottom:var(--sp-2);}
+
+/* Path tab */
+.topbar{position:sticky;}
+.topbar-progress{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:transparent;}
+.topbar-progress #topbar-progress-fill{height:100%;width:0;background:#8B5CF6;transition:width .4s ease;}
+.goals-continue{width:100%;display:flex;align-items:center;gap:12px;margin:0 0 var(--sp-2);padding:14px 16px;border-radius:var(--radius);border:1.5px solid #8B5CF6;background:var(--paper-raised);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;text-align:left;cursor:pointer;min-height:var(--tap);}
+.goals-continue.hidden{display:none !important;}
+.goals-continue-text{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0;}
+.goals-continue-label{font-size:var(--fs-small);color:#8B5CF6;font-weight:600;}
+.goals-continue-title{font-size:var(--fs-body);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.goals-continue-arrow{font-size:22px;color:var(--ink-soft);}
+.learn-quiz-label{font-size:var(--fs-small);color:var(--ink-soft);margin:12px 0 8px;}
+.learn-tiers{justify-content:flex-start;margin-top:0;}
+.learn-body .learn-video{margin-top:0;}
+/* Quiz summary under Check */
+.continue-bar{bottom:64px;padding-bottom:var(--sp-1);}
+#quiz-screen{padding-bottom:100px;}
+.continue-bar #continue-btn{order:0 !important;}
+.continue-bar #quiz-intro-toggle{order:1 !important;}
+.continue-bar #quiz-intro-block{order:2 !important;margin-top:0;}
+/* Feedback compact */
+#feedback-screen .home-header{margin-bottom:var(--sp-1);}
+#feedback-screen .home-header p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+#feedback-screen .feedback-form{gap:var(--sp-1);margin-top:var(--sp-1);}
+#feedback-screen .topics-list{display:grid;grid-template-columns:1fr 1fr;gap:6px;}
+#feedback-screen .topic-card{min-height:40px;padding:6px 10px;gap:8px;font-size:var(--fs-small);line-height:1.25;}
+#feedback-screen .feedback-section-label{margin-top:var(--sp-1) !important;}
+#feedback-screen .star-btn svg{width:26px;height:26px;}
+#feedback-screen textarea{padding:10px 12px;}
+
+/* Quiz in the same card layout + summary popup */
+#quiz-screen{padding:var(--sp-3) var(--sp-2) 150px;}
+.quiz-card{padding:0;}
+.quiz-card .quiz-head{cursor:default;}
+.quiz-card .exit-btn{margin-left:auto;min-width:var(--tap);min-height:var(--tap);font-size:24px;color:var(--ink-soft);}
+.quiz-card .quiz-top{padding:0 14px 6px;}
+.quiz-card .quiz-body{padding:10px 14px 14px;}
+.quiz-card .question{margin-bottom:var(--sp-2);}
+.continue-bar{bottom:64px;padding:var(--sp-1) var(--sp-2) var(--sp-1);background:linear-gradient(to top,var(--paper) 70%,transparent);}
+.continue-bar #continue-btn{order:0;}
+.continue-bar #quiz-intro-toggle{order:1;}
+.summary-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:90;}
+.summary-backdrop.hidden{display:none !important;}
+.continue-bar #quiz-intro-block{position:fixed !important;left:16px;right:16px;top:12vh;z-index:95;max-height:70vh !important;overflow:auto;padding:16px 16px 12px !important;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-raised) !important;box-shadow:0 12px 40px rgba(0,0,0,.5);}
+.continue-bar #quiz-intro-block.hidden{display:none !important;}
+.summary-close{position:absolute;top:6px;right:8px;width:var(--tap);height:var(--tap);background:none;border:0;color:var(--ink-soft);font-size:26px;cursor:pointer;}
+.continue-bar #quiz-intro-block .spx-chart-explainer{padding-right:28px;}
+.continue-bar:has(#quiz-intro-block:not(.hidden)){z-index:96;}
+.summary-backdrop{z-index:80;}
+.continue-bar #quiz-intro-block:not(.hidden){display:flex !important;flex-direction:column;}
+#quiz-intro-speak-btn{order:-1;align-self:flex-start;width:auto !important;min-height:40px;padding:6px 16px;margin:0 0 12px;}
+
+/* Play: one calm layout (selection row, chart card, line below) */
+.play-stepper-wrap{margin:0 0 var(--sp-2);}
+#big-sectors{flex:1;display:flex;min-width:0;margin:0;}
+#big-sectors select{flex:1;width:100%;max-width:none;font-size:var(--fs-body);padding:9px 14px;text-align:center;text-align-last:center;min-height:var(--tap);}
+.play-stepper select{min-height:var(--tap);}
+#allworld-chart,#spx-chart,#gold-chart,#btc-chart,#netflix-chart,#whatif-chart,#big-chart{width:100%;aspect-ratio:460/210;}
+#big-chart{overflow-y:auto;overflow-x:hidden;}
+.play-below{min-height:44px;display:flex;align-items:center;justify-content:center;margin:var(--sp-1) 0 var(--sp-1);}
+.play-meta{margin:0;font-size:var(--fs-small);color:var(--ink-soft);text-align:center;}
+.play-below .risk-scale{width:100%;margin:0;}
+.risk-scale i{position:relative;}
+.risk-dot{position:absolute;top:50%;left:calc(7px + (100% - 14px) * var(--p,0));width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#8B5CF6;box-shadow:0 0 0 4px rgba(139,92,246,.25);}
+.big-row{padding:3px 0;gap:8px;border-bottom:0;grid-template-columns:minmax(70px,30%) 1fr auto;}
+.big-name,.big-val{font-size:var(--fs-small);}
+.big-val{min-width:54px;}
+.big-bar{height:14px;}
+#playdata-biggest .spx-chart-wrap{margin-bottom:0;}
+#whatif-chart-legend,#whatif-chart-note{margin-top:var(--sp-1);}
+/* Learn: levels as dots */
+.learn-levels{display:flex;gap:4px;align-items:center;margin-right:4px;}
+.learn-levels i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--ink-soft);opacity:.7;}
+.learn-levels i.on{background:#8B5CF6;border-color:#8B5CF6;opacity:1;}
+
+  /* Guide eliminations */
+  .funnel-legend{font-size:var(--fs-small);color:var(--ink-soft);margin:0 0 8px;text-align:left;line-height:1.4;}
+  .funnel-chip.is-out{position:relative;background:transparent;border-style:dashed;color:var(--ink-soft);opacity:.6;text-decoration:line-through;}
+  .funnel-chip.is-out::after{content:attr(data-step);position:absolute;top:-6px;right:-5px;min-width:14px;height:14px;border-radius:7px;background:var(--bad);color:#fff;font-size:10px;line-height:14px;text-align:center;text-decoration:none;font-family:'IBM Plex Mono',monospace;}
+  .funnel-chip.is-x{width:auto;min-width:0;padding:0 5px;}
+  .funnel-chips{gap:4px;}
+  .guide-table tr.gt-out td{opacity:.6;}
+
+  /* Table search + highlights */
+  .ins-search{margin:0 0 var(--sp-1);}
+  .ins-search-input{box-sizing:border-box;width:100%;height:var(--tap);padding:0 14px;font:inherit;font-size:var(--fs-body);color:var(--ink);background:var(--paper-raised);border:1px solid var(--line);border-radius:var(--radius);}
+  .ins-search-results{margin-top:6px;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-raised);overflow:hidden;}
+  .ins-search-hit{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;min-height:var(--tap);padding:0 14px;font:inherit;font-size:var(--fs-body);color:var(--ink);background:none;border:0;border-bottom:1px solid var(--line);text-align:left;cursor:pointer;}
+  .ins-search-hit:last-child{border-bottom:0;}
+  .ins-search-hit em{font-style:normal;font-family:'IBM Plex Mono',monospace;font-size:var(--fs-small);color:var(--ink-soft);}
+  .ins-search-empty{padding:12px 14px;font-size:var(--fs-small);color:var(--ink-soft);}
+  .ins-hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0;}
+  .ins-hl-grid > div{display:flex;flex-direction:column;gap:4px;}
+  .ins-hl-k{font-size:var(--fs-small);color:var(--ink-soft);}
+  .ins-hl-v{font-size:var(--fs-body);color:var(--ink);font-weight:600;}
+  .ins-hl-txt{margin:0 0 8px;font-size:var(--fs-body);line-height:1.45;color:var(--ink);text-align:left;}
+
+/* Play: Learn-style cards, bigger chart, popups */
+.play-box{background:var(--paper-raised);border:1px solid var(--line);border-radius:var(--radius);padding:12px;margin:0 -12px var(--sp-2);}
+.play-box .spx-chart-wrap{border:0;padding:0;background:none;margin:0 0 var(--sp-1);}
+.play-box .whatif-card{margin:0;}
+.play-box .play-stepper-wrap{margin:0 0 var(--sp-2);}
+.play-select-row{display:flex;gap:var(--sp-1);margin:0 0 var(--sp-2);}
+.play-select-row .play-select-slot{flex:1;display:flex;min-width:0;}
+.play-select-row select{flex:1;width:100%;min-width:0;max-width:none;min-height:var(--tap);font-size:var(--fs-body);padding:9px 10px;text-align:center;text-align-last:center;color:var(--ink);}
+#allworld-chart,#spx-chart,#gold-chart,#btc-chart,#netflix-chart,#whatif-chart,#big-chart{aspect-ratio:460/290;}
+.play-more,#examples-info-block,#scenario-info-block{display:none !important;}
+.play-links{display:flex;gap:var(--sp-3);align-items:center;min-height:var(--tap);margin-top:4px;}
+.play-link{background:none;border:0;padding:0;min-height:var(--tap);font:inherit;font-size:var(--fs-body);font-weight:600;color:var(--ink-soft);cursor:pointer;}
+.play-link::before{content:'\25B8\00a0';color:#8B5CF6;}
+.play-link[aria-expanded=true]::before{content:'\25BE\00a0';}
+.play-backdrop{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.55);}
+.play-modal{position:fixed;left:16px;right:16px;top:12vh;z-index:121;max-height:72vh;overflow:auto;padding:var(--sp-2);border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-raised);color:var(--ink);box-shadow:0 12px 40px rgba(0,0,0,.5);}
+.play-backdrop.hidden,.play-modal.hidden{display:none !important;}
+.play-modal-close{position:absolute;top:6px;right:6px;width:var(--tap);height:var(--tap);background:none;border:0;color:var(--ink-soft);font-size:18px;cursor:pointer;}
+.play-modal-body{padding-right:28px;}
+.play-modal-body p,.play-modal-body li{font-size:var(--fs-body);line-height:1.5;text-align:left;margin:0 0 var(--sp-1);color:var(--ink);}
+.trade-result-sub{margin-top:4px;font-size:var(--fs-small);color:var(--ink-soft);text-align:center;}
+.play-box .trade-result-highlight{margin-top:var(--sp-1);}
+
+.ins-controls .ins-select{flex:1 1 0;min-width:0;max-width:none;min-height:var(--tap);}
+.ins-controls #ins-fav-only{flex:1 0 100%;min-height:40px;}
+#experience-screen .welcome-mission{font-size:var(--fs-body);}
+.funnel-chip-final{min-width:64px;width:auto;padding:0 8px;}
+
+.ins-controls{flex-wrap:nowrap;gap:6px;}
+.ins-controls .ins-select{flex:1 1 0;min-width:0;padding:7px 8px;}
+.ins-controls #ins-fav-only{flex:0 0 var(--tap);width:var(--tap);min-height:var(--tap);padding:0;font-size:18px;}
+#playdata-examples .play-box,#playdata-scenario .play-box,#playdata-biggest .play-box{min-height:452px;}
+#big-chart{aspect-ratio:auto !important;height:calc((min(100vw,520px) - 66px) * 0.6304 + 95px);}
+.learn-link{display:block;margin-top:4px;}
+.learn-next{padding:var(--sp-2);border-color:#8B5CF6;}
+.learn-next-title{font-size:var(--fs-body);font-weight:600;margin-bottom:var(--sp-1);text-align:left;}
+.learn-next-btns{display:flex;flex-direction:column;gap:var(--sp-1);}
+@media (max-width:420px){ #level-stat > span{display:none;} .stats{gap:8px;} }
+
+#playdata-subtabs{gap:6px;flex-wrap:nowrap;}
+#playdata-subtabs .subtab-btn{flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:7px 8px;font-size:13px;white-space:nowrap;min-height:var(--tap);border-radius:var(--radius);}
+#playdata-subtabs .subtab-btn.active{background:var(--paper-raised);color:var(--ink);border-color:#8B5CF6;}
+.sub-badge{flex:0 0 18px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line);display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--ink-soft);}
+.sub-badge::before{content:attr(data-n);}
+.subtab-btn.active .sub-badge{background:#8B5CF6;border-color:#8B5CF6;color:#fff;}
+.subtab-btn.active .sub-badge::before{content:'\2713';}
+#goals-screen .goals-list{gap:6px;margin-top:var(--sp-1);}
+#goals-screen .goal-card{min-height:44px;padding:8px 12px;}
+#goals-screen .home-header p{font-size:var(--fs-small);}
+#goals-screen .goals-bar{padding:var(--sp-2) 0 0;}
+#goals-screen{padding-bottom:8px;}
+#playdata-subtabs .subtab-btn{padding:7px 6px;gap:5px;}
+
+.guide-tabs{gap:6px;flex-wrap:nowrap;justify-content:stretch;}
+.guide-tabs .subtab-btn{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:7px 6px;font-size:13px;white-space:nowrap;min-height:var(--tap);border-radius:var(--radius);}
+.guide-tabs .subtab-btn.active{background:var(--paper-raised);color:var(--ink);border-color:#8B5CF6;}
+#playdata-screen{padding-top:var(--sp-3);}
+#playdata-screen .home-header{margin:0 0 var(--sp-2);text-align:left;}
+#playdata-screen #playdata-subtabs{top:44px;}
 /* 8. calmer text */
 p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.trade-result-desc,.whatif-compare-line{text-align:left;}
 .cross-link-note p,.trade-result-desc,.ins-asof,.big-sub,.progress-sub{font-size:var(--fs-small);}
@@ -1740,6 +1928,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
         <span data-i18n="topbar.score">check score:</span><strong id="score-val">0</strong>
       </div>
     </div>
+    <div class="topbar-progress hidden"><div id="topbar-progress-fill"></div></div>
   </div>
 
   <!-- WELCOME SCREEN -->
@@ -1795,6 +1984,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       </div>
       <div class="didyouknow">
         <div class="didyouknow-title" data-i18n="experience.howTitle">How StockFoundation works</div>
+        <div class="learn-video" style="margin:0 0 16px;"><iframe src="https://www.youtube.com/embed/bYuRX9Z4qgs" title="How StockFoundation works" allowfullscreen loading="lazy"></iframe></div>
         <p class="howitworks-line" data-i18n-html="experience.how0">StockFoundation takes you on a <strong>journey</strong>: <strong>set goals</strong>, <strong>learn</strong> through videos, <strong>test</strong> your knowledge with a quiz, <strong>play</strong> with actual data, and use the <strong>guide</strong> to build a shortlist of interesting stock investments.</p>
         <p class="howitworks-line" data-i18n-html="experience.how1">Every section has <strong>three quiz levels</strong> — Beginner, Intermediate, and Advanced (Advanced is still coming) — each a bit harder than the last.</p>
         <p class="howitworks-line" data-i18n-html="experience.how3">You <strong>earn points</strong> as you go, and once every Beginner section is done, <strong>Intermediate unlocks</strong> — and next, <strong>Advanced</strong>.</p>
@@ -1806,6 +1996,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
 
   <!-- GOALS SCREEN -->
   <div id="goals-screen" class="screen hidden">
+    <button class="goals-continue hidden" id="goals-continue-card"><span class="goals-continue-text"><span class="goals-continue-label"></span><span class="goals-continue-title"></span></span><span class="goals-continue-arrow">&#8250;</span></button>
     <div class="home-header">
       <h1 data-i18n="goals.title">What brings you here?</h1>
       <p data-i18n="goals.subtitle">Pick anything that fits — it just helps us point you to the right sections first.</p>
@@ -1820,38 +2011,45 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
   <div id="home-screen" class="screen hidden">
     <div class="home-header">
       <h1 data-i18n="home.title">Learn to invest</h1>
-      <p id="home-sub" data-i18n="home.defaultSub">Five-minute lessons on the fundamentals — work through each section at your own pace.</p>
     </div>
-    <div id="goals-note" class="goals-note hidden"></div>
     <div id="units-container"></div>
   </div>
 
   <!-- QUIZ SCREEN -->
-  <div id="quiz-screen" class="screen hidden" style="padding:0;">
-    <div class="quiz-top">
-      <button class="exit-btn" id="exit-btn" aria-label="Exit lesson">&times;</button>
-      <div class="progress-track" id="progress-track"></div>
-    </div>
-    <div class="quiz-body">
-      <div id="quiz-intro-box" class="quiz-intro-box hidden">
-        <button class="quiz-intro-btn" id="quiz-intro-toggle" data-i18n="quiz.showSummary">Read/listen to summary first</button>
-        <div id="quiz-intro-block" class="hidden">
-          <p id="quiz-intro-text" class="spx-chart-explainer" style="margin-top:10px;"></p>
-          <button class="quiz-intro-btn" id="quiz-intro-speak-btn" data-i18n="summary.listenBtn">Listen</button>
-        </div>
+  <div id="quiz-screen" class="screen hidden">
+    <div class="learn-card is-current quiz-card">
+      <div class="learn-head quiz-head">
+        <span class="learn-badge" id="quiz-badge">1</span>
+        <span class="learn-head-text"><span class="learn-card-title" id="quiz-head-title"></span><span class="learn-card-status" id="quiz-head-status"></span></span>
+        <button class="exit-btn" id="exit-btn" aria-label="Exit lesson">&times;</button>
       </div>
-      <div class="quiz-eyebrow" id="quiz-eyebrow"></div>
-      <div class="question" id="question-text"></div>
-      <div class="options" id="options-container"></div>
-      <div class="feedback" id="feedback-box">
-        <div class="feedback-head" id="feedback-head"></div>
-        <div id="feedback-text"></div>
+      <div class="quiz-top">
+        <div class="progress-track" id="progress-track"></div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-eyebrow hidden" id="quiz-eyebrow"></div>
+        <div class="question" id="question-text"></div>
+        <div class="options" id="options-container"></div>
+        <div class="feedback" id="feedback-box">
+          <div class="feedback-head" id="feedback-head"></div>
+          <div id="feedback-text"></div>
+        </div>
       </div>
     </div>
     <div class="continue-bar">
       <button class="primary" id="continue-btn" disabled data-i18n="quiz.check">Check</button>
+      <div id="quiz-intro-box" class="quiz-intro-box hidden">
+        <button class="quiz-intro-btn" id="quiz-intro-toggle" data-i18n="quiz.showSummary">Read/listen to summary first</button>
+        <div id="quiz-intro-block" class="hidden">
+          <button class="summary-close" id="quiz-summary-close" aria-label="Close">&times;</button>
+          <p id="quiz-intro-text" class="spx-chart-explainer" style="margin-top:10px;"></p>
+          <button class="quiz-intro-btn" id="quiz-intro-speak-btn" data-i18n="summary.listenBtn">Listen</button>
+        </div>
+      </div>
     </div>
   </div>
+
+  <div id="quiz-summary-backdrop" class="summary-backdrop hidden"></div>
 
   <!-- SUMMARY SCREEN -->
   <div id="summary-screen" class="screen hidden">
@@ -1882,13 +2080,8 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
         </div>
         <div class="learn-more-text hidden" id="learn-more-text"></div>
       </div>
-      <div class="lesson-feedback" id="lesson-feedback">
-        <div class="lesson-feedback-label" id="lesson-feedback-label">What would you like to learn more about here?</div>
-        <textarea id="lesson-feedback-input" rows="2" data-i18n-placeholder="summary.feedbackPlaceholder" placeholder="e.g. more on how dividends get taxed"></textarea>
-        <button class="secondary-btn" id="lesson-feedback-submit" data-i18n="summary.sendFeedback">Send feedback</button>
-        <div class="feedback-thanks hidden" id="lesson-feedback-thanks" data-i18n="summary.feedbackThanks">Thanks — saved for the next update.</div>
-      </div>
-      <button class="primary go" id="back-home-btn" data-i18n="summary.backToPath">Back to path</button>
+      <button class="primary go hidden" id="summary-next-btn" style="margin-bottom:8px;"></button>
+      <button class="secondary-btn" id="back-home-btn" data-i18n="summary.backToPath">Back to path</button>
     </div>
   </div>
 
@@ -1896,37 +2089,41 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
   <div id="learn-screen" class="screen hidden">
     <div class="home-header">
       <h1 data-i18n="learn.title">Learn</h1>
-      <p data-i18n="learn.subtitle">Short videos that give you the basics of each topic before you take the quiz.</p>
+      <p id="home-sub" data-i18n="home.defaultSub">5-minute quizzes, unlock new levels.</p>
     </div>
+    <div id="goals-note" class="goals-note hidden"></div>
+    <div id="learn-progress" class="learn-progress"></div>
     <div id="learn-list" class="learn-list"></div>
   </div>
 
   <!-- PLAY WITH DATA SCREEN -->
   <div id="playdata-screen" class="screen hidden">
     <div class="wip-wrap">
-      <h2 style="margin-bottom:16px;" id="playdata-heading" data-i18n="play.title">Play</h2>
+      <div class="home-header"><h1 id="playdata-heading" data-i18n="play.title">Play with real data</h1></div>
 
       <div class="subtab-row" id="playdata-subtabs">
-        <button class="subtab-btn active" id="subtab-examples" data-subtab="examples" data-i18n="playdata.subtabExamples">Examples</button>
-        <button class="subtab-btn" id="subtab-scenario" data-subtab="scenario" data-i18n="playdata.subtabScenario">Scenario</button>
-        <button class="subtab-btn" id="subtab-biggest" data-subtab="biggest" data-i18n="playdata.subtabBiggest">Biggest companies</button>
+        <button class="subtab-btn active" id="subtab-examples" data-subtab="examples"><i class="sub-badge" data-n="1"></i><span data-i18n="playdata.subtabExamples">Examples</span></button>
+        <button class="subtab-btn" id="subtab-scenario" data-subtab="scenario"><i class="sub-badge" data-n="2"></i><span data-i18n="playdata.subtabScenario">Scenario</span></button>
+        <button class="subtab-btn" id="subtab-biggest" data-subtab="biggest"><i class="sub-badge" data-n="3"></i><span data-i18n="playdata.tabBiggest">Biggest</span></button>
       </div>
 
       <div id="playdata-biggest" class="hidden">
-        <h3 class="big-title" data-i18n="big.title">Largest companies by revenue</h3>
-        <p class="big-sub" data-i18n="big.sub">S&amp;P 100 companies by annual revenue, in billions of euros.</p>
-        <div class="big-pills" id="big-sectors"></div>
-        <div class="big-chart" id="big-chart"></div>
+        <div class="play-box">
+        <div class="play-select-row"><span id="big-market" class="play-select-slot"></span><span id="big-sectors" class="play-select-slot"></span></div>
+        <div class="spx-chart-wrap"><div class="spx-chart-title" data-i18n="big.title">Largest companies by revenue</div><div class="big-chart" id="big-chart"></div></div>
+        <div class="play-below"><p class="play-meta" id="big-note" data-i18n="big.note">S&amp;P 100 · revenue in € billions</p></div>
+        </div>
       </div>
 
       <div id="playdata-examples">
+      <div class="play-box">
       <div class="play-stepper-wrap">
-        <div class="risk-scale"><span data-i18n="playdata.lowerRisk">Lower risk</span><i></i><span data-i18n="playdata.higherRisk">Increased risk</span></div>
         <div class="play-stepper"><button id="play-prev" aria-label="Previous">&#8249;</button><select id="play-select" class="ins-select"><option value="allworld" data-i18n="playdata.allworldTitle">All World ETF</option><option value="spx" data-i18n="playdata.spxTitle">S&amp;P 500</option><option value="gold" data-i18n="playdata.goldTitle">Gold</option><option value="nflx" data-i18n="playdata.nflxTitle">Netflix</option><option value="btc" data-i18n="playdata.btcTitle">Bitcoin</option></select><button id="play-next" aria-label="Next">&#8250;</button></div>
       </div>
       <div class="play-card" id="play-card-allworld">
         <div class="spx-chart-wrap"><div class="spx-chart-title" data-i18n="playdata.allworldTitle">All World ETF</div>
         <div id="allworld-chart"></div></div>
+        <div class="play-below"><div class="risk-scale" style="--p:0.0"><span data-i18n="playdata.lowerRisk">Lower risk</span><i><b class="risk-dot"></b></i><span data-i18n="playdata.higherRisk">Increased risk</span></div></div>
         <p class="spx-chart-explainer" data-i18n="playdata.allworldIntro">The All World ETF is a fund that invests in thousands of stocks worldwide at once, spread across dozens of countries.</p>
         <details class="play-more"><summary data-i18n="playdata.insights">Insights</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.allworldInsight">Steady growth over the last 5 years, with a clear dip in 2022 as interest rates rose and inflation fears spread.</p></details>
       </div>
@@ -1934,6 +2131,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       <div class="play-card hidden" id="play-card-spx">
         <div class="spx-chart-wrap"><div class="spx-chart-title" data-i18n="playdata.spxTitle">S&P 500</div>
         <div id="spx-chart"></div></div>
+        <div class="play-below"><div class="risk-scale" style="--p:0.25"><span data-i18n="playdata.lowerRisk">Lower risk</span><i><b class="risk-dot"></b></i><span data-i18n="playdata.higherRisk">Increased risk</span></div></div>
         <p class="spx-chart-explainer" data-i18n="playdata.spxIntro">The S&P 500 is an index of 500 large U.S. companies, often used as a benchmark for the American stock market.</p>
         <details class="play-more"><summary data-i18n="playdata.insights">Insights</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.spxInsight">Strong growth, largely driven by tech stocks, with a clear dip in 2022 when interest rates rose sharply.</p></details>
       </div>
@@ -1941,6 +2139,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       <div class="play-card hidden" id="play-card-gold">
         <div class="spx-chart-wrap"><div class="spx-chart-title" data-i18n="playdata.goldTitle">Gold</div>
         <div id="gold-chart"></div></div>
+        <div class="play-below"><div class="risk-scale" style="--p:0.5"><span data-i18n="playdata.lowerRisk">Lower risk</span><i><b class="risk-dot"></b></i><span data-i18n="playdata.higherRisk">Increased risk</span></div></div>
         <p class="spx-chart-explainer" data-i18n="playdata.goldIntro">Gold is a precious metal many investors use as a hedge against inflation and uncertainty, rather than for growth.</p>
         <details class="play-more"><summary data-i18n="playdata.insights">Insights</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.goldInsight">A strong rise, especially from 2024 onward, as uncertainty and high inflation pushed investors toward safe havens.</p></details>
       </div>
@@ -1948,6 +2147,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       <div class="play-card hidden" id="play-card-nflx">
         <div class="spx-chart-wrap"><div class="spx-chart-title" data-i18n="playdata.nflxTitle">Netflix</div>
         <div id="netflix-chart"></div></div>
+        <div class="play-below"><div class="risk-scale" style="--p:0.75"><span data-i18n="playdata.lowerRisk">Lower risk</span><i><b class="risk-dot"></b></i><span data-i18n="playdata.higherRisk">Increased risk</span></div></div>
         <p class="spx-chart-explainer" data-i18n="playdata.nflxIntro">Netflix is a single company's stock, not a spread-out fund like the examples above — so its price moves entirely on its own story.</p>
         <details class="play-more"><summary data-i18n="playdata.insights">Insights</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.nflxInsight">A hard climb, but also a crash of over 70% in 2022 after a shock subscriber loss, before rallying over 600% to a new high, then dropping again. A single well-known stock can swing far harder than a diversified fund. This is just one example of a well known stock, you can analyse more under simulation.</p></details>
       </div>
@@ -1955,11 +2155,13 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       <div class="play-card hidden" id="play-card-btc">
         <div class="spx-chart-wrap"><div class="spx-chart-title" data-i18n="playdata.btcTitle">Bitcoin</div>
         <div id="btc-chart"></div></div>
+        <div class="play-below"><div class="risk-scale" style="--p:1.0"><span data-i18n="playdata.lowerRisk">Lower risk</span><i><b class="risk-dot"></b></i><span data-i18n="playdata.higherRisk">Increased risk</span></div></div>
         <p class="spx-chart-explainer" data-i18n="playdata.btcIntro">Bitcoin is a cryptocurrency with no underlying company or government, whose value rests entirely on supply, demand, and belief. It's the best-known cryptocurrency by far — but there are over 10,000 different cryptocurrencies out there.</p>
         <details class="play-more"><summary data-i18n="playdata.insights">Insights</summary><p class="spx-chart-explainer" style="margin-top:6px;" data-i18n="playdata.btcInsight">Huge swings — sharp peaks like late 2024, but also steep drops, like the 2022 "crypto winter".</p></details>
       </div>
 
-      <button class="quiz-intro-btn" id="examples-info-toggle" style="margin-top:8px;" data-i18n="playdata.showIntroduction">Show introduction</button>
+      <div class="play-links"><button type="button" class="play-link" id="play-link-insights" data-i18n="playdata.linkInsights">Insights</button><button type="button" class="play-link" id="play-link-intro" data-i18n="playdata.linkIntro">Introduction</button></div>
+      </div>
       <div id="examples-info-block" class="hidden">
         <p data-i18n="playdata.intro">A few real examples to get a feel for how different investment types have actually moved over the last years.</p>
         <p data-i18n="playdata.riskOrderNote">These examples are ordered roughly from lower risk — broad and diversified — to higher risk, ending with a single stock and a single cryptocurrency.</p>
@@ -1972,20 +2174,8 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       </div>
 
       <div id="playdata-scenario" class="hidden">
-      <div class="whatif-card">
-        <div class="spx-chart-wrap">
-          <div class="spx-chart-title" id="whatif-chart-title"></div>
-        <div id="whatif-chart" class="whatif-chart-large"></div>
-        </div>
-        <div id="whatif-chart-legend" class="whatif-chart-legend hidden"></div>
-        <div id="whatif-chart-note" class="spx-chart-caption hidden" data-i18n="playdata.chartIndexedNote">Both lines indexed to 100 at the start, so they can be compared directly.</div>
-        <div id="whatif-result" class="trade-result-highlight"></div>
-        <button class="quiz-intro-btn play-custom-btn" id="whatif-custom-toggle" aria-expanded="false" data-i18n="playdata.customize">Customize</button>
-        <div id="whatif-custom" class="hidden">
-        <div class="whatif-controls">
-          <label class="whatif-field">
-            <span data-i18n="playdata.assetLabel">Asset</span>
-            <select id="whatif-asset">
+      <div class="play-box">
+      <div class="play-stepper-wrap"><div class="play-stepper"><select id="whatif-asset" class="ins-select">
               <optgroup label="ETFs" data-i18n-label="playdata.groupEtfs">
                 <option value="allworld" selected data-i18n="playdata.assetAllworld">ETF (All World)</option>
                 <option value="spx" data-i18n="playdata.assetStock">Stock market (S&P 500)</option>
@@ -2012,8 +2202,19 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
                 <option value="meta" data-i18n="playdata.assetMeta">Individual stock (Meta)</option>
                 <option value="nke" data-i18n="playdata.assetNke">Individual stock (Nike)</option>
               </optgroup>
-            </select>
-          </label>
+            </select></div></div>
+      <div class="whatif-card">
+        <div class="spx-chart-wrap">
+          <div class="spx-chart-title" id="whatif-chart-title"></div>
+        <div id="whatif-chart" class="whatif-chart-large"></div>
+        </div>
+        <div class="play-below"><p class="play-meta" id="whatif-meta"></p></div>
+        <div id="whatif-chart-legend" class="whatif-chart-legend hidden"></div>
+        <div id="whatif-chart-note" class="spx-chart-caption hidden" data-i18n="playdata.chartIndexedNote">Both lines indexed to 100 at the start, so they can be compared directly.</div>
+        <div id="whatif-result" class="trade-result-highlight"></div>
+        <div class="play-links"><button type="button" class="play-link" id="whatif-custom-toggle" aria-expanded="false" data-i18n="playdata.customize">Customize</button><button type="button" class="play-link" id="play-link-expl" data-i18n="playdata.linkExpl">Explanation</button></div>
+        <div id="whatif-custom" class="hidden">
+        <div class="whatif-controls">
           <label class="whatif-field">
             <span data-i18n="playdata.compareLabel">Compare with</span>
             <select id="whatif-compare">
@@ -2079,7 +2280,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
         </div>
       </div>
 
-      <button class="subtab-btn" id="scenario-info-toggle" style="margin-top:20px;" data-i18n="playdata.showExplanation">Show explanation</button>
+      </div>
       <div id="scenario-info-block" class="hidden">
         <p class="whatif-questions-heading" data-i18n="playdata.questionsHeading">These are the questions you can answer:</p>
         <p class="spx-chart-explainer" style="margin-top:0;" data-i18n="playdata.whatifQuestion">What if I bought an ETF, stock, gold or crypto? What if I bought once at a specific moment? What if I bought a fixed amount per month? What would be the gain or loss today?</p>
@@ -2097,6 +2298,9 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
     </div>
   </div>
   </div>
+
+  <div id="play-modal-backdrop" class="play-backdrop hidden"></div>
+  <div id="play-modal" class="play-modal hidden" role="dialog" aria-modal="true"><button type="button" class="play-modal-close" id="play-modal-close" aria-label="Close">✕</button><div id="play-modal-body" class="play-modal-body"></div></div>
 
   <!-- PROGRESS SCREEN -->
   <div id="progress-screen" class="screen hidden">
@@ -2140,23 +2344,24 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
 
   <!-- GUIDE SCREEN -->
   <div id="guide-screen" class="screen hidden">
-    <div class="subtab-row guide-tabs">
-      <button class="subtab-btn active" id="guide-tab-visual" data-i18n="guide.tabVisual">Visual guide</button>
-      <button class="subtab-btn " id="guide-tab-table" data-i18n="guide.tabTable">All stocks table</button>
-    </div>
     <div class="home-header guide-head">
       <h1 data-i18n="guide.title">Guide - from industry to shortlist</h1>
+    </div>
+    <div class="subtab-row guide-tabs">
+      <button class="subtab-btn active" id="guide-tab-visual"><i class="sub-badge" data-n="1"></i><span data-i18n="guide.tabVisual">Visual guide</span></button>
+      <button class="subtab-btn" id="guide-tab-table"><i class="sub-badge" data-n="2"></i><span data-i18n="guide.tabTable">All stocks table</span></button>
     </div>
     <label class="whatif-field guide-filter">
       <span data-i18n="guide.filterLabel">Select industry</span>
       <select id="guide-industry">
-        <option value="automotive" data-i18n="guide.ind.automotive">Automotive (data soon)</option>
+        <option value="automotive" data-i18n="guide.ind.automotive">Automotive</option>
         <option value="consumer" selected data-i18n="guide.ind.consumer">Consumer &amp; retail</option>
-        <option value="energy" data-i18n="guide.ind.energy">Energy (data soon)</option>
-        <option value="financial" data-i18n="guide.ind.financial">Financial (data soon)</option>
-        <option value="technology" data-i18n="guide.ind.technology">Technology (data soon)</option>
+        <option value="energy" data-i18n="guide.ind.energy">Energy</option>
+        <option value="financial" data-i18n="guide.ind.financial">Financial</option>
+        <option value="technology" data-i18n="guide.ind.technology">Technology</option>
       </select>
     </label>
+    <p class="funnel-legend" data-i18n="guide.legend">Greyed-out stocks are eliminated; the number shows in which step. Tap a stock for the reason. Example only, not advice.</p>
     <div class="funnel" id="guide-funnel">
       <div class="funnel-stage funnel-s0">
         <div class="funnel-chips funnel-chips-5" id="funnel-top"></div>
@@ -2209,21 +2414,19 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
 
   <!-- INSIGHTS SCREEN -->
   <div id="insights-screen" class="screen hidden">
+    <div class="home-header guide-head">
+      <h1 data-i18n="guide.title">Guide - from industry to shortlist</h1>
+    </div>
     <div class="subtab-row guide-tabs">
-      <button class="subtab-btn " id="ins-tab-visual" data-i18n="guide.tabVisual">Visual guide</button>
-      <button class="subtab-btn active" id="ins-tab-table" data-i18n="guide.tabTable">All stocks table</button>
+      <button class="subtab-btn" id="ins-tab-visual"><i class="sub-badge" data-n="1"></i><span data-i18n="guide.tabVisual">Visual guide</span></button>
+      <button class="subtab-btn active" id="ins-tab-table"><i class="sub-badge" data-n="2"></i><span data-i18n="guide.tabTable">All stocks table</span></button>
     </div>
-    <div class="subtab-row ins-lists">
-      <button class="subtab-btn active" id="ins-list-sp100">S&amp;P 100</button>
-      <button class="subtab-btn" id="ins-list-sp500">S&amp;P 500</button>
-      <button class="subtab-btn" id="ins-list-eurostoxx50">Euro Stoxx 50</button>
-      <button class="subtab-btn" id="ins-list-etf">ETF</button>
-    </div>
-    <h2 class="ins-title" data-i18n="insights.title">All stocks table</h2>
     <p class="ins-asof" id="ins-asof"></p>
+    <div class="ins-search"><input type="search" id="ins-search" class="ins-search-input" data-i18n-placeholder="insights.search" placeholder="Search a stock…" autocomplete="off" aria-label="Search a stock"><div id="ins-search-results" class="ins-search-results hidden"></div></div>
     <div class="ins-controls">
+      <select id="ins-list-select" class="ins-select" aria-label="Market"><option value="sp100">S&amp;P 100</option><option value="sp500">S&amp;P 500</option><option value="eurostoxx50">Euro Stoxx 50</option><option value="etf">ETF</option></select>
       <select id="ins-sector" class="ins-select" aria-label="Industry"></select>
-      <button class="subtab-btn" id="ins-fav-only" data-i18n="insights.favOnly">&#9733; Favorites only</button>
+      <button class="subtab-btn" id="ins-fav-only" aria-label="Favorites only" title="Favorites only">&#9733;</button>
     </div>
     <div class="ins-wrap">
       <table class="ins-table">
@@ -2240,7 +2443,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
   <div id="feedback-screen" class="screen hidden">
     <div class="home-header">
       <h1 data-i18n="feedback.title">Feedback</h1>
-      <p data-i18n="feedback.subtitle">Tell us what to add, fix, or explain better — every note helps shape the next section.</p>
+      <p data-i18n="feedback.subtitle">Tell us what to add, fix or explain.</p>
     </div>
 
     <div class="feedback-form">
@@ -2250,17 +2453,11 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       <div class="feedback-section-label" style="margin-top:10px;" data-i18n="feedback.topicsTitle">Which main topics would you like to learn more about?</div>
       <div class="topics-list" id="topics-list"></div>
 
-      <div class="feedback-section-label" style="margin-top:10px;" data-i18n="feedback.nameVoteTitle">What is a good app name?</div>
-      <p class="spx-chart-explainer" style="margin-top:0;" data-i18n="feedback.nameVoteSubtitle">Pick as many as you like — or suggest your own below.</p>
-      <div class="topics-list" id="name-vote-list"></div>
-      <input type="text" id="name-vote-custom" style="margin-top:10px;" data-i18n-placeholder="feedback.nameVoteCustomPlaceholder" placeholder="Your own suggestion (optional)">
-
       <div class="feedback-section-label" style="margin-top:10px;" data-i18n="feedback.anythingElse">Anything else?</div>
-      <textarea id="general-feedback-input" rows="4" data-i18n-placeholder="feedback.placeholder" placeholder="What should StockFoundation cover next, or what's not working?"></textarea>
+      <textarea id="general-feedback-input" rows="2" data-i18n-placeholder="feedback.placeholder" placeholder="What should StockFoundation cover next, or what's not working?"></textarea>
 
       <button class="primary go" id="general-feedback-submit" data-i18n="feedback.send">Send feedback</button>
       <div class="feedback-thanks hidden" id="general-feedback-thanks" data-i18n="feedback.thanks">Thanks — your feedback is saved.</div>
-      <p class="feedback-disclaimer" id="feedback-disclaimer">Feedback stays on this device for now — there's no server behind this proof of concept yet.</p>
     </div>
 
     <button class="quiz-intro-btn" id="feedback-summary-toggle" data-i18n="feedback.showResults">Show what others are saying</button>
@@ -2283,10 +2480,6 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
   <button class="nav-item" id="nav-learn" data-target="learn">
     <span class="nav-icon" id="nav-learn-icon"></span>
     <span data-i18n="nav.learn">Learn</span>
-  </button>
-  <button class="nav-item" id="nav-quiz" data-target="home">
-    <span class="nav-icon" id="nav-quiz-icon"></span>
-    <span data-i18n="nav.quiz">Quiz</span>
   </button>
   <button class="nav-item" id="nav-play" data-target="playdata">
     <span class="nav-icon" id="nav-play-icon"></span>
