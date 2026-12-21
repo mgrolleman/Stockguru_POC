@@ -8,54 +8,54 @@
       questions:[
         {
           q:"When you buy a share of stock, what are you actually buying?",
-          options:["A loan to the company","A small ownership stake in the company","A guaranteed dividend payment","A seat on the board"],
-          correct:1,
+          options:["A small ownership stake","A loan to the company","A guaranteed yearly dividend payment","A seat on the board"],
+          correct:0,
           explain:"A share represents partial ownership of a company. As an owner, you're entitled to a slice of its profits and assets — though never a guaranteed one."
         },
         {
           q:"If a stock you own goes up in price, what does that mean for you?",
-          options:["The extra money is automatically transferred to your bank account","Your shares are now worth more on paper — you only actually make money once you sell them again on a platform","The company sends you a cash bonus","Nothing, until the company makes an announcement"],
-          correct:1,
+          options:["Your shares are worth more on paper — you only earn real money once you sell","The company sends you a cash bonus","Nothing, until the company makes an announcement","The extra money is automatically transferred to your bank account within a few days"],
+          correct:0,
           explain:"A rising price only means your shares are worth more on paper — that's called an \u201Cunrealized\u201D gain. You only actually make money once you sell your shares again on a platform; only then does it become real, realized profit."
         },
         {
           q:"What is a dividend?",
-          options:["A fee charged to trade stocks","A portion of company profit paid to shareholders","The price you pay for a share","A tax on stock market gains"],
-          correct:1,
+          options:["A portion of company profit paid to shareholders","The price you pay for a share","A fee that brokers charge for every trade you make","A tax on stock market gains"],
+          correct:0,
           explain:"Not every company pays one — many reinvest profits into growth instead. When they do, it's cash paid straight to shareholders, usually every quarter."
         },
         {
           q:"What is the stock market, in plain terms?",
-          options:["A single building where stocks are printed","A government agency that sets stock prices","A marketplace where investors buy and sell shares","A savings account for company profits"],
+          options:["A single building where stocks are printed","A government agency that decides daily stock prices","A marketplace where investors buy and sell shares","A savings account for company profits"],
           correct:2,
           explain:"It's a network of exchanges — like the NYSE or Nasdaq — where buyers and sellers agree on a price for shares, all day, every trading day."
         },
         {
           q:"If a company's stock price drops, what happens to your shares?",
-          options:["They're automatically converted to cash","You still own the same number of shares, just worth less","The company takes them back","You owe the company money"],
-          correct:1,
+          options:["You still own the same number of shares, just worth less","The company takes them back","They're automatically sold and converted to cash in your account","You owe the company money"],
+          correct:0,
           explain:"Ownership doesn't change with price. You still hold the same shares — their market value has just fallen, on paper, until you sell."
         }
       ],
       intermediate:[
         {
           q:"If a company goes bankrupt, where do common shareholders rank in getting paid back?",
-          options:["First, before all creditors","After bondholders and other creditors are paid","At the same time as employees' wages","Shareholders are guaranteed a fixed payout"],
-          correct:1,
+          options:["First, before all creditors","At the same time as employees' wages","After bondholders and other creditors are paid","Shareholders are guaranteed a fixed payout every quarter"],
+          correct:2,
           explain:"Common shareholders sit last in line — bondholders and other creditors get paid first, part of why stocks carry more risk than bonds."
         },
         {
           q:"What does it mean if a company issues \u201Cpreferred stock\u201D?",
-          options:["A class of shares with typically fixed dividends and priority over common stock, but usually no voting rights","A stock only insiders can buy","A guaranteed loan","A stock that can't lose value"],
-          correct:0,
+          options:["A special class of stock that only company insiders, founders and employees are allowed to buy","A stock that can't lose value","Shares with typically fixed dividends and priority over common stock, but no voting rights","A guaranteed loan"],
+          correct:2,
           explain:"Preferred shares sit between bonds and common stock — steadier income and priority in a payout, but usually you give up a vote."
         }
       ],
       advanced:[
         {
           q:"A stock buyback (share repurchase) typically does what to existing shareholders?",
-          options:["Dilutes their ownership","Reduces the number of shares outstanding, increasing each remaining share's proportional ownership","Forces them to sell","Has no effect on ownership"],
-          correct:1,
+          options:["Reduces shares outstanding, so each remaining share is a bigger slice of the company","Has no effect on ownership","Forces them to sell","Dilutes their ownership, because the company now has fewer shares to spread value over"],
+          correct:0,
           explain:"By retiring shares, a company shrinks the share count — so each remaining share represents a slightly bigger slice of the company."
         }
       ]
@@ -67,65 +67,77 @@
       questions:[
         {
           q:"What's a \u201Cbull market\u201D?",
-          options:["A period of falling prices","A period of rising prices and optimism","A market only for commodities","A single day of high trading volume"],
-          correct:1,
+          options:["A market only for commodities","A period of falling prices","A period of rising prices and optimism","A single day of exceptionally high trading volume"],
+          correct:2,
           explain:"Bull markets are sustained upswings, usually tied to growth and confidence. A bear market is its counterpart — a sustained downturn."
         },
         {
           q:"What mainly determines a stock's price at any moment?",
-          options:["The company's founding date","What buyers are willing to pay and sellers willing to accept","A fixed number set by the exchange","The average price over the last decade"],
-          correct:1,
+          options:["A fixed number set by the exchange","The average price over the last decade","The price the company's founders set on its first day","What buyers will pay and sellers will accept"],
+          correct:3,
           explain:"Prices move on supply and demand, moment to moment — shaped by earnings, news, and shifting expectations about the future."
         },
         {
           q:"What does \u201Cvolatility\u201D mean in investing?",
-          options:["How often a company changes its name","How much a price swings up and down over time","The total value of a company","How many shares are available to buy"],
-          correct:1,
+          options:["How many shares are available to buy","How often a company changes its name","The total value of a company's outstanding shares","How much a price swings up and down over time"],
+          correct:3,
           explain:"A volatile stock swings sharply in price; a stable one moves gradually. Higher volatility usually means higher risk — and higher potential reward."
         },
         {
           q:"What is a stock market index, like the S&P 500?",
-          options:["A single company's stock","A basket tracking the performance of many stocks together","A type of bond","A government-set price ceiling"],
-          correct:1,
+          options:["A price ceiling that the government sets on stocks","The stock of a single large company","A basket tracking many stocks together","A type of bond"],
+          correct:2,
           explain:"An index bundles many stocks — the S&P 500 tracks roughly 500 large U.S. companies — to give a snapshot of \u201Cthe market,\u201D not just one stock."
         },
         {
           q:"A company's \u201Cmarket cap\u201D is calculated as:",
-          options:["Revenue minus expenses","Share price \u00D7 total number of shares","Total employees \u00D7 average salary","Annual profit \u00F7 dividend yield"],
-          correct:1,
+          options:["Share price \u00D7 total number of shares","Annual profit ÷ the dividend yield of the year","Revenue minus expenses","Total employees \u00D7 average salary"],
+          correct:0,
           explain:"Market capitalization is the value the market assigns a company — a $50 share price with 2 billion shares outstanding is a $100 billion market cap."
         }
       ],
       intermediate:[
         {
           q:"What's a \u201Ccorrection\u201D in market terminology?",
-          options:["A 10%+ drop from a recent high","Any single down day","A change in a company's earnings report","An adjustment to a stock's ticker symbol"],
-          correct:0,
+          options:["A change in a company's earnings report","A 10%+ drop from a recent high","Any single down day","An adjustment to a stock's ticker symbol"],
+          correct:1,
           explain:"A correction is a decline of roughly 10% or more from a recent peak — smaller and more common than a full bear market."
         },
         {
-          q:"What does \u201Cliquidity\u201D mean for a stock?",
-          options:["How much debt the company carries","How easily you can buy or sell it without moving the price much","The company's cash reserves","The dividend payout ratio"],
-          correct:1,
-          explain:"A liquid stock trades often with many buyers and sellers, so you can enter or exit without big price swings from your own trade."
-        },
-        {
           q:"Why can a stock keep falling even after strong earnings?",
-          options:["Earnings never affect price","The results still missed what the market had already priced in as expectations","It's illegal to fall after good earnings","The exchange fixes the price for a day"],
-          correct:1,
+          options:["The exchange fixes the price for a day","It's illegal for a stock to fall after a company reports good earnings","The results still missed what the market had already priced in","Earnings never affect price"],
+          correct:2,
           explain:"Prices react to results versus expectations, not results in isolation — even \u201Cgood\u201D earnings can miss a high bar and send a stock down."
         },
         {
           q:"When a central bank raises interest rates to fight inflation, what does that typically do to stock prices?",
-          options:["Stock prices usually rise, since higher rates mean businesses earn more","Stock prices often fall, since borrowing gets pricier and future profits are worth less today","Stock prices are completely unaffected by interest rates","Interest rates only affect bond prices, never stocks"],
+          options:["Stock prices usually rise, since higher rates mean businesses earn much more on their cash","Stock prices often fall, since borrowing gets pricier and future profits are worth less","Interest rates only affect bond prices, never stocks","Stock prices are completely unaffected by interest rates"],
           correct:1,
           explain:"Higher rates raise borrowing costs for companies and consumers, and make future profits worth less in today's money — both tend to weigh on stock valuations, which is why markets often react negatively to rate hikes."
+        },
+        {
+          q:"What does “competitor risk” mean when you look at a stock?",
+          options:["Rivals can win over its customers and squeeze its profits", "The chance that the company's top managers leave to work for a rival firm", "The risk that a competitor's share price rises faster than the company's own price", "The fee a company pays to compete with other companies listed on the same exchange"],
+          correct:0,
+          explain:"Competitor risk is how easily others can take a company's place. Firms with a strong brand, patents or loyal customers are harder to replace. In Guide, this is the Competitor risk step."
+        },
+        {
+          q:"Why is it smarter to compare stocks within the same industry than across industries?",
+          options:["Stocks in different industries are not allowed to be listed on the same exchange", "Industries with more famous brands always have the highest share prices, whatever their profits", "Normal P/E and margin levels differ per industry, so similar companies compare fairly", "Comparing within one industry is a legal requirement for anyone who invests"],
+          correct:2,
+          explain:"A bank and a software firm have very different profit margins and valuations, so a “cheap” P/E means little across industries. That's why Guide starts by asking you to pick an industry."
+        },
+        {
+          q:"What does an analyst consensus like “Buy” or “Hold” tell you?",
+          options:["A promise from the stock exchange itself that the share price will rise", "The share of all investors who already own the stock and plan to keep it", "A rating from the government that decides whether you may buy the stock", "The combined opinion of analysts, which can still be wrong"],
+          correct:3,
+          explain:"The consensus is the combined opinion of professional analysts. A Hold or Sell is a warning sign, but analysts are often wrong, so it should never be the only reason to decide. In Guide, this feeds the Future outlook step."
         }
       ],
       advanced:[
         {
           q:"What does the Consumer Confidence Index measure, and why do investors watch it?",
-          options:["How confident central bankers are in their own policies","How optimistic households feel about the economy and their own finances — a signal for future spending","The stock market's overall trading volume","How many new companies are listed on an exchange"],
+          options:["How confident central bankers feel about their own interest rate policies","How optimistic households feel about the economy and their finances","The stock market's overall trading volume","How many new companies are listed on an exchange"],
           correct:1,
           explain:"It's a survey-based gauge of household optimism. Since consumer spending drives a large share of economic activity, a rising index often hints at stronger future spending — and a falling one can be an early warning sign."
         },
@@ -137,13 +149,13 @@
         },
         {
           q:"In the 2008 financial crisis, a wave of mortgage defaults badly damaged major banks. What generally happens to stock prices during this kind of systemic crisis?",
-          options:["Prices spike upward on the uncertainty","Prices tend to fall sharply, as fear and forced selling spread across markets","Prices stay completely flat, since crises don't affect stocks","Only bank stocks are affected; every other sector is untouched"],
-          correct:1,
+          options:["Prices stay completely flat, since crises don't affect the stock market","Only bank stocks are affected; every other sector is untouched","Prices tend to fall sharply, as fear and forced selling spread","Prices spike upward on the uncertainty"],
+          correct:2,
           explain:"2008 saw broad, sharp declines — not just in bank stocks. Fear and forced selling tend to spread across nearly every sector during a systemic financial crisis, not just the one at the center of it."
         },
         {
           q:"If a country unexpectedly reports much higher unemployment than economists forecast, what's the typical initial reaction in the stock market?",
-          options:["Prices usually rise, since fewer people working saves companies money","Prices often fall, since it signals a weakening economy and lower future spending","Stock prices are never affected by employment data","It only affects the currency, never stocks"],
+          options:["Stock prices are never affected by employment data","Prices often fall, since it signals a weakening economy and lower spending","It only affects the currency, never stocks","Prices usually rise, since fewer people working means lower costs for companies"],
           correct:1,
           explain:"Weak employment data suggests the economy may be slowing, which can mean lower consumer spending and weaker company earnings ahead — a combination markets typically price in quickly, and negatively."
         }
@@ -156,53 +168,71 @@
       questions:[
         {
           q:"What does a stock's P/E (price-to-earnings) ratio tell you?",
-          options:["How many shares are traded per day","How much investors are paying for each dollar of the company's profit","The company's total debt","The dividend paid per share"],
-          correct:1,
+          options:["The dividend paid per share","How many of the company's shares are traded per day on the exchange","The company's total debt","How much investors pay for each dollar of the company's profit"],
+          correct:3,
           explain:"A P/E of 20 means investors are paying $20 for every $1 of annual earnings — a rough gauge of whether a stock looks expensive relative to its profits."
         },
         {
           q:"What is EPS (earnings per share)?",
-          options:["A company's total profit divided by its number of outstanding shares","The price you pay for one share","The exchange fee per trade","A company's total revenue"],
+          options:["Total profit divided by the number of shares outstanding","The exchange fee per trade","A company's total revenue","The price you pay today to buy one single share of the company"],
           correct:0,
           explain:"EPS translates total profit into a per-share figure, making it easier to compare profitability across companies of very different sizes."
         },
         {
           q:"What's the difference between a market order and a limit order?",
-          options:["Market orders execute immediately at the current price; limit orders only execute at a price you set","They're two names for the same thing","Limit orders are only for selling","Market orders can only be placed once a day"],
+          options:["Market orders execute at once at the current price; limit orders only at a price you set","They're two names for the same type of order, used by different brokers around the world","Limit orders are only for selling","Market orders can only be placed once a day"],
           correct:0,
           explain:"A market order prioritizes speed — you get the current price. A limit order prioritizes price — it only fills at the level you specify."
         },
         {
           q:"Why does compound interest matter so much for long-term investors?",
-          options:["It doesn't — it's only relevant to savings accounts","Returns earn returns on top of returns, so growth accelerates over time","It guarantees a fixed rate every year","It only applies to bonds"],
-          correct:1,
+          options:["It only applies to bonds","It guarantees a fixed rate every year","Returns earn returns on top of returns, so growth accelerates","It doesn't — it's only relevant to savings accounts and bonds"],
+          correct:2,
           explain:"Reinvested gains generate their own gains. Over decades, that compounding effect often drives more wealth than the amount originally invested."
         },
         {
           q:"What does dividend yield measure?",
-          options:["A stock's annual dividend payment as a percentage of its share price","The number of dividends paid per year","The total dollar amount a company pays in dividends","The tax rate on dividend income"],
-          correct:0,
+          options:["The tax rate on dividend income","The total dollar amount a company pays in dividends","Annual dividend as a percentage of the share price","The number of dividends paid per year"],
+          correct:2,
           explain:"A $2 annual dividend on a $50 stock is a 4% yield — it lets you compare dividend income across stocks regardless of their price."
         }
       ],
       intermediate:[
         {
           q:"A stock with a very low P/E compared to its industry could mean:",
-          options:["It's always a bargain","It might be undervalued — or the market may be pricing in real problems ahead","It has no earnings","It pays no tax"],
-          correct:1,
+          options:["It pays no tax","It has no earnings","It might be undervalued — or the market sees real problems ahead","It's always a bargain, because prices of cheap stocks always recover over time"],
+          correct:2,
           explain:"A cheap-looking P/E can be a genuine opportunity or a warning sign — it takes more digging to tell which."
         },
         {
-          q:"What does \u201CP/B\u201D (price-to-book) ratio compare?",
-          options:["Share price to the company's net asset value on its books","Share price to its brand value","Share price to its stock ticker length","Share price to CEO salary"],
+          q:"A company has €200 million in revenue and €30 million in net profit. What is its net profit margin?",
+          options:["30%", "15%", "6.7%", "85%"],
+          correct:1,
+          explain:"Net profit margin = net profit ÷ revenue: €30m ÷ €200m = 15%. It shows how much of every euro of sales stays as profit. In Guide, 15% or more counts as healthy and under 5% as fragile."
+        },
+        {
+          q:"What is the difference between a trailing P/E and a forward P/E?",
+          options:["Trailing uses last year's profit, forward uses the profit analysts expect", "Trailing is for bonds and funds, forward is only for shares of single companies", "Forward P/E includes the dividend, while trailing P/E leaves the dividend out", "They only differ in which stock exchange publishes the number each day"],
           correct:0,
-          explain:"P/B compares market price to accounting book value — useful for asset-heavy businesses like banks or real estate."
+          explain:"Trailing P/E looks back at the last 12 months of profit. Forward P/E uses expected profit, so it says more about what you are paying for the future. Guide's App rating uses the forward P/E."
+        },
+        {
+          q:"A stock is 35% below its 3-year high. What does that tell you on its own?",
+          options:["It is a guaranteed bargain, because prices always recover to their old high", "The company is almost certainly going bankrupt and should be avoided", "It is overpriced, because only rising stocks are worth owning", "It is cheaper than before, but you still need to check why"],
+          correct:3,
+          explain:"A big drop can mean a bargain or a company in real trouble. That's why Guide combines the drop with P/E, profit margin and outlook before a stock reaches the shortlist. The Historical potential step starts by looking at how far a stock is below its high."
+        },
+        {
+          q:"Why is revenue alone not enough to judge a company?",
+          options:["Revenue is the same number as profit, just reported under another name", "A company can sell a lot and still make little or no profit", "Revenue only counts for banks, while other companies report something else", "Revenue changes every second, so it can never be compared between companies"],
+          correct:1,
+          explain:"Revenue is total sales; profit is what remains after costs. High revenue with a thin margin is a warning sign. That's why the Guide table shows revenue next to the margin."
         }
       ],
       advanced:[
         {
           q:"Why might two analysts disagree sharply on a stock's \u201Cfair value\u201D?",
-          options:["One of them made a math error by definition","Valuation depends on assumptions about future growth and risk, which reasonably differ","Fair value is a fixed number set by regulators","Only one analyst is allowed to be right"],
+          options:["One of them made a math error by definition","Valuation depends on assumptions about future growth and risk","Fair value is a single fixed number that regulators calculate and publish","Only one analyst is allowed to be right"],
           correct:1,
           explain:"Valuation isn't a single formula — it's built on assumptions about the future, so reasonable analysts can land on different numbers."
         }
@@ -215,60 +245,60 @@
       questions:[
         {
           q:"What is the main difference between owning a company stock and owning a government bond?",
-          options:["A stock is ownership with variable returns; a bond is a loan with a set interest payment","They are the same, just different names","Bonds can only be purchased by governments","Stocks are always safer than bonds"],
-          correct:0,
+          options:["They are the same thing, just sold under different names by different kinds of brokers","Stocks are ownership with variable returns; bonds are loans with set interest","Stocks are always safer than bonds","Bonds can only be purchased by governments"],
+          correct:1,
           explain:"Stocks make you a part-owner riding the company's ups and downs. Bonds make you a lender, typically for a fixed interest rate over a set term."
         },
         {
           q:"What is an ETF (exchange-traded fund)?",
-          options:["A single company's stock","A basket of many assets — like stocks or bonds — that trades on an exchange like a single stock","A type of savings account","A cryptocurrency"],
-          correct:1,
+          options:["A type of savings account offered by banks, with a fixed yearly interest rate","A cryptocurrency","A basket of many assets that trades on an exchange like a single stock","A single company's stock"],
+          correct:2,
           explain:"An ETF bundles many holdings into one tradeable security, giving instant diversification without buying each underlying asset separately."
         },
         {
           q:"What role do gold and silver typically play in a portfolio?",
-          options:["High-growth assets expected to multiply quickly","A store of value some investors use to hedge against inflation or uncertainty","A type of company stock","A guaranteed fixed income"],
+          options:["A type of company stock","A store of value some investors use to hedge against inflation","A guaranteed fixed income","High-growth assets that are expected to multiply in value very quickly"],
           correct:1,
           explain:"Precious metals don't produce earnings or interest — they're usually held as a hedge, and their price is driven by supply, demand, and sentiment."
         },
         {
           q:"What makes cryptocurrency different from a traditional stock?",
-          options:["It represents no ownership in a company and isn't backed by company earnings or government-issued currency","It always pays a dividend","It's regulated identically to stocks worldwide","It has no price volatility"],
+          options:["It represents no ownership and isn't backed by earnings or government currency","It always pays a dividend","It's regulated in exactly the same way as stocks, in every country around the world","It has no price volatility"],
           correct:0,
           explain:"Crypto isn't a claim on a company's profits — its value comes from supply, demand, and belief in the underlying network, a fundamentally different asset class."
         },
         {
           q:"Which of these is generally considered the most conservative, income-focused investment type?",
-          options:["Cryptocurrency","Government bonds","Individual growth stocks","Precious metals"],
-          correct:1,
+          options:["Cryptocurrency","Precious metals","Individual growth stocks","Government bonds"],
+          correct:3,
           explain:"Government bonds, especially from stable economies, are typically viewed as lower-risk — steady, predictable interest rather than high growth potential."
         }
       ],
       intermediate:[
         {
           q:"Why might an investor hold both stocks and bonds together?",
-          options:["Bonds and stocks often behave differently in downturns, so mixing them can smooth overall portfolio swings","It's required by every broker","Bonds always outperform stocks","There's no reason, they're identical"],
-          correct:0,
+          options:["It's required by every broker","There's no real reason, because bonds and stocks always move in exactly the same way","Bonds always outperform stocks","Bonds and stocks often behave differently in downturns, smoothing portfolio swings"],
+          correct:3,
           explain:"Bonds have historically cushioned some stock downturns, which is why a mixed strategy is common for balancing growth and stability."
         },
         {
           q:"What's a key structural risk specific to many crypto assets that traditional stocks don't share?",
-          options:["Exchange or wallet security and custody risk, alongside limited regulatory protection","They can never be sold","They are only available on weekdays","They pay corporate taxes"],
-          correct:0,
+          options:["They can only be traded on weekdays, during normal stock market opening hours","They can never be sold","Exchange or wallet security risk, alongside limited regulatory protection","They pay corporate taxes"],
+          correct:2,
           explain:"Beyond price swings, crypto adds risks around exchange hacks, lost keys, and thinner regulatory safety nets compared to listed securities."
         },
         {
           q:"Roughly how many stocks, ETFs, and cryptocurrencies exist worldwide today?",
-          options:["About 60,000 stocks, 15,000 ETFs, and over 10,000 cryptocurrencies","About 10,000 stocks, 60,000 ETFs, and 500 cryptocurrencies","About 500 stocks, 5,000 ETFs, and 60,000 cryptocurrencies","About 1,000 stocks, 1,000 ETFs, and 1,000 cryptocurrencies"],
-          correct:0,
+          options:["About 10,000 stocks, 60,000 ETFs, and fewer than 500 cryptocurrencies","About 60,000 stocks, 15,000 ETFs, and 10,000+ cryptocurrencies","About 500 stocks, 5,000 ETFs, and 60,000 cryptocurrencies","About 1,000 stocks, 1,000 ETFs, and 1,000 cryptocurrencies"],
+          correct:1,
           explain:"There are roughly 60,000 publicly listed companies worldwide, about 15,000 ETFs, and — as covered with Bitcoin above — well over 10,000 different cryptocurrencies. That's a lot of choice, which is exactly why diversification and knowing what you're buying matters."
         }
       ],
       advanced:[
         {
           q:"An ETF that tracks gold prices without holding physical metal is exposed to which extra risk versus owning gold directly?",
-          options:["None, they're identical","Counterparty or fund-structure risk from how the ETF is built","It pays a mandatory dividend","It can't be traded on exchanges"],
-          correct:1,
+          options:["It can't be traded on any regular stock exchange","It pays a mandatory dividend","Counterparty or fund-structure risk","None, they're identical"],
+          correct:2,
           explain:"Depending on structure, a gold ETF may rely on derivatives or unallocated holdings rather than physical bars — worth understanding upfront."
         }
       ]
@@ -280,72 +310,72 @@
       questions:[
         {
           q:"Why do investors diversify across many stocks instead of buying just one?",
-          options:["It's required by law","To spread out risk, so one bad performer doesn't sink the whole portfolio","It guarantees higher returns","Brokers charge less for multiple stocks"],
+          options:["It guarantees higher returns","To spread risk, so one bad performer doesn't sink everything","Brokers charge much lower fees if you own multiple different stocks","It's required by law"],
           correct:1,
           explain:"If one holding drops sharply, a diversified portfolio absorbs the hit better than a concentrated one — one of the few genuine free lunches in investing."
         },
         {
           q:"What's the general relationship between risk and expected return?",
-          options:["Higher risk usually comes with higher potential return","Higher risk always means lower return","Risk and return are unrelated","Lower risk always beats higher risk over time"],
-          correct:0,
+          options:["Lower risk always beats higher risk over the long term","Risk and return are unrelated","Higher risk usually means higher potential return","Higher risk always means lower return"],
+          correct:2,
           explain:"It's a trade-off, not a guarantee — riskier assets need to offer more potential upside to compensate investors for the extra uncertainty."
         },
         {
           q:"What is an index fund?",
-          options:["A fund that tries to beat the market by picking winning stocks","A fund that buys and holds all — or most — stocks in an index","A savings bond issued by the government","A fund only available to institutional investors"],
-          correct:1,
+          options:["A fund that buys and holds all — or most — stocks in an index","A fund only available to institutional investors","A fund that tries to beat the market by picking winning stocks","A savings bond issued by the government"],
+          correct:0,
           explain:"Instead of guessing which stocks will win, an index fund owns the whole basket — low cost, broad diversification, and a common starting point."
         },
         {
           q:"What is dollar-cost averaging?",
-          options:["Buying a fixed dollar amount of an investment at regular intervals, regardless of price","Only buying when the price hits its lowest point","Converting your portfolio to cash once a year","Averaging the price of every stock in the S&P 500"],
-          correct:0,
+          options:["Converting your portfolio to cash once a year","Only buying when the price hits its lowest point","Investing a fixed amount at regular intervals, regardless of price","Averaging the price of every single stock in the S&P 500 index each month"],
+          correct:2,
           explain:"By investing the same amount regularly, you buy more shares when prices are low and fewer when they're high — smoothing out the effect of timing."
         },
         {
           q:"What does \u201Casset allocation\u201D mean?",
-          options:["The specific stocks you own","How you split your money across categories like stocks, bonds, and cash","The fees your broker charges","The order in which you sell your holdings"],
-          correct:1,
+          options:["The fees your broker charges","The order in which you decide to sell your holdings over time","The specific stocks you own","How you split your money across stocks, bonds, and cash"],
+          correct:3,
           explain:"Allocation is the big-picture mix — stocks vs. bonds vs. cash — and it's usually a bigger driver of long-term results than which stocks you pick."
         },
         {
           q:"Lesson from long-term investors: what usually matters more than finding the perfect moment to buy?",
-          options:["Time in the market — staying invested for years","Timing the market — buying exactly at the bottom","Checking prices every day","Waiting for a guaranteed tip"],
+          options:["Time in the market — staying invested for years","Waiting for a guaranteed tip","Timing the market — buying exactly at the bottom","Checking prices every day"],
           correct:0,
           explain:"Nobody times the market consistently. Investors who stay invested through ups and downs usually beat those who jump in and out, because the best days often come right after the worst."
         },
         {
           q:"Lesson from investors: why are broad ETFs a strong starting point for beginners compared with picking separate stocks?",
-          options:["They spread risk over many companies at low cost, and most stock pickers struggle to beat them","They guarantee a profit every year","They can never lose value","They are the only thing a beginner is allowed to buy"],
+          options:["They spread risk over many companies at low cost, and few pickers beat them","They can never lose value","They are the only thing a beginner is legally allowed to buy on any platform","They guarantee a profit every year"],
           correct:0,
           explain:"A broad ETF owns hundreds of companies at a low fee. Beating that after costs is hard, even for professionals, so it is a hard benchmark for a beginner's stock picks."
         },
         {
           q:"Lesson from investors: which behaviour tends to beat emotional decisions?",
-          options:["Staying rational: be careful when the market is hot, and consider buying when others are afraid","Buying whatever is rising fastest out of excitement","Selling everything at the first drop","Following greed, because it pays off quickly"],
-          correct:0,
+          options:["Following greed, because it pays off quickly","Buying whatever is rising fastest out of excitement and fear of missing out on gains","Selling everything at the first drop","Staying rational: be careful when markets are hot, buy when others are fearful"],
+          correct:3,
           explain:"Greed and fear are the investor's biggest enemies. Buying in a hot market and selling in a crisis locks in losses; a plan and rational rules keep emotions from driving your money."
         }
       ],
       intermediate:[
         {
           q:"What's \u201Crebalancing\u201D a portfolio?",
-          options:["Selling everything and starting over","Periodically adjusting holdings back to your target allocation","Only buying more of your winners","A tax filing requirement"],
+          options:["Selling everything you own and starting over from scratch","Adjusting holdings back to your target allocation","Only buying more of your winners","A tax filing requirement"],
           correct:1,
           explain:"As some holdings grow faster than others, your mix drifts. Rebalancing trims the winners and tops up laggards to restore your intended risk level."
         },
         {
           q:"What's the main risk of over-diversifying?",
-          options:["It's illegal past a certain number of holdings","Returns can start to resemble the average market, diluting your best picks' impact","It automatically increases fees to zero","There's no such thing as over-diversifying"],
-          correct:1,
+          options:["There's no such thing as over-diversifying","It automatically increases fees to zero","Returns can start to resemble the market average, diluting your best picks","It's illegal to hold more than a certain number of different stocks in one account"],
+          correct:2,
           explain:"Spread too thin, a portfolio can start to just track the broad market — not necessarily bad, but your winners have less room to move the needle."
         }
       ],
       advanced:[
         {
           q:"What does \u201Ccorrelation\u201D between two assets describe?",
-          options:["Which one has a higher price","How closely their price movements track each other","Which one pays a bigger dividend","Their combined market cap"],
-          correct:1,
+          options:["Their combined market cap","Which one has a higher price","How closely their prices move together","Which one pays out a bigger dividend each year"],
+          correct:2,
           explain:"Low or negative correlation is what makes diversification actually reduce risk — assets that don't move in lockstep smooth out the ride."
         }
       ]
@@ -357,45 +387,45 @@
       questions:[
         {
           q:"What do you typically need to open an account on a European trading or crypto platform?",
-          options:["A registered business and a lawyer","A verified ID, a bank account to fund it, and a few minutes to sign up","A minimum of ten thousand euros","A referral from an existing professional trader"],
-          correct:1,
+          options:["A verified ID, a bank account, and a few minutes to sign up","A minimum of ten thousand euros","A registered business and a lawyer","A written referral from an existing, experienced professional trader"],
+          correct:0,
           explain:"Most platforms — like Bitvavo or Kraken — just need identity verification and a linked bank account. Sign-up itself is usually free and takes minutes."
         },
         {
           q:"Why do platforms require identity verification (KYC)?",
-          options:["To sell your data to advertisers","It's a legal requirement to prevent fraud and money laundering","Just to make sign-up harder","Only crypto platforms require it, not stock brokers"],
+          options:["To sell your data to advertisers","It's legally required to prevent fraud and money laundering","Only crypto platforms require it, and regular stock brokers never do","Just to make sign-up harder"],
           correct:1,
           explain:"\u201CKnow Your Customer\u201D checks are a regulatory requirement across both stock brokers and crypto exchanges — a routine step, not a red flag."
         },
         {
           q:"What are transaction (trading) fees?",
-          options:["A one-time signup cost only","A small cost charged per trade, often a percentage of the amount or a flat fee","A tax paid directly to the government","A fee only advanced traders pay"],
-          correct:1,
+          options:["A small cost per trade, often a percentage or a flat fee","A fee only advanced traders pay","A tax that you pay directly to the government on every trade","A one-time signup cost only"],
+          correct:0,
           explain:"Nearly every platform charges something per trade — usually a small percentage or flat fee — worth checking a platform's fee schedule before you start."
         },
         {
           q:"What is TradingView commonly used for?",
-          options:["Buying groceries online","Charting and analyzing price movements across stocks, crypto, and other markets","Filing taxes","Verifying your identity for a broker"],
-          correct:1,
+          options:["Verifying your identity and address for a new broker account","Buying groceries online","Filing taxes","Charting and analyzing price movements across markets"],
+          correct:3,
           explain:"TradingView is a widely used charting tool — many investors use it to study price trends even if they execute trades on a separate platform."
         },
         {
           q:"What is Yahoo Finance typically used for?",
-          options:["Sending international bank transfers","Free access to stock quotes, financial news, and company fundamentals","Verifying crypto wallet addresses","Placing high-frequency trades"],
-          correct:1,
+          options:["Sending international bank transfers between your own accounts","Placing high-frequency trades","Free access to stock quotes, financial news, and company data","Verifying crypto wallet addresses"],
+          correct:2,
           explain:"Yahoo Finance is a popular free source for quotes, news, and basic company financials — a common starting point for research."
         }
       ],
       intermediate:[
         {
           q:"What's a practical reason to compare fee structures across platforms before choosing one?",
-          options:["Fees are identical everywhere so it doesn't matter","Small percentage fees compound over many trades and can meaningfully affect long-term returns","Only professional traders pay fees","Fees are refunded after a year"],
-          correct:1,
+          options:["Small percentage fees compound over many trades and can affect long-term returns","Fees are refunded after a year","Only professional traders pay fees","Fees are identical at every platform in the world, so it makes no difference which you pick"],
+          correct:0,
           explain:"A seemingly small fee difference per trade adds up significantly if you trade often or invest over decades — worth a few minutes of comparison upfront."
         },
         {
           q:"What's a \u201Climit order\u201D useful for when starting out on a new platform?",
-          options:["Guaranteeing the lowest possible price always","Controlling exactly the price you're willing to buy or sell at, rather than accepting whatever the market offers","Avoiding all fees","Bypassing identity verification"],
+          options:["Avoiding all fees","Controlling exactly what price you buy or sell at, instead of accepting the market's","Bypassing identity verification","Guaranteeing that you always get the lowest possible price on every single order you place"],
           correct:1,
           explain:"For a new trader still getting comfortable with a platform, a limit order adds a safety net — you won't get filled at a price you didn't intend."
         }
@@ -403,7 +433,7 @@
       advanced:[
         {
           q:"Why might an investor use more than one platform or tool — say, a broker plus TradingView?",
-          options:["It's required by law","Charting/research tools and execution platforms often specialize — one for analysis, another for placing trades","To pay double the fees on purpose","Because no platform allows both buying and viewing charts"],
+          options:["To pay double the fees on purpose","Charting/research tools and execution platforms often specialize in different things","Because no regulated platform is legally allowed to offer both stock buying and price charts","It's required by law"],
           correct:1,
           explain:"Many investors research and chart on one tool and execute trades on their broker or exchange of choice — the two jobs don't have to be in the same place."
         }
@@ -870,116 +900,142 @@
     {label:"Jul 2026", value:7513.50}
   ];
 
+  // Play data: the charts show the last PLAY_N months. The risk label uses the full 5-year history
+  // (PLAY_DD), so ETFs still show up as calmer than single stocks. play.json (daily GitHub Action) replaces the embedded series.
+  var PLAY_N = 36;
+  var PLAY_START = { y:2021, m:8 };
+  var PLAY_DD = {};
+  var PLAY_MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var PLAY_SERIES = { allworld:ALLWORLD_DATA, spx:SPX_DATA, nasdaq100:NASDAQ100_DATA, gold:GOLD_DATA, silver:SILVER_DATA, btc:BITCOIN_DATA, eth:ETH_DATA, sol:SOL_DATA, nflx:NFLX_DATA, aapl:AAPL_DATA, msft:MSFT_DATA, nvda:NVDA_DATA, tsla:TSLA_DATA, asml:ASML_DATA, googl:GOOGL_DATA, amzn:AMZN_DATA, meta:META_DATA, nke:NKE_DATA };
+  function playSetStart(label){
+    var p = String(label).split(' ');
+    PLAY_START = { y:parseInt(p[1], 10), m:PLAY_MON.indexOf(p[0]) + 1 };
+  }
+  (function(){
+    Object.keys(PLAY_SERIES).forEach(function(k){
+      var a = PLAY_SERIES[k];
+      PLAY_DD[k] = assetMaxDrop(a);
+      if(a.length > PLAY_N) a.splice(0, a.length - PLAY_N);
+    });
+    playSetStart(PLAY_SERIES.spx[0].label);
+  })();
+
+
   var SECTIONS_NL = [
     {
       learnMore:"Stel je voor dat je één aandeel koopt van een bedrijf waar je in gelooft. Die aankoop maakt je een kleine eigenaar — geen geldschieter, geen klant, maar een echte eigenaar. Als het bedrijf floreert, kan winst naar jou terugvloeien als dividend, en kan de waarde van jouw deel groeien. Als het moeilijk gaat, kan jouw deel in waarde dalen, en als het bedrijf omvalt, staan eigenaren achteraan om iets terug te krijgen, ver achter geldschieters en obligatiehouders. Dat is de kern van beleggen: als eigenaar neem je meer risico dan een geldschieter, maar je deelt ook rechtstreeks mee in de opwaartse kant, zonder plafond aan hoe goed het kan gaan. Elke keer dat je een aandelenkoers checkt, zie je wat de markt op dat moment denkt dat jouw deel van dat bedrijf waard is — een getal dat voortdurend verschuift zodra nieuwe informatie binnenkomt, maar dat je eigendom niet wegneemt. Dat onderscheid begrijpen — eigenaar versus geldschieter — is het nuttigste mentale model voor alles wat je verder over beleggen zult leren.",
       questions:[
-        { q:"Wat koop je eigenlijk als je een aandeel koopt?", options:["Een lening aan het bedrijf","Een klein eigendomsbelang in het bedrijf","Een gegarandeerde dividenduitkering","Een zetel in de raad van bestuur"], correct:1, explain:"Een aandeel vertegenwoordigt gedeeltelijk eigendom van een bedrijf. Als eigenaar heb je recht op een deel van de winst en bezittingen — al is dat nooit gegarandeerd." },
-        { q:"Als een aandeel dat je bezit in prijs stijgt, wat betekent dat voor jou?", options:["Het extra geld wordt automatisch op je bankrekening gestort","Je aandelen zijn nu meer waard op papier — je verdient pas echt geld zodra je ze weer verkoopt op een platform","Het bedrijf stuurt je een bonusbetaling","Niets, totdat het bedrijf een aankondiging doet"], correct:1, explain:"Een stijgende prijs betekent alleen dat je aandelen op papier meer waard zijn — dat heet een 'ongerealiseerde' winst. Je verdient pas echt geld zodra je je aandelen weer verkoopt op een platform; pas dan wordt het een werkelijke, gerealiseerde winst." },
-        { q:"Wat is een dividend?", options:["Kosten voor het handelen in aandelen","Een deel van de bedrijfswinst dat wordt uitgekeerd aan aandeelhouders","De prijs die je betaalt voor een aandeel","Een belasting op beurswinsten"], correct:1, explain:"Niet elk bedrijf keert dividend uit — veel bedrijven investeren winst juist terug in groei. Als ze het wel doen, is het contant geld dat rechtstreeks naar aandeelhouders gaat, meestal elk kwartaal." },
-        { q:"Wat is de aandelenmarkt, in gewone taal?", options:["Eén gebouw waar aandelen worden gedrukt","Een overheidsinstantie die aandelenprijzen vaststelt","Een marktplaats waar beleggers aandelen kopen en verkopen","Een spaarrekening voor bedrijfswinsten"], correct:2, explain:"Het is een netwerk van beurzen — zoals de NYSE of Nasdaq — waar kopers en verkopers de hele handelsdag door een prijs voor aandelen overeenkomen." },
-        { q:"Als de aandelenkoers van een bedrijf daalt, wat gebeurt er dan met jouw aandelen?", options:["Ze worden automatisch omgezet in contant geld","Je bezit nog steeds hetzelfde aantal aandelen, alleen minder waard","Het bedrijf neemt ze terug","Je bent het bedrijf geld verschuldigd"], correct:1, explain:"Eigendom verandert niet met de prijs. Je houdt nog steeds dezelfde aandelen — hun marktwaarde is alleen gedaald, op papier, totdat je verkoopt." }
+        { q:"Wat koop je eigenlijk als je een aandeel koopt?", options:["Een klein eigendomsbelang","Een lening aan het bedrijf","Een gegarandeerde jaarlijkse dividenduitkering","Een zetel in de raad van bestuur"], correct:0, explain:"Een aandeel vertegenwoordigt gedeeltelijk eigendom van een bedrijf. Als eigenaar heb je recht op een deel van de winst en bezittingen — al is dat nooit gegarandeerd." },
+        { q:"Als een aandeel dat je bezit in prijs stijgt, wat betekent dat voor jou?", options:["Je aandelen zijn op papier meer waard — je verdient pas echt geld zodra je verkoopt","Het bedrijf stuurt je een bonusbetaling","Niets, totdat het bedrijf een aankondiging doet","Het extra geld wordt automatisch binnen een paar werkdagen op je bankrekening gestort"], correct:0, explain:"Een stijgende prijs betekent alleen dat je aandelen op papier meer waard zijn — dat heet een 'ongerealiseerde' winst. Je verdient pas echt geld zodra je je aandelen weer verkoopt op een platform; pas dan wordt het een werkelijke, gerealiseerde winst." },
+        { q:"Wat is een dividend?", options:["Winst die het bedrijf aan aandeelhouders uitkeert","De prijs die je betaalt voor een aandeel","Kosten die brokers rekenen voor elke aandelentransactie die je doet","Een belasting op beurswinsten"], correct:0, explain:"Niet elk bedrijf keert dividend uit — veel bedrijven investeren winst juist terug in groei. Als ze het wel doen, is het contant geld dat rechtstreeks naar aandeelhouders gaat, meestal elk kwartaal." },
+        { q:"Wat is de aandelenmarkt, in gewone taal?", options:["Eén gebouw waar aandelen worden gedrukt","Een overheidsinstantie die dagelijks de aandelenprijzen vaststelt","Een marktplaats waar beleggers aandelen kopen en verkopen","Een spaarrekening voor bedrijfswinsten"], correct:2, explain:"Het is een netwerk van beurzen — zoals de NYSE of Nasdaq — waar kopers en verkopers de hele handelsdag door een prijs voor aandelen overeenkomen." },
+        { q:"Als de aandelenkoers van een bedrijf daalt, wat gebeurt er dan met jouw aandelen?", options:["Je bezit hetzelfde aantal aandelen, alleen minder waard","Het bedrijf neemt ze terug","Ze worden automatisch verkocht en omgezet in contant geld op je rekening","Je bent het bedrijf geld verschuldigd"], correct:0, explain:"Eigendom verandert niet met de prijs. Je houdt nog steeds dezelfde aandelen — hun marktwaarde is alleen gedaald, op papier, totdat je verkoopt." }
       ],
       intermediate:[
-        { q:"Als een bedrijf failliet gaat, waar staan gewone aandeelhouders dan in de rij om terugbetaald te worden?", options:["Als eerste, vóór alle schuldeisers","Nadat obligatiehouders en andere schuldeisers zijn betaald","Tegelijk met de lonen van werknemers","Aandeelhouders krijgen een gegarandeerde vaste uitkering"], correct:1, explain:"Gewone aandeelhouders staan achteraan in de rij — obligatiehouders en andere schuldeisers worden eerst betaald, mede daarom zijn aandelen risicovoller dan obligaties." },
-        { q:"Wat betekent het als een bedrijf 'preferente aandelen' uitgeeft?", options:["Een soort aandeel met doorgaans een vast dividend en voorrang boven gewone aandelen, maar meestal zonder stemrecht","Een aandeel dat alleen insiders mogen kopen","Een gegarandeerde lening","Een aandeel dat nooit in waarde kan dalen"], correct:0, explain:"Preferente aandelen zitten tussen obligaties en gewone aandelen in — stabieler inkomen en voorrang bij een uitkering, maar meestal lever je stemrecht in." }
+        { q:"Als een bedrijf failliet gaat, waar staan gewone aandeelhouders dan in de rij om terugbetaald te worden?", options:["Als eerste, vóór alle schuldeisers","Tegelijk met de lonen van werknemers","Na obligatiehouders en andere schuldeisers","Aandeelhouders krijgen een gegarandeerde vaste uitkering"], correct:2, explain:"Gewone aandeelhouders staan achteraan in de rij — obligatiehouders en andere schuldeisers worden eerst betaald, mede daarom zijn aandelen risicovoller dan obligaties." },
+        { q:"Wat betekent het als een bedrijf 'preferente aandelen' uitgeeft?", options:["Een speciaal soort aandeel dat alleen insiders, oprichters en medewerkers mogen kopen","Een aandeel dat nooit in waarde kan dalen","Aandelen met meestal een vast dividend en voorrang, maar zonder stemrecht","Een gegarandeerde lening"], correct:2, explain:"Preferente aandelen zitten tussen obligaties en gewone aandelen in — stabieler inkomen en voorrang bij een uitkering, maar meestal lever je stemrecht in." }
       ],
       advanced:[
-        { q:"Wat doet een aandeleninkoop (share buyback) doorgaans voor bestaande aandeelhouders?", options:["Verwatert hun eigendom","Vermindert het aantal uitstaande aandelen, waardoor elk overgebleven aandeel een groter relatief belang vertegenwoordigt","Dwingt hen te verkopen","Heeft geen effect op eigendom"], correct:1, explain:"Door aandelen in te trekken, verkleint een bedrijf het aantal uitstaande aandelen — zo vertegenwoordigt elk overgebleven aandeel een iets groter deel van het bedrijf." }
+        { q:"Wat doet een aandeleninkoop (share buyback) doorgaans voor bestaande aandeelhouders?", options:["Vermindert het aantal uitstaande aandelen, waardoor elk aandeel een groter belang wordt","Heeft geen effect op eigendom","Dwingt hen te verkopen","Verwatert hun eigendom, omdat het bedrijf nu minder aandelen heeft om de waarde over te verdelen"], correct:0, explain:"Door aandelen in te trekken, verkleint een bedrijf het aantal uitstaande aandelen — zo vertegenwoordigt elk overgebleven aandeel een iets groter deel van het bedrijf." }
       ]
     },
     {
       learnMore:"Prijzen bewegen niet volgens een vaste formule — ze bewegen omdat miljoenen kopers en verkopers voortdurend, in realtime, opnieuw onderhandelen over wat een bedrijf waard is, op basis van nieuwe informatie, verwachtingen en stemming. Een periode van optimisme en stijgende prijzen heet een bullmarkt; een aanhoudende daling een bearmarkt. Ergens daartussenin zit de gewone dagelijkse ruis: volatiliteit, de natuurlijke op-en-neer beweging van elk actief verhandeld bezit. Niets hiervan is betekenisloos toeval — het weerspiegelt echte onenigheid over de toekomst. De prijs van een aandeel bevat vandaag al ieders beste inschatting van de winst van morgen, dus nieuws beweegt de prijs alleen als het die inschatting verandert. Daarom kan zelfs 'goed' nieuws een prijs laten dalen, als het net niet zo goed was als iedereen stiekem had verwacht. Zoom ver genoeg uit, over een index als de S&P 500 die honderden bedrijven tegelijk volgt, en de dagelijkse ruis vervlakt tot een langer verhaal — een verhaal dat historisch gezien over lange periodes de neiging heeft opwaarts te bewegen, ook al is geen enkele dag ooit gegarandeerd.",
       questions:[
-        { q:"Wat is een 'bullmarkt'?", options:["Een periode van dalende prijzen","Een periode van stijgende prijzen en optimisme","Een markt die alleen voor grondstoffen is","Eén dag met een hoog handelsvolume"], correct:1, explain:"Bullmarkten zijn aanhoudende opwaartse bewegingen, meestal gekoppeld aan groei en vertrouwen. Een bearmarkt is het tegenovergestelde — een aanhoudende neergang." },
-        { q:"Wat bepaalt vooral de prijs van een aandeel op elk moment?", options:["De oprichtingsdatum van het bedrijf","Wat kopers bereid zijn te betalen en verkopers bereid zijn te accepteren","Een vast getal dat door de beurs wordt bepaald","De gemiddelde prijs van het afgelopen decennium"], correct:1, explain:"Prijzen bewegen op basis van vraag en aanbod, van moment tot moment — gevormd door winstcijfers, nieuws en veranderende verwachtingen over de toekomst." },
-        { q:"Wat betekent 'volatiliteit' bij beleggen?", options:["Hoe vaak een bedrijf van naam verandert","Hoeveel een prijs op en neer beweegt over tijd","De totale waarde van een bedrijf","Hoeveel aandelen er beschikbaar zijn om te kopen"], correct:1, explain:"Een volatiel aandeel schommelt sterk in prijs; een stabiel aandeel beweegt geleidelijk. Hogere volatiliteit betekent meestal hoger risico — en hoger potentieel rendement." },
-        { q:"Wat is een aandelenindex, zoals de S&P 500?", options:["Het aandeel van één bedrijf","Een mandje dat de prestaties van veel aandelen samen volgt","Een soort obligatie","Een door de overheid vastgesteld prijsplafond"], correct:1, explain:"Een index bundelt veel aandelen — de S&P 500 volgt ongeveer 500 grote Amerikaanse bedrijven — om een beeld te geven van 'de markt', niet van één aandeel." },
-        { q:"De 'marktkapitalisatie' van een bedrijf wordt berekend als:", options:["Omzet min kosten","Aandelenkoers × totaal aantal aandelen","Totaal aantal werknemers × gemiddeld salaris","Jaarwinst ÷ dividendrendement"], correct:1, explain:"Marktkapitalisatie is de waarde die de markt aan een bedrijf toekent — een aandelenkoers van $50 met 2 miljard uitstaande aandelen betekent een marktkapitalisatie van $100 miljard." }
+        { q:"Wat is een 'bullmarkt'?", options:["Een markt waarin uitsluitend grondstoffen worden verhandeld","Een periode van dalende prijzen","Een periode van stijgende prijzen en optimisme","Eén dag met een hoog handelsvolume"], correct:2, explain:"Bullmarkten zijn aanhoudende opwaartse bewegingen, meestal gekoppeld aan groei en vertrouwen. Een bearmarkt is het tegenovergestelde — een aanhoudende neergang." },
+        { q:"Wat bepaalt vooral de prijs van een aandeel op elk moment?", options:["Een vast getal dat door de beurs wordt bepaald","De gemiddelde prijs van het aandeel over het afgelopen decennium","De oprichtingsdatum van het bedrijf","Wat kopers willen betalen en verkopers willen accepteren"], correct:3, explain:"Prijzen bewegen op basis van vraag en aanbod, van moment tot moment — gevormd door winstcijfers, nieuws en veranderende verwachtingen over de toekomst." },
+        { q:"Wat betekent 'volatiliteit' bij beleggen?", options:["Hoeveel aandelen er beschikbaar zijn om te kopen","Hoe vaak een bedrijf van naam verandert","De totale waarde van een bedrijf","Hoeveel een prijs op en neer beweegt over tijd"], correct:3, explain:"Een volatiel aandeel schommelt sterk in prijs; een stabiel aandeel beweegt geleidelijk. Hogere volatiliteit betekent meestal hoger risico — en hoger potentieel rendement." },
+        { q:"Wat is een aandelenindex, zoals de S&P 500?", options:["Een door de overheid vastgesteld prijsplafond","Het aandeel van één bedrijf","Een mandje dat veel aandelen samen volgt","Een soort obligatie"], correct:2, explain:"Een index bundelt veel aandelen — de S&P 500 volgt ongeveer 500 grote Amerikaanse bedrijven — om een beeld te geven van 'de markt', niet van één aandeel." },
+        { q:"De 'marktkapitalisatie' van een bedrijf wordt berekend als:", options:["Aandelenkoers × totaal aantal aandelen","Jaarwinst ÷ dividendrendement","Omzet min kosten","Totaal aantal werknemers × gemiddeld salaris"], correct:0, explain:"Marktkapitalisatie is de waarde die de markt aan een bedrijf toekent — een aandelenkoers van $50 met 2 miljard uitstaande aandelen betekent een marktkapitalisatie van $100 miljard." }
       ],
       intermediate:[
-        { q:"Wat is een 'correctie' in markttermen?", options:["Een daling van 10% of meer ten opzichte van een recente piek","Eén enkele dag met een daling","Een wijziging in het winstrapport van een bedrijf","Een aanpassing van het tickersymbool van een aandeel"], correct:0, explain:"Een correctie is een daling van ongeveer 10% of meer ten opzichte van een recente piek — kleiner en vaker voorkomend dan een volledige bearmarkt." },
-        { q:"Wat betekent 'liquiditeit' voor een aandeel?", options:["Hoeveel schuld het bedrijf heeft","Hoe makkelijk je het kunt kopen of verkopen zonder de prijs sterk te beïnvloeden","De kasreserves van het bedrijf","De dividenduitkeringsratio"], correct:1, explain:"Een liquide aandeel wordt vaak verhandeld met veel kopers en verkopers, zodat je kunt in- of uitstappen zonder grote prijsschommelingen door je eigen transactie." },
-        { q:"Waarom kan een aandeel blijven dalen, zelfs na sterke winstcijfers?", options:["Winstcijfers hebben nooit invloed op de prijs","De resultaten voldeden nog steeds niet aan de verwachtingen die de markt al had ingeprijsd","Het is illegaal om te dalen na goede winstcijfers","De beurs zet de prijs een dag vast"], correct:1, explain:"Prijzen reageren op resultaten ten opzichte van verwachtingen, niet op resultaten op zichzelf — zelfs 'goede' winstcijfers kunnen een hoge lat missen en een aandeel laten dalen." },
-        { q:"Wanneer een centrale bank de rente verhoogt om inflatie te bestrijden, wat doet dat doorgaans met aandelenkoersen?", options:["Aandelenkoersen stijgen meestal, omdat bedrijven meer verdienen bij hogere rente","Aandelenkoersen dalen vaak, omdat lenen duurder wordt en toekomstige winsten vandaag minder waard zijn","Aandelenkoersen worden totaal niet beïnvloed door rentetarieven","Rentetarieven hebben alleen invloed op obligatiekoersen, nooit op aandelen"], correct:1, explain:"Hogere rentetarieven verhogen de leenkosten voor bedrijven en consumenten, en maken toekomstige winsten in huidig geld minder waard — beide drukken doorgaans op aandelenwaarderingen, daarom reageren markten vaak negatief op renteverhogingen." }
+        { q:"Wat is een 'correctie' in markttermen?", options:["Een wijziging in het winstrapport van een bedrijf","Een daling van 10% of meer vanaf een recente piek","Eén enkele dag met een daling","Een aanpassing van het tickersymbool van een aandeel"], correct:1, explain:"Een correctie is een daling van ongeveer 10% of meer ten opzichte van een recente piek — kleiner en vaker voorkomend dan een volledige bearmarkt." },
+        { q:"Waarom kan een aandeel blijven dalen, zelfs na sterke winstcijfers?", options:["De beurs zet de prijs een dag vast","Het is illegaal dat een aandeel daalt nadat een bedrijf goede winstcijfers meldt","De resultaten bleven achter bij wat de markt al had ingeprijsd","Winstcijfers hebben nooit invloed op de prijs"], correct:2, explain:"Prijzen reageren op resultaten ten opzichte van verwachtingen, niet op resultaten op zichzelf — zelfs 'goede' winstcijfers kunnen een hoge lat missen en een aandeel laten dalen." },
+        { q:"Wanneer een centrale bank de rente verhoogt om inflatie te bestrijden, wat doet dat doorgaans met aandelenkoersen?", options:["Aandelenkoersen stijgen meestal, omdat bedrijven bij hogere rente veel meer verdienen op hun geld","Aandelenkoersen dalen vaak, omdat lenen duurder wordt en toekomstige winst minder waard is","Rentetarieven hebben alleen invloed op obligatiekoersen, nooit op aandelen","Aandelenkoersen worden totaal niet beïnvloed door rentetarieven"], correct:1, explain:"Hogere rentetarieven verhogen de leenkosten voor bedrijven en consumenten, en maken toekomstige winsten in huidig geld minder waard — beide drukken doorgaans op aandelenwaarderingen, daarom reageren markten vaak negatief op renteverhogingen." },
+        { q:"Wat betekent 'concurrentierisico' als je naar een aandeel kijkt?", options:["Concurrenten kunnen klanten overnemen en de winst onder druk zetten", "De kans dat de topmensen van het bedrijf overstappen naar een concurrent", "Het risico dat de koers van een concurrent harder stijgt dan de eigen koers van het bedrijf", "De kosten die een bedrijf betaalt om te concurreren met andere bedrijven op dezelfde beurs"], correct:0, explain:"Concurrentierisico gaat over hoe makkelijk anderen de plek van een bedrijf kunnen innemen. Bedrijven met een sterk merk, patenten of trouwe klanten zijn moeilijker te vervangen. In Guide is dit de stap Competitor risk." },
+        { q:"Waarom is het slimmer om aandelen binnen dezelfde industrie te vergelijken dan tussen industrieën?", options:["Aandelen uit verschillende industrieën mogen niet aan dezelfde beurs genoteerd staan", "Industrieën met bekendere merken hebben altijd de hoogste aandelenkoersen, wat hun winst ook is", "K/W en marges verschillen per industrie, dus vergelijk je beter vergelijkbare bedrijven", "Vergelijken binnen één industrie is een wettelijke verplichting voor beleggers"], correct:2, explain:"Een bank en een softwarebedrijf hebben heel andere winstmarges en waarderingen, dus een 'goedkope' K/W zegt tussen industrieën weinig. Daarom laat Guide je eerst een industrie kiezen." },
+        { q:"Wat zegt een analistenconsensus zoals 'Buy' of 'Hold' je?", options:["Een belofte van de beurs zelf dat de koers van het aandeel gaat stijgen", "Het deel van alle beleggers dat het aandeel al bezit en wil blijven houden", "Een rating van de overheid die bepaalt of je het aandeel mag kopen", "De gezamenlijke mening van analisten, die ook fout kan zijn"], correct:3, explain:"De consensus is de gezamenlijke mening van professionele analisten. Een Hold of Sell is een waarschuwingssignaal, maar analisten zitten er vaak naast, dus gebruik het nooit als enige reden. In Guide voedt dit de stap Future outlook." }
       ],
       advanced:[
-        { q:"Wat meet de Consumentenvertrouwensindex, en waarom houden beleggers deze in de gaten?", options:["Hoe zeker centrale bankiers zijn over hun eigen beleid","Hoe optimistisch huishoudens zijn over de economie en hun eigen financiën — een signaal voor toekomstige bestedingen","Het totale handelsvolume op de aandelenmarkt","Hoeveel nieuwe bedrijven een beursnotering krijgen"], correct:1, explain:"Het is een op enquêtes gebaseerde graadmeter voor het optimisme van huishoudens. Omdat consumentenbestedingen een groot deel van de economische activiteit aandrijven, wijst een stijgende index vaak op sterkere toekomstige bestedingen — en een dalende index kan een vroege waarschuwing zijn." },
+        { q:"Wat meet de Consumentenvertrouwensindex, en waarom houden beleggers deze in de gaten?", options:["Hoe zeker centrale bankiers zijn over hun eigen rentebeleid en inflatiedoelen","Hoe optimistisch huishoudens zijn over de economie en hun eigen financiën","Het totale handelsvolume op de aandelenmarkt","Hoeveel nieuwe bedrijven een beursnotering krijgen"], correct:1, explain:"Het is een op enquêtes gebaseerde graadmeter voor het optimisme van huishoudens. Omdat consumentenbestedingen een groot deel van de economische activiteit aandrijven, wijst een stijgende index vaak op sterkere toekomstige bestedingen — en een dalende index kan een vroege waarschuwing zijn." },
         { q:"In de eurozone, welke instelling bepaalt de belangrijkste rente die doorwerkt in de Europese leenkosten?", options:["De Europese Centrale Bank (ECB)","De nationale regering van elk land afzonderlijk","De London Stock Exchange","Individuele commerciële banken, onafhankelijk van elkaar"], correct:0, explain:"De ECB bepaalt de basisrente voor de eurozone. Haar beslissingen beïnvloeden alles, van hypotheekrentes tot hoe duur het is voor bedrijven om te lenen en te investeren." },
-        { q:"Tijdens de financiële crisis van 2008 raakte een golf van hypotheekwanbetalingen grote banken zwaar. Wat gebeurt er over het algemeen met aandelenkoersen tijdens zo'n systeemcrisis?", options:["Prijzen schieten omhoog door de onzekerheid","Prijzen dalen doorgaans sterk, doordat angst en gedwongen verkopen zich over de markten verspreiden","Prijzen blijven volledig stabiel, want crises hebben geen invloed op aandelen","Alleen bankaandelen worden geraakt; alle andere sectoren blijven ongemoeid"], correct:1, explain:"2008 kende brede, scherpe dalingen — niet alleen bij bankaandelen. Angst en gedwongen verkopen verspreiden zich doorgaans over bijna elke sector tijdens een systeemcrisis, niet alleen de sector waar het begon." },
-        { q:"Als een land onverwacht een veel hogere werkloosheid rapporteert dan economen hadden voorspeld, wat is dan doorgaans de eerste reactie op de aandelenmarkt?", options:["Prijzen stijgen meestal, omdat minder mensen aan het werk bedrijven geld bespaart","Prijzen dalen vaak, omdat het een verzwakkende economie en lagere toekomstige bestedingen signaleert","Aandelenkoersen worden nooit beïnvloed door werkgelegenheidscijfers","Het heeft alleen invloed op de munt, nooit op aandelen"], correct:1, explain:"Zwakke werkgelegenheidscijfers wijzen op een mogelijk vertragende economie, wat kan betekenen dat consumenten minder besteden en bedrijven minder winst maken — een combinatie die markten doorgaans snel, en negatief, inprijzen." }
+        { q:"Tijdens de financiële crisis van 2008 raakte een golf van hypotheekwanbetalingen grote banken zwaar. Wat gebeurt er over het algemeen met aandelenkoersen tijdens zo'n systeemcrisis?", options:["Prijzen blijven volledig stabiel, want financiële crises hebben geen enkele invloed op aandelen","Alleen bankaandelen worden geraakt; alle andere sectoren blijven ongemoeid","Prijzen dalen doorgaans sterk, doordat angst en gedwongen verkopen zich verspreiden","Prijzen schieten omhoog door de onzekerheid"], correct:2, explain:"2008 kende brede, scherpe dalingen — niet alleen bij bankaandelen. Angst en gedwongen verkopen verspreiden zich doorgaans over bijna elke sector tijdens een systeemcrisis, niet alleen de sector waar het begon." },
+        { q:"Als een land onverwacht een veel hogere werkloosheid rapporteert dan economen hadden voorspeld, wat is dan doorgaans de eerste reactie op de aandelenmarkt?", options:["Aandelenkoersen worden nooit beïnvloed door werkgelegenheidscijfers","Prijzen dalen vaak, omdat het een verzwakkende economie en lagere bestedingen signaleert","Het heeft alleen invloed op de munt, nooit op aandelen","Prijzen stijgen meestal, omdat minder mensen aan het werk bedrijven veel geld bespaart op loonkosten"], correct:1, explain:"Zwakke werkgelegenheidscijfers wijzen op een mogelijk vertragende economie, wat kan betekenen dat consumenten minder besteden en bedrijven minder winst maken — een combinatie die markten doorgaans snel, en negatief, inprijzen." }
       ]
     },
     {
       learnMore:"Elke aandelenkoers verbergt een klein vocabulaire dat een kale prijs omzet in iets waar je daadwerkelijk over kunt redeneren. Een K/W-verhouding vertelt je hoeveel dollar beleggers betalen voor elke dollar aan huidige winst van een bedrijf — een grove vuistregel voor of een aandeel duur of goedkoop oogt ten opzichte van de winst. WPA splitst de totale winst op naar een bedrag per aandeel, zodat je een reuzenbedrijf op gelijke voet kunt vergelijken met een klein bedrijf. Dividendrendement herformuleert de uitkering van een bedrijf als percentage van de aandelenkoers, zodat een dividend van $2 iets anders betekent bij een aandeel van $20 dan bij een aandeel van $200. Geen van deze getallen geeft je op zichzelf een oordeel — een lage K/W kan een koopje zijn, of de markt kan stilletjes echte problemen inprijzen. Het zijn hulpmiddelen om betere vragen te stellen, geen antwoorden op zich. En als je klaar bent om te handelen op basis van wat je hebt gevonden, maakt het type order ook uit: een marktorder ruilt snelheid in voor prijszekerheid, terwijl een limietorder je laat wachten tot jouw prijs.",
       questions:[
-        { q:"Wat vertelt de K/W-verhouding (koers-winstverhouding, P/E) van een aandeel je?", options:["Hoeveel aandelen er dagelijks worden verhandeld","Hoeveel beleggers betalen voor elke dollar winst van het bedrijf","De totale schuld van het bedrijf","Het dividend per aandeel"], correct:1, explain:"Een K/W van 20 betekent dat beleggers $20 betalen voor elke $1 aan jaarlijkse winst — een grove maatstaf voor of een aandeel duur of goedkoop lijkt ten opzichte van de winst." },
-        { q:"Wat is WPA (winst per aandeel, EPS)?", options:["De totale winst van een bedrijf gedeeld door het aantal uitstaande aandelen","De prijs die je betaalt voor één aandeel","De transactiekosten per handeling","De totale omzet van een bedrijf"], correct:0, explain:"WPA vertaalt de totale winst naar een bedrag per aandeel, waardoor het makkelijker wordt om de winstgevendheid van sterk verschillende bedrijven te vergelijken." },
-        { q:"Wat is het verschil tussen een marktorder en een limietorder?", options:["Marktorders worden direct uitgevoerd tegen de huidige prijs; limietorders worden alleen uitgevoerd tegen een prijs die jij instelt","Het zijn twee namen voor hetzelfde","Limietorders zijn alleen voor verkopen","Marktorders kunnen maar één keer per dag geplaatst worden"], correct:0, explain:"Een marktorder geeft voorrang aan snelheid — je krijgt de huidige prijs. Een limietorder geeft voorrang aan prijs — deze wordt alleen uitgevoerd op het niveau dat jij aangeeft." },
-        { q:"Waarom is rente-op-rente (compound interest) zo belangrijk voor langetermijnbeleggers?", options:["Dat is niet zo — het is alleen relevant voor spaarrekeningen","Rendementen leveren weer rendement op, waardoor groei versnelt over tijd","Het garandeert elk jaar een vast rendement","Het geldt alleen voor obligaties"], correct:1, explain:"Herbelegde winsten leveren zelf weer winst op. Over decennia gezien drijft dat rente-op-rente-effect vaak meer vermogen aan dan het oorspronkelijk geïnvesteerde bedrag." },
-        { q:"Wat meet het dividendrendement?", options:["De jaarlijkse dividenduitkering van een aandeel als percentage van de aandelenkoers","Het aantal keren dat dividend per jaar wordt uitgekeerd","Het totale bedrag dat een bedrijf aan dividend uitkeert","Het belastingtarief op dividendinkomsten"], correct:0, explain:"Een jaarlijks dividend van $2 op een aandeel van $50 is een rendement van 4% — zo kun je dividendinkomsten vergelijken tussen aandelen, ongeacht hun prijs." }
+        { q:"Wat vertelt de K/W-verhouding (koers-winstverhouding, P/E) van een aandeel je?", options:["Het dividend per aandeel","Hoeveel aandelen er dagelijks op de beurs worden verhandeld","De totale schuld van het bedrijf","Hoeveel beleggers betalen per dollar winst van het bedrijf"], correct:3, explain:"Een K/W van 20 betekent dat beleggers $20 betalen voor elke $1 aan jaarlijkse winst — een grove maatstaf voor of een aandeel duur of goedkoop lijkt ten opzichte van de winst." },
+        { q:"Wat is WPA (winst per aandeel, EPS)?", options:["De totale winst gedeeld door het aantal uitstaande aandelen","De transactiekosten per handeling","De totale omzet van een bedrijf","De prijs die je vandaag moet betalen om één aandeel te kopen"], correct:0, explain:"WPA vertaalt de totale winst naar een bedrag per aandeel, waardoor het makkelijker wordt om de winstgevendheid van sterk verschillende bedrijven te vergelijken." },
+        { q:"Wat is het verschil tussen een marktorder en een limietorder?", options:["Marktorders worden direct uitgevoerd; limietorders pas tegen een prijs die jij instelt","Het zijn twee namen voor hetzelfde soort order, gebruikt door verschillende brokers wereldwijd","Limietorders zijn alleen voor verkopen","Marktorders kunnen maar één keer per dag geplaatst worden"], correct:0, explain:"Een marktorder geeft voorrang aan snelheid — je krijgt de huidige prijs. Een limietorder geeft voorrang aan prijs — deze wordt alleen uitgevoerd op het niveau dat jij aangeeft." },
+        { q:"Waarom is rente-op-rente (compound interest) zo belangrijk voor langetermijnbeleggers?", options:["Het geldt alleen voor obligaties","Het garandeert elk jaar een vast rendement","Rendement levert weer rendement op, waardoor groei versnelt","Dat is niet zo — het is alleen relevant voor spaarrekeningen"], correct:2, explain:"Herbelegde winsten leveren zelf weer winst op. Over decennia gezien drijft dat rente-op-rente-effect vaak meer vermogen aan dan het oorspronkelijk geïnvesteerde bedrag." },
+        { q:"Wat meet het dividendrendement?", options:["Het belastingtarief op dividendinkomsten","Het totale bedrag dat een bedrijf aan dividend uitkeert","De jaarlijkse dividenduitkering als percentage van de aandelenkoers","Het aantal keren per jaar dat een bedrijf dividend uitkeert aan aandeelhouders"], correct:2, explain:"Een jaarlijks dividend van $2 op een aandeel van $50 is een rendement van 4% — zo kun je dividendinkomsten vergelijken tussen aandelen, ongeacht hun prijs." }
       ],
       intermediate:[
-        { q:"Een aandeel met een erg lage K/W-verhouding vergeleken met de sector kan betekenen dat:", options:["Het altijd een koopje is","Het ondergewaardeerd kan zijn — of dat de markt echte problemen inprijst","Het geen winst heeft","Het geen belasting betaalt"], correct:1, explain:"Een goedkoop ogende K/W kan een echte kans zijn of juist een waarschuwingssignaal — er is meer onderzoek nodig om het verschil te zien." },
-        { q:"Wat vergelijkt de K/B-verhouding (koers-boekwaarde, P/B)?", options:["De aandelenkoers met de netto boekwaarde van het bedrijf","De aandelenkoers met de merkwaarde","De aandelenkoers met de lengte van het tickersymbool","De aandelenkoers met het salaris van de CEO"], correct:0, explain:"K/B vergelijkt de marktprijs met de boekhoudkundige boekwaarde — nuttig voor kapitaalintensieve bedrijven zoals banken of vastgoed." }
+        { q:"Een aandeel met een erg lage K/W-verhouding vergeleken met de sector kan betekenen dat:", options:["Het geen belasting betaalt","Het geen winst heeft","Het kan ondergewaardeerd zijn — of de markt prijst echte problemen in","Het altijd een koopje is, omdat goedkope aandelen vanzelf weer in waarde herstellen"], correct:2, explain:"Een goedkoop ogende K/W kan een echte kans zijn of juist een waarschuwingssignaal — er is meer onderzoek nodig om het verschil te zien." },
+        { q:"Een bedrijf heeft €200 miljoen omzet en €30 miljoen nettowinst. Wat is de nettowinstmarge?", options:["30%", "15%", "6,7%", "85%"], correct:1, explain:"Nettowinstmarge = nettowinst ÷ omzet: €30 mln ÷ €200 mln = 15%. Het laat zien hoeveel van elke verkochte euro als winst overblijft. In Guide telt 15% of meer als gezond en onder 5% als fragiel." },
+        { q:"Wat is het verschil tussen een trailing K/W en een forward K/W?", options:["Trailing gebruikt de winst van het afgelopen jaar, forward de verwachte winst", "Trailing is voor obligaties en fondsen, forward alleen voor aandelen van losse bedrijven", "Forward K/W telt het dividend mee, terwijl trailing K/W het dividend weglaat", "Ze verschillen alleen in welke beurs het getal dagelijks publiceert"], correct:0, explain:"Trailing K/W kijkt terug naar de winst van de afgelopen 12 maanden. Forward K/W gebruikt de verwachte winst en zegt dus meer over wat je betaalt voor de toekomst. De App rating in Guide gebruikt de forward K/W." },
+        { q:"Een aandeel staat 35% onder zijn 3-jaarshoogtepunt. Wat zegt dat op zichzelf?", options:["Het is gegarandeerd een koopje, want koersen herstellen altijd naar het oude hoogtepunt", "Het bedrijf gaat vrijwel zeker failliet en moet je vermijden", "Het is te duur, want alleen stijgende aandelen zijn het waard om te bezitten", "Het is goedkoper dan eerst, maar je moet nog nagaan waarom"], correct:3, explain:"Een grote daling kan een koopje zijn of een bedrijf in echte problemen. Daarom combineert Guide de daling met K/W, winstmarge en vooruitzicht voordat een aandeel op de shortlist komt. De stap Historical potential kijkt eerst hoe ver een aandeel onder zijn hoogtepunt staat." },
+        { q:"Waarom is omzet alleen niet genoeg om een bedrijf te beoordelen?", options:["Omzet is hetzelfde getal als winst, alleen onder een andere naam gerapporteerd", "Een bedrijf kan veel verkopen en toch weinig of geen winst maken", "Omzet telt alleen voor banken, andere bedrijven rapporteren iets anders", "Omzet verandert elke seconde, dus je kunt het nooit tussen bedrijven vergelijken"], correct:1, explain:"Omzet is de totale verkoop, winst is wat overblijft na kosten. Hoge omzet met een dunne marge is een waarschuwingssignaal. Daarom toont de Guide-tabel de omzet naast de marge." }
       ],
       advanced:[
-        { q:"Waarom kunnen twee analisten sterk van mening verschillen over de 'reële waarde' van een aandeel?", options:["Een van beiden heeft per definitie een rekenfout gemaakt","Waardering hangt af van aannames over toekomstige groei en risico, die redelijkerwijs kunnen verschillen","Reële waarde is een vast getal dat door toezichthouders wordt bepaald","Er mag maar één analist gelijk hebben"], correct:1, explain:"Waardering is geen enkele formule — het is gebaseerd op aannames over de toekomst, dus kunnen redelijke analisten tot verschillende getallen komen." }
+        { q:"Waarom kunnen twee analisten sterk van mening verschillen over de 'reële waarde' van een aandeel?", options:["Een van beiden heeft per definitie een rekenfout gemaakt","Waardering hangt af van aannames over groei en risico, die redelijk kunnen verschillen","Reële waarde is één vast getal dat toezichthouders elk jaar berekenen en officieel publiceren","Er mag maar één analist gelijk hebben"], correct:1, explain:"Waardering is geen enkele formule — het is gebaseerd op aannames over de toekomst, dus kunnen redelijke analisten tot verschillende getallen komen." }
       ]
     },
     {
       learnMore:"Niet alle beleggingen spelen dezelfde rol. Bedrijfsaandelen geven je eigendom en een aanspraak op toekomstige groei, zonder plafond en zonder bodem. Staatsobligaties doen het tegenovergestelde: je leent geld voor een vast rendement, en ruilt opwaarts potentieel in voor voorspelbaarheid. ETF's zitten er als wrapper tussenin — één verhandelbare mand die tientallen of duizenden onderliggende aandelen of obligaties tegelijk kan bevatten, zodat je direct spreiding krijgt zonder elk onderdeel apart te kopen. Goud en zilver gedragen zich weer anders: ze keren niets uit en laten geen bedrijf groeien, maar veel beleggers houden ze aan als afdekking, een waardeopslag wanneer al het andere onzeker aanvoelt. Cryptovaluta is de nieuwste en meest afwijkende van de groep — het is geen aanspraak op de winst van een bedrijf en wordt niet gedekt door een overheid, dus de waarde steunt volledig op vraag, aanbod en vertrouwen in de onderliggende technologie. Geen van deze is simpelweg 'beter' dan de andere; ze gedragen zich verschillend onder verschillende omstandigheden, en precies daarom is het bewust mengen ervan zelf al een strategie.",
       questions:[
-        { q:"Wat is het belangrijkste verschil tussen het bezitten van een bedrijfsaandeel en een staatsobligatie?", options:["Een aandeel is eigendom met variabel rendement; een obligatie is een lening met een vaste rentebetaling","Het is hetzelfde, alleen anders genoemd","Obligaties kunnen alleen door overheden worden gekocht","Aandelen zijn altijd veiliger dan obligaties"], correct:0, explain:"Aandelen maken je mede-eigenaar, met alle ups en downs van het bedrijf. Obligaties maken je een geldschieter, meestal tegen een vaste rente voor een vaste looptijd." },
-        { q:"Wat is een ETF (exchange-traded fund)?", options:["Het aandeel van één bedrijf","Een mandje van veel bezittingen — zoals aandelen of obligaties — dat op de beurs verhandeld wordt als één aandeel","Een soort spaarrekening","Een cryptovaluta"], correct:1, explain:"Een ETF bundelt veel bezittingen in één verhandelbaar product, waardoor je direct spreiding krijgt zonder elk onderliggend bezit apart te hoeven kopen." },
-        { q:"Welke rol spelen goud en zilver doorgaans in een portefeuille?", options:["Snelgroeiende bezittingen die naar verwachting snel vermenigvuldigen","Een waardeopslag die sommige beleggers gebruiken als afdekking tegen inflatie of onzekerheid","Een soort bedrijfsaandeel","Een gegarandeerd vast inkomen"], correct:1, explain:"Edelmetalen leveren geen winst of rente op — ze worden meestal aangehouden als afdekking, en hun prijs wordt gedreven door vraag, aanbod en sentiment." },
-        { q:"Wat maakt cryptovaluta anders dan een traditioneel aandeel?", options:["Het vertegenwoordigt geen eigendom in een bedrijf en wordt niet gedekt door bedrijfswinsten of door de overheid uitgegeven geld","Het keert altijd dividend uit","Het wordt wereldwijd op dezelfde manier gereguleerd als aandelen","Het heeft geen prijsvolatiliteit"], correct:0, explain:"Crypto is geen aanspraak op de winst van een bedrijf — de waarde komt voort uit vraag, aanbod en vertrouwen in de onderliggende technologie, een fundamenteel andere beleggingscategorie." },
-        { q:"Welke van deze wordt over het algemeen gezien als de meest conservatieve, inkomensgerichte beleggingsvorm?", options:["Cryptovaluta","Staatsobligaties","Individuele groeiaandelen","Edelmetalen"], correct:1, explain:"Staatsobligaties, vooral van stabiele economieën, worden doorgaans gezien als minder risicovol — stabiele, voorspelbare rente in plaats van hoog groeipotentieel." }
+        { q:"Wat is het belangrijkste verschil tussen het bezitten van een bedrijfsaandeel en een staatsobligatie?", options:["Het is hetzelfde, alleen door verschillende brokers anders genoemd in verschillende landen","Aandelen zijn eigendom met variabel rendement; obligaties zijn leningen met vaste rente","Aandelen zijn altijd veiliger dan obligaties","Obligaties kunnen alleen door overheden worden gekocht"], correct:1, explain:"Aandelen maken je mede-eigenaar, met alle ups en downs van het bedrijf. Obligaties maken je een geldschieter, meestal tegen een vaste rente voor een vaste looptijd." },
+        { q:"Wat is een ETF (exchange-traded fund)?", options:["Een soort spaarrekening die banken aanbieden, met een vaste en gegarandeerde jaarlijkse rente","Een cryptovaluta","Een mandje van veel bezittingen dat op de beurs wordt verhandeld als één aandeel","Het aandeel van één bedrijf"], correct:2, explain:"Een ETF bundelt veel bezittingen in één verhandelbaar product, waardoor je direct spreiding krijgt zonder elk onderliggend bezit apart te hoeven kopen." },
+        { q:"Welke rol spelen goud en zilver doorgaans in een portefeuille?", options:["Een soort bedrijfsaandeel","Een waardeopslag die sommige beleggers gebruiken tegen inflatie","Een gegarandeerd vast inkomen","Snelgroeiende bezittingen die naar verwachting snel vermenigvuldigen"], correct:1, explain:"Edelmetalen leveren geen winst of rente op — ze worden meestal aangehouden als afdekking, en hun prijs wordt gedreven door vraag, aanbod en sentiment." },
+        { q:"Wat maakt cryptovaluta anders dan een traditioneel aandeel?", options:["Het geeft geen eigendom in een bedrijf en wordt niet gedekt door winsten of overheidsgeld","Het keert altijd dividend uit","Het wordt in elk land ter wereld op precies dezelfde manier gereguleerd als gewone aandelen","Het heeft geen prijsvolatiliteit"], correct:0, explain:"Crypto is geen aanspraak op de winst van een bedrijf — de waarde komt voort uit vraag, aanbod en vertrouwen in de onderliggende technologie, een fundamenteel andere beleggingscategorie." },
+        { q:"Welke van deze wordt over het algemeen gezien als de meest conservatieve, inkomensgerichte beleggingsvorm?", options:["Cryptovaluta","Edelmetalen","Individuele groeiaandelen","Staatsobligaties"], correct:3, explain:"Staatsobligaties, vooral van stabiele economieën, worden doorgaans gezien als minder risicovol — stabiele, voorspelbare rente in plaats van hoog groeipotentieel." }
       ],
       intermediate:[
-        { q:"Waarom zou een belegger zowel aandelen als obligaties samen aanhouden?", options:["Obligaties en aandelen gedragen zich vaak verschillend tijdens neergangen, waardoor het combineren ervan de schommelingen van de hele portefeuille kan dempen","Het is verplicht bij elke broker","Obligaties presteren altijd beter dan aandelen","Er is geen reden, ze zijn identiek"], correct:0, explain:"Obligaties hebben historisch gezien sommige aandelendalingen gedempt, daarom is een gemengde strategie gebruikelijk om groei en stabiliteit in balans te houden." },
-        { q:"Wat is een belangrijk structureel risico dat specifiek is voor veel cryptobezittingen, maar niet voor traditionele aandelen?", options:["Risico's rond de beveiliging van beurzen of wallets en bewaring, naast beperkte wettelijke bescherming","Ze kunnen nooit verkocht worden","Ze zijn alleen op werkdagen beschikbaar","Ze betalen vennootschapsbelasting"], correct:0, explain:"Naast prijsschommelingen brengt crypto extra risico's met zich mee rond hacks van beurzen, verloren sleutels, en dunnere wettelijke vangnetten vergeleken met beursgenoteerde effecten." },
-        { q:"Hoeveel aandelen, ETF's en cryptovaluta's bestaan er wereldwijd, ongeveer?", options:["Ongeveer 60.000 aandelen, 15.000 ETF's en meer dan 10.000 cryptovaluta's","Ongeveer 10.000 aandelen, 60.000 ETF's en 500 cryptovaluta's","Ongeveer 500 aandelen, 5.000 ETF's en 60.000 cryptovaluta's","Ongeveer 1.000 aandelen, 1.000 ETF's en 1.000 cryptovaluta's"], correct:0, explain:"Er zijn wereldwijd ongeveer 60.000 beursgenoteerde bedrijven, zo'n 15.000 ETF's, en — zoals ook bij Bitcoin hierboven aan bod kwam — ruim 10.000 verschillende cryptovaluta's. Dat is veel keuze, en precies daarom is spreiding en weten wat je koopt zo belangrijk." }
+        { q:"Waarom zou een belegger zowel aandelen als obligaties samen aanhouden?", options:["Het is verplicht bij elke broker","Er is geen echte reden, want obligaties en aandelen bewegen altijd precies hetzelfde op elke markt","Obligaties presteren altijd beter dan aandelen","Obligaties en aandelen gedragen zich vaak verschillend in neergangen, wat de schommelingen dempt"], correct:3, explain:"Obligaties hebben historisch gezien sommige aandelendalingen gedempt, daarom is een gemengde strategie gebruikelijk om groei en stabiliteit in balans te houden." },
+        { q:"Wat is een belangrijk structureel risico dat specifiek is voor veel cryptobezittingen, maar niet voor traditionele aandelen?", options:["Ze zijn alleen op werkdagen te verhandelen, tijdens de gewone openingstijden van de beurs","Ze kunnen nooit verkocht worden","Beveiligingsrisico's bij beurzen of wallets, naast beperkte wettelijke bescherming","Ze betalen vennootschapsbelasting"], correct:2, explain:"Naast prijsschommelingen brengt crypto extra risico's met zich mee rond hacks van beurzen, verloren sleutels, en dunnere wettelijke vangnetten vergeleken met beursgenoteerde effecten." },
+        { q:"Hoeveel aandelen, ETF's en cryptovaluta's bestaan er wereldwijd, ongeveer?", options:["Ongeveer 10.000 aandelen, 60.000 ETF's en minder dan 500 cryptovaluta's","Ongeveer 60.000 aandelen, 15.000 ETF's en 10.000+ cryptovaluta's","Ongeveer 500 aandelen, 5.000 ETF's en 60.000 cryptovaluta's","Ongeveer 1.000 aandelen, 1.000 ETF's en 1.000 cryptovaluta's"], correct:1, explain:"Er zijn wereldwijd ongeveer 60.000 beursgenoteerde bedrijven, zo'n 15.000 ETF's, en — zoals ook bij Bitcoin hierboven aan bod kwam — ruim 10.000 verschillende cryptovaluta's. Dat is veel keuze, en precies daarom is spreiding en weten wat je koopt zo belangrijk." }
       ],
       advanced:[
-        { q:"Een ETF die de goudprijs volgt zonder fysiek goud aan te houden, loopt welk extra risico ten opzichte van het direct bezitten van goud?", options:["Geen, ze zijn identiek","Tegenpartij- of fondsstructuurrisico, afhankelijk van hoe de ETF is opgebouwd","Het keert een verplicht dividend uit","Het kan niet op de beurs worden verhandeld"], correct:1, explain:"Afhankelijk van de structuur kan een goud-ETF steunen op derivaten of niet-toegewezen bezittingen in plaats van fysieke baren — het is goed om dat vooraf te begrijpen." }
+        { q:"Een ETF die de goudprijs volgt zonder fysiek goud aan te houden, loopt welk extra risico ten opzichte van het direct bezitten van goud?", options:["Het kan niet op de beurs worden verhandeld","Het keert een verplicht dividend uit","Tegenpartij- of fondsstructuurrisico","Geen, ze zijn identiek"], correct:2, explain:"Afhankelijk van de structuur kan een goud-ETF steunen op derivaten of niet-toegewezen bezittingen in plaats van fysieke baren — het is goed om dat vooraf te begrijpen." }
       ]
     },
     {
       learnMore:"Geen enkele aandelenkeuze, hoe goed die ook aanvoelt, zou je hele financiële toekomst moeten dragen — dat is het simpele inzicht achter spreiding. Verdeel je geld over veel bezittingen, en één tegenvaller wordt geen ramp meer. Combineer dat met een eerlijke blik op risico en rendement: meer risico nemen is hoe je de mogelijkheid van meer rendement verdient, nooit een garantie ervoor. Vanaf daar gaan de echte beslissingen niet over het kiezen van het 'beste' aandeel — ze gaan over allocatie: hoeveel gaat er naar aandelen versus obligaties versus cash, want die mix bepaalt meestal meer van je resultaat dan welk specifiek bedrijf je koos. Twee simpele gewoontes doen hier het meeste werk. Dollar-cost averaging — een vast bedrag op regelmatige momenten beleggen — betekent dat je automatisch meer koopt wanneer prijzen laag zijn en minder wanneer ze hoog zijn, zonder dat je iets hoeft te voorspellen. En herbalanceren — je mix periodiek weer richting je oorspronkelijke doel duwen — dwingt je stilletjes om winnaars die te groot zijn geworden te snoeien en achterblijvers aan te vullen, een gedisciplineerde manier om laag te kopen en hoog te verkopen zonder ooit te proberen de markt te timen.",
       questions:[
-        { q:"Waarom spreiden beleggers over veel aandelen in plaats van er maar één te kopen?", options:["Het is wettelijk verplicht","Om risico te spreiden, zodat één slecht presterend aandeel niet de hele portefeuille schaadt","Het garandeert hogere rendementen","Brokers rekenen minder kosten voor meerdere aandelen"], correct:1, explain:"Als één bezitting sterk daalt, absorbeert een gespreide portefeuille de klap beter dan een geconcentreerde — een van de weinige echte gratis lunches in beleggen." },
-        { q:"Wat is de algemene relatie tussen risico en verwacht rendement?", options:["Hoger risico gaat meestal gepaard met hoger potentieel rendement","Hoger risico betekent altijd lager rendement","Risico en rendement staan los van elkaar","Lager risico verslaat altijd hoger risico over tijd"], correct:0, explain:"Het is een afweging, geen garantie — risicovollere bezittingen moeten meer potentiële opbrengst bieden om beleggers te compenseren voor de extra onzekerheid." },
-        { q:"Wat is een indexfonds?", options:["Een fonds dat de markt probeert te verslaan door winnende aandelen te kiezen","Een fonds dat alle — of de meeste — aandelen in een index koopt en aanhoudt","Een spaarobligatie uitgegeven door de overheid","Een fonds dat alleen beschikbaar is voor institutionele beleggers"], correct:1, explain:"In plaats van te gokken welke aandelen zullen winnen, bezit een indexfonds gewoon de hele mand — lage kosten, brede spreiding, en een veelgebruikt startpunt." },
-        { q:"Wat is dollar-cost averaging (periodiek beleggen)?", options:["Een vast bedrag beleggen op regelmatige tijdstippen, ongeacht de prijs","Alleen kopen wanneer de prijs het laagste punt bereikt","Je portefeuille één keer per jaar omzetten in contant geld","De prijs van elk aandeel in de S&P 500 middelen"], correct:0, explain:"Door regelmatig hetzelfde bedrag te beleggen, koop je automatisch meer aandelen wanneer prijzen laag zijn en minder wanneer ze hoog zijn — zo vlak je het effect van timing uit." },
-        { q:"Wat betekent 'asset allocatie'?", options:["De specifieke aandelen die je bezit","Hoe je je geld verdeelt over categorieën zoals aandelen, obligaties en cash","De kosten die je broker rekent","De volgorde waarin je je bezittingen verkoopt"], correct:1, explain:"Allocatie is de grote lijn van je mix — aandelen versus obligaties versus cash — en dat bepaalt meestal meer van je resultaat op lange termijn dan welke specifieke aandelen je kiest." },
-        { q:"Les van langetermijnbeleggers: wat telt meestal zwaarder dan het perfecte moment om te kopen?", options:["Tijd in de markt: jarenlang belegd blijven","De markt timen: precies op de bodem kopen","Elke dag de koersen checken","Wachten op een gegarandeerde tip"], correct:0, explain:"Niemand timet de markt consistent. Beleggers die door de pieken en dalen heen belegd blijven, doen het meestal beter dan wie in- en uitstapt, want de beste dagen volgen vaak vlak na de slechtste." },
-        { q:"Les van beleggers: waarom is een brede ETF een sterk startpunt voor beginners vergeleken met losse aandelen kiezen?", options:["Hij spreidt het risico over veel bedrijven tegen lage kosten, en de meeste aandelenkiezers verslaan hem niet","Hij garandeert elk jaar winst","Hij kan nooit in waarde dalen","Het is het enige wat een beginner mag kopen"], correct:0, explain:"Een brede ETF bezit honderden bedrijven voor een lage vergoeding. Dat na kosten verslaan is moeilijk, zelfs voor professionals, dus het is een lastige maatstaf voor de aandelenkeuzes van een beginner." },
-        { q:"Les van beleggers: welk gedrag verslaat meestal beslissingen op gevoel?", options:["Rationeel blijven: voorzichtig zijn als de markt oververhit is en overwegen te kopen als anderen bang zijn","Kopen wat het hardst stijgt uit enthousiasme","Alles verkopen bij de eerste daling","Meegaan met hebzucht, want dat loont snel"], correct:0, explain:"Hebzucht en angst zijn de grootste vijanden van een belegger. Kopen in een hete markt en verkopen in een crisis legt verliezen vast; een plan en rationele regels voorkomen dat emoties met je geld aan de haal gaan." }
+        { q:"Waarom spreiden beleggers over veel aandelen in plaats van er maar één te kopen?", options:["Het garandeert hogere rendementen","Om risico te spreiden, zodat één slechte belegging niet alles schaadt","Brokers rekenen veel lagere kosten als je meerdere verschillende aandelen bezit","Het is wettelijk verplicht"], correct:1, explain:"Als één bezitting sterk daalt, absorbeert een gespreide portefeuille de klap beter dan een geconcentreerde — een van de weinige echte gratis lunches in beleggen." },
+        { q:"Wat is de algemene relatie tussen risico en verwacht rendement?", options:["Lager risico verslaat altijd hoger risico op de lange termijn","Risico en rendement staan los van elkaar","Hoger risico betekent meestal hoger potentieel rendement","Hoger risico betekent altijd lager rendement"], correct:2, explain:"Het is een afweging, geen garantie — risicovollere bezittingen moeten meer potentiële opbrengst bieden om beleggers te compenseren voor de extra onzekerheid." },
+        { q:"Wat is een indexfonds?", options:["Een fonds dat alle — of de meeste — aandelen in een index koopt en aanhoudt","Een fonds dat alleen beschikbaar is voor institutionele beleggers","Een fonds dat de markt probeert te verslaan door winnende aandelen te kiezen","Een spaarobligatie uitgegeven door de overheid"], correct:0, explain:"In plaats van te gokken welke aandelen zullen winnen, bezit een indexfonds gewoon de hele mand — lage kosten, brede spreiding, en een veelgebruikt startpunt." },
+        { q:"Wat is dollar-cost averaging (periodiek beleggen)?", options:["Je portefeuille één keer per jaar omzetten in contant geld","Alleen kopen wanneer de prijs het laagste punt bereikt","Een vast bedrag beleggen op vaste momenten, ongeacht de prijs","De prijs van elk afzonderlijk aandeel in de S&P 500 elke maand middelen"], correct:2, explain:"Door regelmatig hetzelfde bedrag te beleggen, koop je automatisch meer aandelen wanneer prijzen laag zijn en minder wanneer ze hoog zijn — zo vlak je het effect van timing uit." },
+        { q:"Wat betekent 'asset allocatie'?", options:["De kosten die je broker rekent","De volgorde waarin je in de loop van de tijd besluit je bezittingen te verkopen","De specifieke aandelen die je bezit","Hoe je je geld verdeelt over aandelen, obligaties en cash"], correct:3, explain:"Allocatie is de grote lijn van je mix — aandelen versus obligaties versus cash — en dat bepaalt meestal meer van je resultaat op lange termijn dan welke specifieke aandelen je kiest." },
+        { q:"Les van langetermijnbeleggers: wat telt meestal zwaarder dan het perfecte moment om te kopen?", options:["Tijd in de markt: jarenlang belegd blijven","Wachten op een gegarandeerde tip","De markt timen: precies op de bodem kopen en op de top verkopen","Elke dag de koersen checken"], correct:0, explain:"Niemand timet de markt consistent. Beleggers die door de pieken en dalen heen belegd blijven, doen het meestal beter dan wie in- en uitstapt, want de beste dagen volgen vaak vlak na de slechtste." },
+        { q:"Les van beleggers: waarom is een brede ETF een sterk startpunt voor beginners vergeleken met losse aandelen kiezen?", options:["Hij spreidt het risico over veel bedrijven tegen lage kosten","Hij kan nooit in waarde dalen","Het is het enige product dat een beginner legaal mag kopen bij een broker","Hij garandeert elk jaar winst"], correct:0, explain:"Een brede ETF bezit honderden bedrijven voor een lage vergoeding. Dat na kosten verslaan is moeilijk, zelfs voor professionals, dus het is een lastige maatstaf voor de aandelenkeuzes van een beginner." },
+        { q:"Les van beleggers: welk gedrag verslaat meestal beslissingen op gevoel?", options:["Meegaan met hebzucht, want dat loont snel","Kopen wat het hardst stijgt, uit enthousiasme en uit angst om mooie kansen en winst te missen","Alles verkopen bij de eerste daling","Rationeel blijven: voorzichtig als de markt oververhit is, kopen als anderen bang zijn"], correct:3, explain:"Hebzucht en angst zijn de grootste vijanden van een belegger. Kopen in een hete markt en verkopen in een crisis legt verliezen vast; een plan en rationele regels voorkomen dat emoties met je geld aan de haal gaan." }
       ],
       intermediate:[
-        { q:"Wat is 'herbalanceren' van een portefeuille?", options:["Alles verkopen en opnieuw beginnen","Periodiek je bezittingen weer aanpassen naar je doelverdeling","Alleen meer van je winnaars kopen","Een belastingaangifte-verplichting"], correct:1, explain:"Omdat sommige bezittingen sneller groeien dan andere, raakt je mix uit balans. Herbalanceren snoeit de winnaars en vult de achterblijvers aan om je beoogde risiconiveau te herstellen." },
-        { q:"Wat is het belangrijkste risico van te veel spreiden?", options:["Het is illegaal boven een bepaald aantal bezittingen","Rendementen kunnen op het marktgemiddelde gaan lijken, waardoor de impact van je beste keuzes verwatert","Het verlaagt kosten automatisch tot nul","Te veel spreiden bestaat niet"], correct:1, explain:"Te dun gespreid kan een portefeuille de brede markt gaan volgen — niet per se slecht, maar je winnaars hebben minder ruimte om het verschil te maken." }
+        { q:"Wat is 'herbalanceren' van een portefeuille?", options:["Al je bezittingen verkopen en helemaal opnieuw beginnen vanaf nul","Je bezit periodiek weer afstemmen op je doelverdeling","Alleen meer van je winnaars kopen","Een belastingaangifte-verplichting"], correct:1, explain:"Omdat sommige bezittingen sneller groeien dan andere, raakt je mix uit balans. Herbalanceren snoeit de winnaars en vult de achterblijvers aan om je beoogde risiconiveau te herstellen." },
+        { q:"Wat is het belangrijkste risico van te veel spreiden?", options:["Te veel spreiden bestaat niet","Het verlaagt kosten automatisch tot nul","Rendement gaat op het marktgemiddelde lijken, waardoor je beste keuzes verwateren","Het is illegaal om meer dan een bepaald aantal aandelen op één rekening te bezitten"], correct:2, explain:"Te dun gespreid kan een portefeuille de brede markt gaan volgen — niet per se slecht, maar je winnaars hebben minder ruimte om het verschil te maken." }
       ],
       advanced:[
-        { q:"Wat beschrijft 'correlatie' tussen twee bezittingen?", options:["Welke van de twee een hogere prijs heeft","Hoe nauw hun prijsbewegingen elkaar volgen","Welke van de twee een groter dividend uitkeert","Hun gecombineerde marktkapitalisatie"], correct:1, explain:"Lage of negatieve correlatie is wat spreiding daadwerkelijk risicoverlagend maakt — bezittingen die niet gelijk bewegen, dempen de schommelingen." }
+        { q:"Wat beschrijft 'correlatie' tussen twee bezittingen?", options:["Hun gecombineerde marktkapitalisatie","Welke van de twee een hogere prijs heeft","Hoe nauw hun prijsbewegingen elkaar volgen","Welke van de twee een groter dividend uitkeert"], correct:2, explain:"Lage of negatieve correlatie is wat spreiding daadwerkelijk risicoverlagend maakt — bezittingen die niet gelijk bewegen, dempen de schommelingen." }
       ]
     },
     {
       learnMore:"De kloof tussen willen beleggen en het daadwerkelijk doen is meestal kleiner dan het aanvoelt. Een account openen bij een Europees platform — Bitvavo en Kraken zijn twee bekende namen — kost doorgaans een geverifieerde ID, een gekoppelde bankrekening, en een paar minuten van je tijd; de identiteitscontrole (KYC) is overal een standaard wettelijke verplichting, geen waarschuwingssignaal specifiek voor één platform. Vanaf daar geldt een kleine transactiekost telkens wanneer je daadwerkelijk koopt of verkoopt, dus is het de moeite waard om even naar de kostenpagina van een platform te kijken voordat je begint, aangezien die kleine percentages oplopen over veel transacties of veel jaren. Veel beleggers leunen ook op aparte tools puur voor onderzoek: TradingView om prijsbewegingen in kaart te brengen, Yahoo Finance voor gratis koersen, nieuws en bedrijfscijfers — geen van beide vereist dat je erdoorheen handelt, ze zijn er alleen om te bekijken. Zet die onderdelen samen — een geverifieerd account, begrip van kosten, en een plek om onderzoek te doen — en je hebt alles wat je daadwerkelijk nodig hebt om je eerste transactie te plaatsen.",
       questions:[
-        { q:"Wat heb je doorgaans nodig om een account te openen bij een Europees handels- of cryptoplatform?", options:["Een geregistreerd bedrijf en een advocaat","Een geverifieerde ID, een bankrekening om te storten, en een paar minuten om je aan te melden","Een minimum van tienduizend euro","Een aanbeveling van een bestaande professionele handelaar"], correct:1, explain:"De meeste platforms — zoals Bitvavo of Kraken — hebben alleen identiteitsverificatie en een gekoppelde bankrekening nodig. Aanmelden zelf is meestal gratis en kost een paar minuten." },
-        { q:"Waarom vereisen platforms identiteitsverificatie (KYC)?", options:["Om je gegevens aan adverteerders te verkopen","Het is een wettelijke verplichting om fraude en witwassen te voorkomen","Alleen om het aanmelden lastiger te maken","Alleen cryptoplatforms vereisen dit, effectenbrokers niet"], correct:1, explain:"'Know Your Customer'-controles zijn een wettelijke verplichting bij zowel effectenbrokers als cryptobeurzen — een standaardstap, geen waarschuwingssignaal." },
-        { q:"Wat zijn transactiekosten (handelskosten)?", options:["Alleen een eenmalige aanmeldkosten","Een kleine kost per transactie, vaak een percentage van het bedrag of een vast tarief","Een belasting die rechtstreeks aan de overheid wordt betaald","Kosten die alleen gevorderde handelaren betalen"], correct:1, explain:"Bijna elk platform rekent iets per transactie — meestal een klein percentage of een vast tarief — het is de moeite waard om het kostenoverzicht van een platform te checken voordat je begint." },
-        { q:"Waarvoor wordt TradingView gewoonlijk gebruikt?", options:["Online boodschappen doen","Het in kaart brengen en analyseren van prijsbewegingen van aandelen, crypto en andere markten","Belastingaangifte doen","Je identiteit verifiëren bij een broker"], correct:1, explain:"TradingView is een veelgebruikte tool om grafieken te bekijken — veel beleggers gebruiken het om prijstrends te bestuderen, ook als ze via een ander platform handelen." },
-        { q:"Waarvoor wordt Yahoo Finance doorgaans gebruikt?", options:["Het versturen van internationale bankoverschrijvingen","Gratis toegang tot aandelenkoersen, financieel nieuws en bedrijfscijfers","Het verifiëren van crypto-walletadressen","Het plaatsen van hoogfrequente transacties"], correct:1, explain:"Yahoo Finance is een populaire gratis bron voor koersen, nieuws en basale bedrijfscijfers — een veelgebruikt startpunt voor onderzoek." }
+        { q:"Wat heb je doorgaans nodig om een account te openen bij een Europees handels- of cryptoplatform?", options:["Een geldig ID, een bankrekening en een paar minuten om je aan te melden","Een minimum van tienduizend euro","Een geregistreerd bedrijf en een advocaat","Een schriftelijke aanbeveling van een bestaande, ervaren professionele handelaar"], correct:0, explain:"De meeste platforms — zoals Bitvavo of Kraken — hebben alleen identiteitsverificatie en een gekoppelde bankrekening nodig. Aanmelden zelf is meestal gratis en kost een paar minuten." },
+        { q:"Waarom vereisen platforms identiteitsverificatie (KYC)?", options:["Om je gegevens aan adverteerders te verkopen","Het is wettelijk verplicht om fraude en witwassen te voorkomen","Alleen cryptoplatforms vereisen dit, effectenbrokers doen dat nooit","Alleen om het aanmelden lastiger te maken"], correct:1, explain:"'Know Your Customer'-controles zijn een wettelijke verplichting bij zowel effectenbrokers als cryptobeurzen — een standaardstap, geen waarschuwingssignaal." },
+        { q:"Wat zijn transactiekosten (handelskosten)?", options:["Een kleine kost per transactie, vaak een percentage of een vast tarief","Kosten die alleen gevorderde handelaren betalen","Een belasting die je bij elke transactie rechtstreeks aan de overheid betaalt","Alleen een eenmalige aanmeldkosten"], correct:0, explain:"Bijna elk platform rekent iets per transactie — meestal een klein percentage of een vast tarief — het is de moeite waard om het kostenoverzicht van een platform te checken voordat je begint." },
+        { q:"Waarvoor wordt TradingView gewoonlijk gebruikt?", options:["Je identiteit en woonadres verifiëren bij het openen van een nieuw brokeraccount","Online boodschappen doen","Belastingaangifte doen","Het analyseren van prijsbewegingen van aandelen, crypto en andere markten"], correct:3, explain:"TradingView is een veelgebruikte tool om grafieken te bekijken — veel beleggers gebruiken het om prijstrends te bestuderen, ook als ze via een ander platform handelen." },
+        { q:"Waarvoor wordt Yahoo Finance doorgaans gebruikt?", options:["Het versturen van internationale bankoverschrijvingen tussen je eigen rekeningen","Het plaatsen van hoogfrequente transacties","Gratis toegang tot aandelenkoersen, financieel nieuws en bedrijfsdata","Het verifiëren van crypto-walletadressen"], correct:2, explain:"Yahoo Finance is een populaire gratis bron voor koersen, nieuws en basale bedrijfscijfers — een veelgebruikt startpunt voor onderzoek." }
       ],
       intermediate:[
-        { q:"Wat is een praktische reden om kostenstructuren tussen platforms te vergelijken voordat je er één kiest?", options:["Kosten zijn overal identiek, dus het maakt niet uit","Kleine percentagekosten stapelen zich op over veel transacties en kunnen je rendement op lange termijn merkbaar beïnvloeden","Alleen professionele handelaren betalen kosten","Kosten worden na een jaar terugbetaald"], correct:1, explain:"Een schijnbaar klein kostenverschil per transactie telt flink op als je vaak handelt of decennialang belegt — een paar minuten vergelijken vooraf is de moeite waard." },
-        { q:"Waar is een 'limietorder' nuttig voor als je net begint op een nieuw platform?", options:["Altijd de laagst mogelijke prijs garanderen","Precies de prijs bepalen waartegen je wilt kopen of verkopen, in plaats van te accepteren wat de markt biedt","Alle kosten vermijden","Identiteitsverificatie omzeilen"], correct:1, explain:"Voor een beginnende handelaar die nog went aan een platform, biedt een limietorder een vangnet — je krijgt nooit een prijs die je niet had bedoeld." }
+        { q:"Wat is een praktische reden om kostenstructuren tussen platforms te vergelijken voordat je er één kiest?", options:["Kleine percentagekosten stapelen zich op en kunnen je langetermijnrendement beïnvloeden","Kosten worden na een jaar terugbetaald","Alleen professionele handelaren betalen kosten","Kosten zijn bij elk platform ter wereld identiek, dus het maakt echt niet uit welk je kiest"], correct:0, explain:"Een schijnbaar klein kostenverschil per transactie telt flink op als je vaak handelt of decennialang belegt — een paar minuten vergelijken vooraf is de moeite waard." },
+        { q:"Waar is een 'limietorder' nuttig voor als je net begint op een nieuw platform?", options:["Alle kosten vermijden","Zelf de prijs bepalen waartegen je koopt of verkoopt","Identiteitsverificatie omzeilen","Garanderen dat je bij elke order altijd de laagst mogelijke prijs krijgt"], correct:1, explain:"Voor een beginnende handelaar die nog went aan een platform, biedt een limietorder een vangnet — je krijgt nooit een prijs die je niet had bedoeld." }
       ],
       advanced:[
-        { q:"Waarom zou een belegger meer dan één platform of tool gebruiken — bijvoorbeeld een broker plus TradingView?", options:["Het is wettelijk verplicht","Grafiek-/onderzoekstools en uitvoeringsplatforms specialiseren zich vaak — de één voor analyse, de ander voor het plaatsen van transacties","Om expres dubbele kosten te betalen","Omdat geen enkel platform zowel kopen als grafieken bekijken toestaat"], correct:1, explain:"Veel beleggers doen onderzoek en bekijken grafieken op één tool, en voeren transacties uit via hun broker of beurs naar keuze — die twee taken hoeven niet op dezelfde plek te gebeuren." }
+        { q:"Waarom zou een belegger meer dan één platform of tool gebruiken — bijvoorbeeld een broker plus TradingView?", options:["Om expres dubbele kosten te betalen","Onderzoekstools en handelsplatforms specialiseren zich vaak in verschillende taken","Omdat geen enkel gereguleerd platform zowel aandelen kopen als prijsgrafieken mag aanbieden","Het is wettelijk verplicht"], correct:1, explain:"Veel beleggers doen onderzoek en bekijken grafieken op één tool, en voeren transacties uit via hun broker of beurs naar keuze — die twee taken hoeven niet op dezelfde plek te gebeuren." }
       ]
     }
   ];
@@ -988,9 +1044,9 @@
     { id:'what-is-stock', label:'Finance: what a stock is', unit:0 },
     { id:'market-moves', label:'Markets: why prices move', unit:1 },
     { id:'analyze-stocks', label:'Numbers: how to analyze a stock', unit:2 },
-    { id:'investment-types', label:'Investment: which types exist', unit:3 },
+    { id:'investment-types', label:'Investments: which types exist', unit:3 },
     { id:'build-portfolio', label:'Portfolio: how to diversify', unit:4 },
-    { id:'getting-started', label:'Start: which platform to use', unit:5 },
+    { id:'getting-started', label:'Platforms: which platform to use', unit:5 },
     { id:'playdata', label:'Play: how would my money have grown?', unit:null, playdata:true },
     { id:'guide', label:'Guide: identify your own stock', unit:null, guide:true }
   ];
@@ -1011,7 +1067,7 @@
     en: {
       'topbar.level': 'level:',
       'topbar.streak': 'streak:',
-      'topbar.score': 'check score:',
+      'topbar.score': '\u2605',
 
       'welcome.kicker': 'Welcome to',
       'welcome.mission': '<span style="color:var(--gold);">Confidence</span> for every investor.',
@@ -1020,26 +1076,25 @@
       'welcome.taglineSub2': "Across stocks, funds and crypto.",
       'welcome.taglineSub': "<span style=\"color:var(--gold);\">Guidance</span> to investing.",
       'welcome.getStarted': 'Get started',
-      'welcome.introduction': 'Introduction',
-      'welcome.proceed': 'Proceed',
-      'welcome.disclaimer': "StockFoundation does not provide financial advice. It's built for education only.",
+      'welcome.introduction': 'See intro again',
+      'welcome.proceed': 'Continue',
+      'welcome.disclaimer': "Education only, no financial advice.",
 
       'experience.title': "What's your experience?",
       'experience.question': 'Have you bought a stock or crypto before?',
       'experience.yes': 'Yes, I have',
       'experience.no': 'Not yet',
-      'experience.howTitle': 'How StockFoundation works',
-      'experience.how0': 'StockFoundation takes you on a <strong>journey</strong>: <strong>set goals</strong>, <strong>learn</strong> through videos, <strong>test</strong> your knowledge with a quiz, <strong>play</strong> with actual data, and use the <strong>guide</strong> to build a shortlist of interesting stock investments.',
-      'experience.how1': 'Every section has <strong>three quiz levels</strong> — Beginner, Intermediate, and Advanced (Advanced is still coming) — each a bit harder than the last.',
-      'experience.how3': 'You <strong>earn points</strong> as you go, and once every Beginner section is done, <strong>Intermediate unlocks</strong> — and next, <strong>Advanced</strong>.',
+      'experience.howTitle': 'How StockFound works',
+      'experience.name': '<strong>Foundation</strong> to learn investing, <strong>Found</strong> for your potential stock shortlist.<br>Watch the video to get started with StockFound.',
+      'experience.how0': '<strong>Learn</strong>, <strong>play</strong> with real data, and use the <strong>guide</strong> to build your investment shortlist.',
+      'experience.how1': '<strong>Play</strong> unlocks once you finish the Beginner level of the quiz, <strong>Guide</strong> after two Intermediate quizzes.',
       'experience.didYouKnowTitle': 'Did you know?',
-      'experience.stat1': 'of the 18-50 age group in the EU wants to invest but does not know how to start.',
-      'experience.stat2': 'said it was unclear how to come to an investment strategy — and when to buy or sell.',
-      'experience.stat3': 'said a mixed investment strategy, spread across types, was unfamiliar to them.',
+      'experience.stat1': 'of EU adults aged 18-50 want to invest but don\'t know how to start.',
       'experience.continue': 'Get started and set your goals!',
       'experience.backToApp': 'Back to app',
 
-      'goals.title': 'What brings you here?',
+      'goals.title': 'What do you want to learn?',
+      'playdata.selectLabel': 'Select investment',
       'goals.subtitle': 'Select and we guide you further.',
       'goals.continue': 'Continue',
 
@@ -1101,23 +1156,23 @@
       'playdata.riskOrderNote': 'They run from lower risk, broad and diversified, to higher risk: a single stock and a single cryptocurrency.',
       'playdata.allworldTitle': 'All World ETF',
       'playdata.allworldIntro': 'A fund that invests in thousands of stocks worldwide at once.',
-      'playdata.allworldInsight': 'Steady growth over the last 5 years, with a clear dip in 2022 as interest rates rose and inflation fears spread.',
+      'playdata.allworldInsight': 'Steady growth over time, with dips along the way, like in 2022 when interest rates rose and inflation fears spread.',
       'playdata.allworldCaption': 'Illustrative monthly figures, indexed to 100 at the start. Not real-time data.',
       'playdata.spxTitle': 'S&P 500',
       'playdata.spxIntro': 'An index of 500 large U.S. companies, a benchmark for the American market.',
-      'playdata.spxInsight': 'Strong growth, largely driven by tech stocks, with a clear dip in 2022 when interest rates rose sharply.',
+      'playdata.spxInsight': 'Strong growth, largely driven by tech stocks, with dips along the way, like in 2022 when interest rates rose sharply.',
       'playdata.spxCaption': 'Illustrative monthly averages, not real-time data.',
       'playdata.goldTitle': 'Gold',
       'playdata.goldIntro': 'A precious metal investors use to protect against inflation and uncertainty.',
-      'playdata.goldInsight': 'A strong rise, especially from 2024 onward, as uncertainty and high inflation pushed investors toward safe havens.',
+      'playdata.goldInsight': 'A strong rise in recent years, as uncertainty and high inflation pushed investors toward safe havens.',
       'playdata.goldCaption': 'Illustrative monthly figures, not real-time data.',
       'playdata.btcTitle': 'Bitcoin',
       'playdata.btcIntro': 'Bitcoin is a cryptocurrency with no company or government behind it.',
-      'playdata.btcInsight': 'Huge swings — sharp peaks like late 2024, but also steep drops, like the 2022 "crypto winter".',
+      'playdata.btcInsight': 'Huge swings — sharp peaks, but also steep drops, like the 2022 "crypto winter".',
       'playdata.btcCaption': 'Illustrative monthly figures, not real-time data.',
       'playdata.nflxTitle': 'Netflix',
       'playdata.nflxIntro': 'One company\'s stock, so its price moves entirely on its own story.',
-      'playdata.nflxInsight': 'A hard climb, but also a crash of over 70% in 2022 after a shock subscriber loss, before rallying over 600% to a new high, then dropping again. A single well-known stock can swing far harder than a diversified fund. This is just one example of a well known stock, you can analyse more under simulation.',
+      'playdata.nflxInsight': 'A hard climb over the years, but also a crash of over 70% in 2022 after a shock subscriber loss. A single well-known stock can swing far harder than a diversified fund. This is just one example of a well known stock, you can analyse more under simulation.',
       'playdata.nflxCaption': "Illustrative monthly figures, adjusted for Netflix's November 2025 stock split. Not real-time data.",
       'playdata.crossLinkTypes': 'Want to know how ETFs, stocks, gold and crypto differ? See the "Investment types" section in the quiz.',
       'playdata.crossLinkMarkets': 'Curious why prices move? See "How markets move" in the quiz.',
@@ -1125,7 +1180,7 @@
       'playdata.whatifNewTitle': 'Simulations',
       'playdata.whatifNewIntro': 'Try your own hypothetical investment and see what it could be worth today.',
       'playdata.questionsHeading': 'These are the questions you can answer:',
-      'playdata.whatifQuestion': 'What if I bought an ETF, stock, gold or crypto? What if I bought once at a specific moment? What if I bought a fixed amount per month? What would be the gain or loss today?',
+      'playdata.whatifQuestion': 'What if I bought an ETF, stock, gold or crypto? What if I bought once at a specific moment? What if I bought a fixed amount per month? What would the gain or loss have been?',
       'playdata.assetLabel': 'Asset',
       'playdata.assetAllworld': 'All World',
       'playdata.assetStock': 'S&P 500',
@@ -1148,22 +1203,23 @@
       'playdata.groupEtfs': 'ETFs',
       'playdata.groupMetals': 'Metals',
       'playdata.groupCrypto': 'Crypto',
-      'playdata.groupStocks': 'Individual stocks',
+      'playdata.groupStocks': 'Individual stocks (selected)',
       'playdata.dataScopeNote': 'Covers the largest stocks, the 3 largest cryptocurrencies, the 3 largest ETFs, gold and silver.',
       'playdata.compareLabel': 'Compare with',
       'playdata.compareNone': 'None',
       'playdata.amountLumpLabel': 'Amount invested (€)',
       'playdata.amountDcaLabel': 'Amount per month (€)',
-      'playdata.chartIndexedNote': 'Both lines indexed to 100 at the start, so they can be compared directly.',
+      'playdata.chartIndexedNote': 'Both lines show what the same amount would have become, so they can be compared directly.',
+      'playdata.tipInvested': 'invested',
       'playdata.compareLine': 'Compared to {asset}: €{finalValue} ({dir} {pct}%)',
       'playdata.diversifiedTitle': 'If you had split it evenly across all 5 examples instead:',
       'playdata.strategyLabel': 'Strategy',
       'playdata.strategyLump': 'Buy once',
       'playdata.strategyDca': 'Buy monthly (DCA)',
       'playdata.step1': 'Step 1: choose an investment type',
-      'playdata.step2': 'Step 2: choose when you bought, and when you sold (default: today)',
-      'playdata.step3': 'Step 3: choose a buying strategy',
-      'playdata.step4': 'Step 4: view the return you could have earned',
+      'playdata.step2': 'Step 2: tap the line under the chart to set when you bought and when you sold (default: the full period shown)',
+      'playdata.step3': 'Step 3: choose a buying strategy and an amount, and optionally another investment to compare with',
+      'playdata.step4': 'Step 4: view the return you could have earned, and the risk label of the investment',
       'playdata.assumptions': '"Buy once" assumes a single lump-sum purchase made on your chosen buy date, held until your chosen sell date. "Buy monthly (DCA)" means dollar-cost averaging — investing your chosen amount every month across that same period instead of all at once, something many beginner investors do (as covered in the quiz), since it smooths out the effect of timing.',
       'playdata.caption': 'Based on the same illustrative monthly figures shown above.',
       'playdata.buyLabel': 'Bought in',
@@ -1181,6 +1237,11 @@
       'playdata.lowerRisk': 'Lower risk',
       'playdata.higherRisk': 'Increased risk',
       'playdata.customize': 'Choose investment',
+      'playdata.risk.low': 'Low risk',
+      'playdata.risk.med': 'Medium risk',
+      'playdata.risk.high': 'High risk',
+      'playdata.risk.vhigh': 'Very high risk',
+      'playdata.riskNote': 'Based on the biggest fall in the last 5 years: -{dd}% from peak to low.',
       'playdata.hideExplanation': 'Hide explanation',
       'playdata.showIntroduction': 'Show introduction',
       'playdata.hideIntroduction': 'Hide introduction',
@@ -1202,10 +1263,10 @@
       'feedback.nameVoteSubtitle': 'Pick as many as you like — or suggest your own below.',
       'feedback.nameVoteCustomPlaceholder': 'Your own suggestion (optional)',
       'feedback.anythingElse': 'Anything else?',
-      'feedback.placeholder': "What should StockFoundation cover next, or what's not working?",
+      'feedback.placeholder': "What should StockFound cover next, or what's not working?",
       'feedback.send': 'Send feedback',
       'feedback.thanks': 'Thanks — your feedback is saved.',
-      'feedback.disclaimerConfigured': 'Your feedback is saved on this device, and shared with the StockFoundation team so we can improve the app.',
+      'feedback.disclaimerConfigured': 'Your feedback is saved on this device, and shared with the StockFound team so we can improve the app.',
       'feedback.disclaimerLocal': "Feedback stays on this device for now — there's no server behind this proof of concept yet.",
       'feedback.avgRating': 'Average rating: <strong>{avg} \u2605</strong> ({n} rating{plural})',
 
@@ -1232,8 +1293,11 @@
       'guide.step3Sub': 'Eliminate: analyst with low expectation?',
       'guide.step4': 'Historical potential',
       'guide.step4Sub': 'Eliminate: is it close to all time high?',
-      'progress.headline': 'Well Done',
-      'progress.sub': 'Congratulations, you are rocking it!',
+      'progress.headline': 'Your progress',
+      'progress.headlineDone': 'Well done!',
+      'progress.pointsTitle': 'Points',
+      'progress.unlocksTitle': 'Unlocks',
+      'progress.unlockHint': 'Play unlocks after Beginner, Guide after Intermediate in Markets and Numbers.',
       'progress.proceed': 'Proceed with achieving your next level!',
       'progress.levelTitle': 'Level',
       'progress.levelCap': 'Beginner, intermediate, advanced',
@@ -1252,10 +1316,13 @@
       'progress.levelAdvanced': 'Advanced',
       'guide.shortlist': 'Investment shortlist',
       'guide.outStep': 'out in step {n}',
-      'guide.legend': 'Stocks drop out step by step. Tap a stock for the reason. Example only, not advice.',
+      'guide.legend': 'Tap a stock to see why it drops out. Example, not advice.',
       'insights.hint': 'Tap a row name to sort.',
       'guide.endText': 'Apply your knowledge and prepare for investing by further reviewing your shortlist.',
+      'guide.compare': 'Compare in All stocks table',
       'guide.showDetails': 'Show details',
+      'guide.passed': '{name} passed all 4 checks.',
+      'guide.passedNums': 'Analysts: {adv}, outlook {out}, margin {m}%, P/E {pe}, {d}% below the 3-year high.',
       'guide.hideDetails': 'Hide details',
       'guide.th.stock': 'Stock',
       'guide.th.advice': 'Analysts rating',
@@ -1268,7 +1335,7 @@
       'guide.tabTable': "All stocks table",
       'insights.back': "← Guide",
       'insights.title': "All stocks table",
-      'insights.asof': "Refresh date: {date} · Tap a row to sort.",
+      'insights.asof': "Updated {date}",
       'insights.sortWeek': "Biggest weekly change",
       'insights.sortName': "A–Z",
       'insights.favOnly': "★ Favorites only",
@@ -1303,10 +1370,11 @@
       'insights.th.margin': "Margin %",
       'insights.th.opm': "Op. margin %",
       'insights.th.eps': "EPS",
+      'insights.th.rev': "Revenue (\u20AC billion)",
       'insights.th.rating': "Analysts rating",
       'insights.th.apprating': "App rating",
       'insights.th.outlook': "Future outlook",
-      'insights.legend': "<b>Colors:</b> green is strong, orange neutral, red weak. % vs max: green above \u221210%, red below \u221230%. Vs last week: green from +2%, red from \u22122%. Vs last month (ETFs): green from +5%, red from \u22125%. ETF return over 1 and 3 years is the price change only: for accumulating funds the reinvested dividend is already inside the price, for distributing funds the payouts are not counted. Green from +10%, red below 0%. P/E: green up to 15, red above 30. Margins: green from 15%, red below 5%. All prices in euros.<br><b>App rating:</b> our own rating, calculated by the app from the drop vs the 3-year max, forward P/E, net margin and outlook. Strong Buy = drop over 30%, P/E under 20, margin over 20% and strong growth. Buy = drop over 20%, P/E under 25, margin over 15% and strong growth. Hold = drop over 20%, margin over 15%, but P/E 25 or higher or weaker growth. Sell = within 10% of the max, P/E over 30 and weaker growth. Neutral = none of these.<br><b>Analysts rating:</b> the consensus of the analysts covering the stock (Strong Buy, Buy, Hold or Sell). The app does not calculate it, and it is not part of the App rating. It only plays an indirect role: a Hold or Sell counts as a warning sign in the outlook text, which the App rating uses.",
+      'insights.legend': "<b>Colors:</b> green is strong, orange neutral, red weak. All prices in euros.<details class=\"ins-more\"><summary>Thresholds and rating details</summary><p>% vs max: green above \u221210%, red below \u221230%. Vs last week: green from +2%, red from \u22122%. Vs last month (ETFs): green from +5%, red from \u22125%. ETF return over 1 and 3 years is the price change only: for accumulating funds the reinvested dividend is already inside the price, for distributing funds the payouts are not counted. Green from +10%, red below 0%. P/E: green up to 15, red above 30. Margins: green from 15%, red below 5%. All prices in euros.</p><p><b>App rating:</b> our own rating, calculated by the app from the drop vs the 3-year max, forward P/E, net margin and outlook. Strong Buy = drop over 30%, P/E under 20, margin over 20% and strong growth. Buy = drop over 20%, P/E under 25, margin over 15% and strong growth. Hold = drop over 20%, margin over 15%, but P/E 25 or higher or weaker growth. Sell = within 10% of the max, P/E over 30 and weaker growth. Neutral = none of these.</p><p><b>Analysts rating:</b> the consensus of the analysts covering the stock (Strong Buy, Buy, Hold or Sell). The app does not calculate it, and it is not part of the App rating. It only plays an indirect role: a Hold or Sell counts as a warning sign in the outlook text, which the App rating uses.</p></details>",
       'guide.th.outlook': 'Outlook',
       'guide.outlook.high': 'High',
       'guide.outlook.medium': 'Medium',
@@ -1320,7 +1388,7 @@
       'learn.title': 'Your learning path',
       'path.continue': 'Continue',
       'learn.subtitle': 'Short videos as prep for the quiz.',
-      'learn.overview': 'How StockFoundation works',
+      'learn.overview': 'How StockFound works',
       'learn.overviewSub': 'A quick tour of the app',
       'learn.comingSoon': 'Video coming soon',
       'learn.toQuiz': 'Test what you learned',
@@ -1328,13 +1396,50 @@
       'learn.here': 'Continue here',
       'learn.forYou': 'For you',
       'learn.link.examples': 'Play: see real price moves',
-      'learn.link.biggest': 'Play: the biggest companies',
+      'learn.link.biggest': 'Guide: the biggest companies',
       'learn.link.simulate': 'Play: simulate an investment',
       'learn.link.guide': 'Guide: review real stocks',
-      'learn.next.title': 'What\u2019s next? Simulate an investment, or review actual stocks as potential investments.',
-      'learn.next.play': 'Simulate an investment',
-      'learn.next.guide': 'Review actual stocks',
+      'learn.next.badge': 'Unlocked',
+      'learn.next.title': 'Play and Guide unlocked',
+      'learn.next.sub': 'New tabs open \u00B7 tap to try them',
+      'learn.skip': 'Already know the basics? Unlock Play and Guide',
+      'insights.tools': 'Search & filter',
+      'learn.next.play': 'Simulate an investment with real data',
+      'learn.next.guide': 'Build a shortlist of real stocks',
       'learn.completed': 'Completed',
+      'progress.next': 'Next: {level} \u00B7 {section}',
+      'hook.why': 'Why this risk? Learn it in {section} \u203A',
+      'hook.numbers': 'Learn to read these numbers in {section} \u203A',
+      'hook.guide': 'Learn this in {section} \u203A',
+      'nudge.next': 'Next level: {level} \u00B7 {section} \u203A',
+      'progress.unlockAll': 'Unlock all functionality',
+      'progress.relock': 'Back to unlocking step by step',
+      'intro.playTitle': 'Welcome to Play',
+      'intro.play': 'Play lets you travel back in time with real market data. Pick an investment, such as an ETF, a stock, gold or crypto, and see what your money would have become over the last 3 years. Tap the line under the chart to choose when you bought and sold, compare buying once with buying monthly, and check the risk label to see how bumpy the ride was. Past results are no guarantee for the future.',
+      'intro.guideTitle': 'Welcome to Guide',
+      'intro.guide': 'Guide helps you find your own stock shortlist, the "Found" in StockFound. Pick an industry and follow the funnel: stocks drop out on financial health, competitor risk, future outlook and historical potential, until a shortlist remains. Tap any stock to see why it dropped out or stayed in, then use Compare in All stocks table to see the numbers behind it.',
+      'intro.ok': 'Got it',
+      'disc.play': 'Education only, not financial advice.',
+      'disc.guide': 'Education only, not financial advice.',
+      'disc.table': 'Education only, not financial advice.',
+      'disc.pop': 'Education only, not financial advice.',
+      'disc.progress': 'Education only, not financial advice.',
+      'video.play': 'Watch video',
+      'video.note': 'Loads YouTube (privacy mode) when you press play.',
+      'lock.title': 'Guide unlocks after 2 quizzes',
+      'lock.sub': 'Finish Intermediate in Markets and Numbers ({n}/{total} done). These are the sections the Guide builds on.',
+      'lock.start': 'Start quiz',
+      'lock.done': 'Done',
+      'lock.hint': 'Intermediate here counts towards unlocking Guide ({n}/{total})',
+      'lock.cardSub': 'Guide unlocks next \u00B7 {n}/{total} quizzes',
+      'lock.rowSub': 'Unlocks after 2 Intermediate quizzes',
+      'learn.next.titlePlay': 'Play unlocked',
+      'nudge.guide': 'Unlock Guide: {section} \u00B7 Intermediate ({n}/{total}) \u203A',
+      'progress.unlockGuide': 'Guide unlocks after Intermediate in Markets and Numbers ({n}/{total}).',
+      'summary.congratsGuide': 'Guide unlocked! Find it in the tab bar below.',
+      'learn.begDone': 'Beginner \u2713 \u00B7 try Intermediate',
+      'learn.intDone': 'Intermediate \u2713 \u00B7 try Advanced',
+      'learn.allDone': 'All levels completed',
       'learn.upNext': 'Up next',
       'learn.recommend': 'Recommended: complete section {n} first.',
       'summary.nextVideo': 'Next: video of section {n}',
@@ -1344,7 +1449,7 @@
     nl: {
       'topbar.level': 'niveau:',
       'topbar.streak': 'reeks:',
-      'topbar.score': 'check score:',
+      'topbar.score': '\u2605',
 
       'welcome.kicker': 'Welkom bij',
       'welcome.mission': '<span style="color:var(--gold);">Vertrouwen</span> voor elke belegger.',
@@ -1353,26 +1458,25 @@
       'welcome.taglineSub2': 'Met aandelen, fondsen en crypto.',
       'welcome.taglineSub': '<span style="color:var(--gold);">Begeleiding</span> bij beleggen.',
       'welcome.getStarted': 'Aan de slag',
-      'welcome.introduction': 'Introductie',
+      'welcome.introduction': 'Intro opnieuw bekijken',
       'welcome.proceed': 'Doorgaan',
-      'welcome.disclaimer': 'StockFoundation geeft geen financieel advies. De app is uitsluitend bedoeld voor educatie.',
+      'welcome.disclaimer': 'Alleen educatie, geen financieel advies.',
 
       'experience.title': 'Wat is jouw ervaring?',
       'experience.question': 'Heb je al eens aandelen of crypto gekocht?',
       'experience.yes': 'Ja, dat heb ik',
       'experience.no': 'Nog niet',
-      'experience.howTitle': 'Hoe StockFoundation werkt',
-      'experience.how0': 'StockFoundation neemt je mee op een <strong>reis</strong>: <strong>stel doelen</strong>, <strong>leer</strong> met video\'s, <strong>test</strong> je kennis met een quiz, <strong>speel</strong> met echte data en gebruik de <strong>guide</strong> om een shortlist van interessante aandelen te maken.',
-      'experience.how1': 'Elke sectie heeft <strong>drie quizniveaus</strong> — Beginner, Intermediate en Advanced (Advanced volgt nog) — elk net iets moeilijker dan de vorige.',
-      'experience.how3': 'Je <strong>verdient punten</strong> terwijl je leert, en zodra alle Beginner-secties zijn afgerond, <strong>ontgrendel je Intermediate</strong> — en daarna <strong>Advanced</strong>.',
+      'experience.howTitle': 'Hoe StockFound werkt',
+      'experience.name': '<strong>Foundation</strong> om te leren beleggen, <strong>Found</strong> voor je potentiële aandelen-shortlist.<br>Bekijk de video om met StockFound aan de slag te gaan.',
+      'experience.how0': '<strong>Leer</strong>, <strong>speel</strong> met echte data en bouw met de <strong>guide</strong> je beleggingsshortlist.',
+      'experience.how1': '<strong>Play</strong> ontgrendelt zodra je het Beginner-niveau van de quiz afrondt, <strong>Guide</strong> na twee Intermediate-quizzen.',
       'experience.didYouKnowTitle': 'Wist je dat?',
       'experience.stat1': 'van de 18-50-jarigen in de EU wil beleggen maar weet niet hoe te beginnen.',
-      'experience.stat2': 'aangaf dat het onduidelijk was hoe tot een beleggingsstrategie te komen — en wanneer te kopen of verkopen.',
-      'experience.stat3': 'aangaf dat een gemengde beleggingsstrategie, verspreid over verschillende soorten, onbekend was.',
       'experience.continue': 'Aan de slag en stel je doelen in!',
       'experience.backToApp': 'Terug naar de app',
 
-      'goals.title': 'Wat brengt je hier?',
+      'goals.title': 'Wat wil je leren?',
+      'playdata.selectLabel': 'Kies belegging',
       'goals.subtitle': 'Kies en wij begeleiden je verder.',
       'goals.continue': 'Doorgaan',
 
@@ -1434,23 +1538,23 @@
       'playdata.riskOrderNote': 'Ze lopen van lager risico, breed gespreid, naar hoger risico: één aandeel en één cryptovaluta.',
       'playdata.allworldTitle': 'All World ETF',
       'playdata.allworldIntro': 'Een fonds dat wereldwijd in duizenden aandelen tegelijk belegt.',
-      'playdata.allworldInsight': 'Een gestage groei over de afgelopen 5 jaar, met een duidelijke dip in 2022 door stijgende rente en zorgen over inflatie.',
+      'playdata.allworldInsight': 'Een gestage groei over tijd, met dips onderweg, zoals in 2022 door stijgende rente en zorgen over inflatie.',
       'playdata.allworldCaption': 'Illustratieve maandcijfers, geïndexeerd op 100 aan het begin. Geen realtime data.',
       'playdata.spxTitle': 'S&P 500',
       'playdata.spxIntro': 'Een index van 500 grote Amerikaanse bedrijven, een graadmeter voor de Amerikaanse markt.',
-      'playdata.spxInsight': 'Sterke groei, grotendeels gedreven door technologiebedrijven, met een duidelijke dip in 2022 toen de rente snel omhoogging.',
+      'playdata.spxInsight': 'Sterke groei, grotendeels gedreven door technologiebedrijven, met dips onderweg, zoals in 2022 toen de rente snel omhoogging.',
       'playdata.spxCaption': 'Illustratieve maandgemiddelden, geen realtime data.',
       'playdata.goldTitle': 'Goud',
       'playdata.goldIntro': 'Een edelmetaal dat beleggers gebruiken als bescherming tegen inflatie en onzekerheid.',
-      'playdata.goldInsight': 'Een sterke stijging, vooral vanaf 2024, toen onzekerheid en hoge inflatie beleggers naar veilige havens dreven.',
+      'playdata.goldInsight': 'Een sterke stijging in de afgelopen jaren, toen onzekerheid en hoge inflatie beleggers naar veilige havens dreven.',
       'playdata.goldCaption': 'Illustratieve maandcijfers, geen realtime data.',
       'playdata.btcTitle': 'Bitcoin',
       'playdata.btcIntro': 'Bitcoin is een cryptovaluta zonder bedrijf of overheid erachter.',
-      'playdata.btcInsight': "Enorme schommelingen — scherpe pieken zoals eind 2024, maar ook stevige dalingen, zoals de 'cryptowinter' van 2022.",
+      'playdata.btcInsight': "Enorme schommelingen — scherpe pieken, maar ook stevige dalingen, zoals de 'cryptowinter' van 2022.",
       'playdata.btcCaption': 'Illustratieve maandcijfers, geen realtime data.',
       'playdata.nflxTitle': 'Netflix',
       'playdata.nflxIntro': 'Het aandeel van één bedrijf, dus de prijs beweegt volledig op het eigen verhaal.',
-      'playdata.nflxInsight': 'Een harde stijging, maar in 2022 ook een instorting van meer dan 70% na een schokkend verlies van abonnees, om vervolgens meer dan 600% te herstellen naar een nieuwe piek, en daarna weer te dalen. Eén bekend aandeel kan veel harder schommelen dan een gespreid fonds. Dit is slechts één voorbeeld van een bekend aandeel, je kunt er meer analyseren onder Simuleer.',
+      'playdata.nflxInsight': 'Een harde stijging over de jaren, maar in 2022 ook een instorting van meer dan 70% na een schokkend verlies van abonnees. Eén bekend aandeel kan veel harder schommelen dan een gespreid fonds. Dit is slechts één voorbeeld van een bekend aandeel, je kunt er meer analyseren onder Simuleer.',
       'playdata.nflxCaption': 'Illustratieve maandcijfers, gecorrigeerd voor de aandelensplitsing van Netflix in november 2025. Geen realtime data.',
       'playdata.crossLinkTypes': 'Wil je weten hoe ETF\'s, aandelen, goud en crypto verschillen? Zie \'Soorten investeringen\' in de quiz.',
       'playdata.crossLinkMarkets': 'Benieuwd waarom prijzen bewegen? Zie \'Hoe markten bewegen\' in de quiz.',
@@ -1458,7 +1562,7 @@
       'playdata.whatifNewTitle': 'Simulaties',
       'playdata.whatifNewIntro': 'Probeer je eigen hypothetische investering uit en zie wat die vandaag waard zou zijn.',
       'playdata.questionsHeading': 'Deze vragen kun je beantwoorden:',
-      'playdata.whatifQuestion': 'Wat als ik een ETF, aandeel, goud of crypto had gekocht? Wat als ik eenmalig had gekocht op een specifiek moment? Wat als ik elke maand een vast bedrag had ingelegd? Wat zou de winst of het verlies vandaag zijn?',
+      'playdata.whatifQuestion': 'Wat als ik een ETF, aandeel, goud of crypto had gekocht? Wat als ik eenmalig had gekocht op een specifiek moment? Wat als ik elke maand een vast bedrag had ingelegd? Wat zou de winst of het verlies zijn geweest?',
       'playdata.assetLabel': 'Beleggingstype',
       'playdata.assetAllworld': 'All World',
       'playdata.assetStock': 'S&P 500',
@@ -1481,22 +1585,23 @@
       'playdata.groupEtfs': "ETF's",
       'playdata.groupMetals': 'Metalen',
       'playdata.groupCrypto': 'Crypto',
-      'playdata.groupStocks': 'Individuele aandelen',
+      'playdata.groupStocks': 'Individuele aandelen (selectie)',
       'playdata.dataScopeNote': 'Met de grootste aandelen, de 3 grootste cryptovaluta\'s, de 3 grootste ETF\'s, goud en zilver.',
       'playdata.compareLabel': 'Vergelijk met',
       'playdata.compareNone': 'Geen',
       'playdata.amountLumpLabel': 'Geïnvesteerd bedrag (€)',
       'playdata.amountDcaLabel': 'Bedrag per maand (€)',
-      'playdata.chartIndexedNote': 'Beide lijnen zijn geïndexeerd op 100 aan het begin, zodat ze direct te vergelijken zijn.',
+      'playdata.chartIndexedNote': 'Beide lijnen laten zien wat hetzelfde bedrag was geworden, zodat ze direct te vergelijken zijn.',
+      'playdata.tipInvested': 'ingelegd',
       'playdata.compareLine': 'Vergeleken met {asset}: €{finalValue} ({pct}% {dir})',
       'playdata.diversifiedTitle': 'Als je het in plaats daarvan gelijk had verdeeld over alle 5 voorbeelden:',
       'playdata.strategyLabel': 'Strategie',
       'playdata.strategyLump': 'Eenmalig kopen',
       'playdata.strategyDca': 'Maandelijks kopen (DCA)',
       'playdata.step1': 'Stap 1: kies een belegging type',
-      'playdata.step2': 'Stap 2: kies wanneer je kocht, en wanneer je verkocht (standaard: vandaag)',
-      'playdata.step3': 'Stap 3: kies een koopstrategie',
-      'playdata.step4': 'Stap 4: bekijk het rendement dat je had kunnen behalen',
+      'playdata.step2': 'Stap 2: tik op de regel onder de grafiek om te kiezen wanneer je kocht en verkocht (standaard: de hele getoonde periode)',
+      'playdata.step3': 'Stap 3: kies een koopstrategie en een bedrag, en eventueel een andere belegging om mee te vergelijken',
+      'playdata.step4': 'Stap 4: bekijk het rendement dat je had kunnen behalen, en het risicolabel van de belegging',
       'playdata.assumptions': '"Eenmalig kopen" gaat uit van een eenmalige investering op je gekozen koopdatum, aangehouden tot je gekozen verkoopdatum. "Maandelijks kopen (DCA)" betekent dollar-cost averaging — elke maand jouw gekozen bedrag beleggen over diezelfde periode in plaats van alles ineens, iets wat veel beginnende beleggers doen (zoals behandeld in de quiz), omdat het het effect van timing uitvlakt.',
       'playdata.caption': 'Gebaseerd op dezelfde illustratieve maandcijfers als hierboven.',
       'playdata.buyLabel': 'Gekocht in',
@@ -1514,6 +1619,11 @@
       'playdata.lowerRisk': 'Lager risico',
       'playdata.higherRisk': 'Hoger risico',
       'playdata.customize': 'Kies belegging',
+      'playdata.risk.low': 'Laag risico',
+      'playdata.risk.med': 'Gemiddeld risico',
+      'playdata.risk.high': 'Hoog risico',
+      'playdata.risk.vhigh': 'Zeer hoog risico',
+      'playdata.riskNote': 'Gebaseerd op de grootste daling in de afgelopen 5 jaar: -{dd}% van top naar dal.',
       'playdata.hideExplanation': 'Verberg uitleg',
       'playdata.showIntroduction': 'Toon introductie',
       'playdata.hideIntroduction': 'Verberg introductie',
@@ -1535,10 +1645,10 @@
       'feedback.nameVoteSubtitle': 'Kies er zoveel als je wilt — of stel hieronder je eigen naam voor.',
       'feedback.nameVoteCustomPlaceholder': 'Jouw eigen suggestie (optioneel)',
       'feedback.anythingElse': 'Nog iets anders?',
-      'feedback.placeholder': 'Wat moet StockFoundation hierna behandelen, of wat werkt niet goed?',
+      'feedback.placeholder': 'Wat moet StockFound hierna behandelen, of wat werkt niet goed?',
       'feedback.send': 'Feedback versturen',
       'feedback.thanks': 'Bedankt — je feedback is opgeslagen.',
-      'feedback.disclaimerConfigured': 'Je feedback wordt op dit apparaat opgeslagen, en gedeeld met het StockFoundation-team zodat we de app kunnen verbeteren.',
+      'feedback.disclaimerConfigured': 'Je feedback wordt op dit apparaat opgeslagen, en gedeeld met het StockFound-team zodat we de app kunnen verbeteren.',
       'feedback.disclaimerLocal': 'Feedback blijft voorlopig op dit apparaat — er zit nog geen server achter dit proof of concept.',
       'feedback.avgRating': 'Gemiddelde beoordeling: <strong>{avg} \u2605</strong> ({n} beoordeling{plural})',
 
@@ -1565,8 +1675,11 @@
       'guide.step3Sub': 'Elimineer: analist met lage verwachting?',
       'guide.step4': 'Historisch potentieel',
       'guide.step4Sub': 'Elimineer: dicht bij het hoogste punt ooit?',
-      'progress.headline': 'Goed Gedaan',
-      'progress.sub': 'Gefeliciteerd, je bent goed bezig!',
+      'progress.headline': 'Jouw voortgang',
+      'progress.headlineDone': 'Goed gedaan!',
+      'progress.pointsTitle': 'Punten',
+      'progress.unlocksTitle': 'Ontgrendeld',
+      'progress.unlockHint': 'Play ontgrendelt na Beginner, Guide na Intermediate bij Markten en Cijfers.',
       'progress.proceed': 'Ga door met het bereiken van je volgende niveau!',
       'progress.levelTitle': 'Niveau',
       'progress.levelCap': 'Beginner, intermediate, advanced',
@@ -1585,10 +1698,13 @@
       'progress.levelAdvanced': 'Advanced',
       'guide.shortlist': 'Beleggingsshortlist',
       'guide.outStep': 'afgevallen in stap {n}',
-      'guide.legend': 'Aandelen vallen stap voor stap af. Tik op een aandeel voor de reden. Alleen een voorbeeld, geen advies.',
+      'guide.legend': 'Tik op een aandeel voor de reden van afvallen. Voorbeeld, geen advies.',
       'insights.hint': 'Tik op een rijnaam om te sorteren.',
       'guide.endText': 'Pas je kennis toe en bereid je voor op beleggen door je shortlist verder te bekijken.',
+      'guide.compare': 'Vergelijk in de tabel',
       'guide.showDetails': 'Toon details',
+      'guide.passed': '{name} kwam door alle 4 checks.',
+      'guide.passedNums': 'Analisten: {adv}, vooruitzicht {out}, marge {m}%, K/W {pe}, {d}% onder het 3-jaarshoogtepunt.',
       'guide.hideDetails': 'Verberg details',
       'guide.th.stock': 'Aandeel',
       'guide.th.advice': 'Analisten-rating',
@@ -1601,7 +1717,7 @@
       'guide.tabTable': "Alle aandelen-tabel",
       'insights.back': "← Guide",
       'insights.title': "Alle aandelen-tabel",
-      'insights.asof': "Verversdatum: {date} · Tik rij om te sorteren",
+      'insights.asof': "Bijgewerkt {date}",
       'insights.sortWeek': "Grootste weekverandering",
       'insights.sortName': "A–Z",
       'insights.favOnly': "★ Alleen favorieten",
@@ -1636,10 +1752,11 @@
       'insights.th.margin': "Marge %",
       'insights.th.opm': "Operat. marge %",
       'insights.th.eps': "WPA",
+      'insights.th.rev': "Omzet (\u20AC miljard)",
       'insights.th.rating': "Analisten-rating",
       'insights.th.apprating': "App-rating",
       'insights.th.outlook': "Vooruitzicht",
-      'insights.legend': "<b>Kleuren:</b> groen is sterk, oranje neutraal, rood zwak. Daling vs max: groen boven \u221210%, rood onder \u221230%. T.o.v. vorige week: groen vanaf +2%, rood vanaf \u22122%. T.o.v. vorige maand (ETF's): groen vanaf +5%, rood vanaf \u22125%. Het ETF-rendement over 1 en 3 jaar is alleen de koersverandering: bij accumulerende fondsen zit het herbelegde dividend al in de koers, bij uitkerende fondsen tellen de uitkeringen niet mee. Groen vanaf +10%, rood onder 0%. K/W: groen tot 15, rood boven 30. Marges: groen vanaf 15%, rood onder 5%. Alle bedragen in euro.<br><b>App-rating:</b> onze eigen rating, door de app berekend uit de daling t.o.v. de 3-jaarsmax, verwachte K/W, nettomarge en vooruitzicht. Strong Buy = daling meer dan 30%, K/W onder 20, marge boven 20% en sterke groei. Buy = daling meer dan 20%, K/W onder 25, marge boven 15% en sterke groei. Hold = daling meer dan 20%, marge boven 15%, maar K/W 25 of hoger of zwakkere groei. Sell = binnen 10% van de max, K/W boven 30 en zwakkere groei. Neutral = geen van deze.<br><b>Analisten-rating:</b> de consensus van de analisten die het aandeel volgen (Strong Buy, Buy, Hold of Sell). De app berekent die niet en hij maakt geen deel uit van de App-rating. Hij speelt alleen indirect mee: een Hold of Sell telt als waarschuwingssignaal in de vooruitzicht-tekst, die de App-rating gebruikt.",
+      'insights.legend': "<b>Kleuren:</b> groen is sterk, oranje neutraal, rood zwak. Alle bedragen in euro.<details class=\"ins-more\"><summary>Drempels en uitleg van de ratings</summary><p>Daling vs max: groen boven \u221210%, rood onder \u221230%. T.o.v. vorige week: groen vanaf +2%, rood vanaf \u22122%. T.o.v. vorige maand (ETF's): groen vanaf +5%, rood vanaf \u22125%. Het ETF-rendement over 1 en 3 jaar is alleen de koersverandering: bij accumulerende fondsen zit het herbelegde dividend al in de koers, bij uitkerende fondsen tellen de uitkeringen niet mee. Groen vanaf +10%, rood onder 0%. K/W: groen tot 15, rood boven 30. Marges: groen vanaf 15%, rood onder 5%. Alle bedragen in euro.</p><p><b>App-rating:</b> onze eigen rating, door de app berekend uit de daling t.o.v. de 3-jaarsmax, verwachte K/W, nettomarge en vooruitzicht. Strong Buy = daling meer dan 30%, K/W onder 20, marge boven 20% en sterke groei. Buy = daling meer dan 20%, K/W onder 25, marge boven 15% en sterke groei. Hold = daling meer dan 20%, marge boven 15%, maar K/W 25 of hoger of zwakkere groei. Sell = binnen 10% van de max, K/W boven 30 en zwakkere groei. Neutral = geen van deze.</p><p><b>Analisten-rating:</b> de consensus van de analisten die het aandeel volgen (Strong Buy, Buy, Hold of Sell). De app berekent die niet en hij maakt geen deel uit van de App-rating. Hij speelt alleen indirect mee: een Hold of Sell telt als waarschuwingssignaal in de vooruitzicht-tekst, die de App-rating gebruikt.</p></details>",
       'guide.th.outlook': 'Vooruitzicht',
       'guide.outlook.high': 'Hoog',
       'guide.outlook.medium': 'Middel',
@@ -1653,7 +1770,7 @@
       'learn.title': 'Jouw leerpad',
       'path.continue': 'Ga verder',
       'learn.subtitle': 'Korte video\'s als voorbereiding op de quiz.',
-      'learn.overview': 'Hoe StockFoundation werkt',
+      'learn.overview': 'Hoe StockFound werkt',
       'learn.overviewSub': 'Een korte rondleiding door de app',
       'learn.comingSoon': 'Video komt eraan',
       'learn.toQuiz': 'Test wat je geleerd hebt',
@@ -1661,13 +1778,49 @@
       'learn.here': 'Ga hier verder',
       'learn.forYou': 'Voor jou',
       'learn.link.examples': 'Play: bekijk echte koersbewegingen',
-      'learn.link.biggest': 'Play: de grootste bedrijven',
+      'learn.link.biggest': 'Guide: de grootste bedrijven',
       'learn.link.simulate': 'Play: simuleer een belegging',
       'learn.link.guide': 'Guide: bekijk echte aandelen',
-      'learn.next.title': 'Wat nu? Simuleer een belegging, of bekijk echte aandelen als mogelijke beleggingen.',
-      'learn.next.play': 'Simuleer een belegging',
-      'learn.next.guide': 'Bekijk echte aandelen',
+      'learn.next.badge': 'Ontgrendeld',
+      'learn.next.title': 'Play en Guide ontgrendeld',
+      'learn.next.sub': 'Nieuwe tabs open \u00B7 tik om ze te proberen',
+      'learn.skip': 'Ken je de basis al? Ontgrendel Play en Guide',
+      'insights.tools': 'Zoeken & filteren',
+      'learn.next.play': 'Simuleer een belegging met echte data',
+      'learn.next.guide': 'Bouw een shortlist van echte aandelen',
       'learn.completed': 'Afgerond',
+      'progress.next': 'Volgende: {level} \u00B7 {section}',
+      'hook.why': 'Waarom dit risico? Leer het bij {section} \u203A',
+      'hook.numbers': 'Leer deze cijfers lezen bij {section} \u203A',
+      'hook.guide': 'Leer dit bij {section} \u203A',
+      'nudge.next': 'Volgend niveau: {level} \u00B7 {section} \u203A',
+      'progress.unlockAll': 'Alle functies ontgrendelen',
+      'progress.relock': 'Terug naar stap voor stap ontgrendelen',
+      'intro.playTitle': 'Welkom bij Play',
+      'intro.guideTitle': 'Welkom bij Guide',
+      'intro.guide': 'Guide helpt je om je eigen aandelen-shortlist te vinden, het \"Found\" in StockFound. Kies een industrie en volg de trechter: aandelen vallen af op financiële gezondheid, concurrentierisico, toekomstverwachting en historisch potentieel, tot er een shortlist overblijft. Tik op een aandeel om te zien waarom het afviel of bleef, en gebruik Compare in All stocks table voor de cijfers erachter.',
+      'intro.ok': 'Begrepen',
+      'disc.play': 'Alleen educatie, geen financieel advies.',
+      'disc.guide': 'Alleen educatie, geen financieel advies.',
+      'disc.table': 'Alleen educatie, geen financieel advies.',
+      'disc.pop': 'Alleen educatie, geen financieel advies.',
+      'disc.progress': 'Alleen educatie, geen financieel advies.',
+      'video.play': 'Video afspelen',
+      'video.note': 'Laadt YouTube (privacymodus) zodra je op play drukt.',
+      'lock.title': 'Guide ontgrendelt na 2 quizzen',
+      'lock.sub': 'Rond Intermediate af bij Markten en Cijfers ({n}/{total} klaar). Dat zijn de onderdelen waar de Guide op bouwt.',
+      'lock.start': 'Start quiz',
+      'lock.done': 'Klaar',
+      'lock.hint': 'Intermediate hier telt mee voor het ontgrendelen van Guide ({n}/{total})',
+      'lock.cardSub': 'Guide volgt \u00B7 {n}/{total} quizzen',
+      'lock.rowSub': 'Ontgrendelt na 2 Intermediate-quizzen',
+      'learn.next.titlePlay': 'Play ontgrendeld',
+      'nudge.guide': 'Ontgrendel Guide: {section} \u00B7 Intermediate ({n}/{total}) \u203A',
+      'progress.unlockGuide': 'Guide ontgrendelt na Intermediate bij Markten en Cijfers ({n}/{total}).',
+      'summary.congratsGuide': 'Guide ontgrendeld! Je vindt hem in de balk onderaan.',
+      'learn.begDone': 'Beginner \u2713 \u00B7 probeer Intermediate',
+      'learn.intDone': 'Intermediate \u2713 \u00B7 probeer Advanced',
+      'learn.allDone': 'Alle niveaus afgerond',
       'learn.upNext': 'Hierna',
       'learn.recommend': 'Aanbevolen: rond eerst sectie {n} af.',
       'summary.nextVideo': 'Volgende: video van sectie {n}',
@@ -1689,9 +1842,9 @@
     'what-is-stock': 'Financiën: wat een aandeel is',
     'market-moves': 'Markten: waarom prijzen bewegen',
     'analyze-stocks': 'Cijfers: een aandeel analyseren',
-    'investment-types': 'Investeren: welke soorten er zijn',
+    'investment-types': 'Beleggingen: welke soorten er zijn',
     'build-portfolio': 'Portefeuille: hoe je spreidt',
-    'getting-started': 'Start: welk platform te gebruiken',
+    'getting-started': 'Platforms: welk platform te gebruiken',
     'playdata': 'Spelen: hoe was mijn geld gegroeid?',
     'guide': 'Guide: vind je eigen aandeel'
   };
@@ -1738,6 +1891,15 @@
     return goal.label;
   }
 
+  (function(){
+    var map = { 'experience-screen':'disc.play', 'goals-screen':'disc.play', 'learn-screen':'disc.play', 'playdata-screen':'disc.play', 'guide-screen':'disc.guide', 'insights-screen':'disc.table', 'progress-screen':'disc.progress' };
+    Object.keys(map).forEach(function(id){
+      var sc = document.getElementById(id); if(!sc) return;
+      var p = document.createElement('p'); p.className = 'mini-disc'; p.setAttribute('data-i18n', map[id]);
+      sc.appendChild(p);
+    });
+  })();
+
   function applyTranslations(){
     document.querySelectorAll('[data-i18n]').forEach(function(el){
       el.textContent = t(el.getAttribute('data-i18n'));
@@ -1766,6 +1928,9 @@
       goals:[],
       onboarded:false,
       priorExperience:null,
+      unlockAll:false,
+      navSeen:{},
+      introSeen:{},
       feedback:[],
       progress:{},
       activity:{},
@@ -1975,7 +2140,66 @@
     return true;
   }
 
+  // Play opens after Beginner (all six). Guide opens after Intermediate in Markets (1) and Numbers (2).
+  var GUIDE_NEED = [1, 2];
+  function playUnlocked(){ return !!state.unlockAll || isAllBeginnerDone(); }
+  function advancedUnlocked(){ return playUnlocked(); }
+  function guideDoneCount(){
+    var n = 0;
+    GUIDE_NEED.forEach(function(i){ if(getProgress(i).intermediateDone) n++; });
+    return n;
+  }
+  function guideUnlocked(){ return !!state.unlockAll || (playUnlocked() && guideDoneCount() === GUIDE_NEED.length); }
+  function nextGuideStep(){
+    for(var k = 0; k < GUIDE_NEED.length; k++){ if(!getProgress(GUIDE_NEED[k]).intermediateDone) return GUIDE_NEED[k]; }
+    return null;
+  }
+  function applyNavLock(){
+    var open = playUnlocked(), gOpen = guideUnlocked();
+    [els.navPlay, els.navGuide].forEach(function(b){ if(b) b.classList.toggle('hidden', !open); });
+    if(els.bottomNav) els.bottomNav.classList.toggle('nav-two', !open);
+    if(!state.navSeen) state.navSeen = {};
+    if(els.navPlay) els.navPlay.classList.toggle('is-new', open && !state.navSeen.play);
+    if(els.navGuide){
+      els.navGuide.classList.toggle('is-new', gOpen && !state.navSeen.guide);
+      els.navGuide.classList.toggle('locked', open && !gOpen);
+      var lk = els.navGuide.querySelector('.nav-lock');
+      if(!lk){ lk = document.createElement('span'); lk.className = 'nav-lock'; lk.innerHTML = lockSVG(); els.navGuide.appendChild(lk); }
+    }
+  }
+  function showGuideLock(){
+    var n = guideDoneCount();
+    openPlayModal('<h3 style="margin:0 0 6px;">' + t('lock.title') + '</h3><p>' + t('lock.sub', { n:n, total:GUIDE_NEED.length }) + '</p><div class="guide-lock-list"></div>');
+    var host = document.querySelector('#play-modal-body .guide-lock-list');
+    if(!host) return;
+    GUIDE_NEED.forEach(function(idx){
+      var done = getProgress(idx).intermediateDone;
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'learn-next-row';
+      b.innerHTML = '<span class="lnr-icon"></span><span class="lnr-text"><b></b><small></small></span><span class="lnr-arrow">&#8250;</span>';
+      b.querySelector('.lnr-icon').innerHTML = done ? '<span style="color:#C4B5FD;font-size:18px;">\u2713</span>' : lockSVG();
+      b.querySelector('b').textContent = sectionTitle(idx) + ' \u00B7 Intermediate';
+      b.querySelector('small').textContent = done ? t('lock.done') : t('lock.start');
+      b.addEventListener('click', function(){ closePlayModal(); if(done) goLearnSection(idx); else startLesson(idx, 'intermediate'); });
+      host.appendChild(b);
+    });
+  }
+
+  // The level you show = the highest tier you have fully completed (Beginner until you finish all six sections).
+  function shownLevel(){
+    var b = true, i2 = true, a = true;
+    for(var i = 0; i < SECTIONS.length; i++){
+      var p = getProgress(i);
+      if(!p.beginnerDone) b = false;
+      if(!p.intermediateDone) i2 = false;
+      if(!p.advancedDone) a = false;
+    }
+    if(a) return { name:'Advanced', done:true };
+    if(i2) return { name:'Intermediate', done:true };
+    return { name:'Beginner', done:b };
+  }
   function updateTopbar(){
+    applyNavLock();
     els.score.textContent = state.score;
     var tpFill = document.getElementById('topbar-progress-fill');
     if(tpFill){
@@ -1983,11 +2207,11 @@
       for(var q = 0; q < SECTIONS.length; q++){ if(getProgress(q).beginnerDone) dn++; }
       tpFill.style.width = Math.round(dn / SECTIONS.length * 100) + '%';
     }
-    var level = computeUserLevel();
-    els.levelVal.textContent = level;
+    var shown = shownLevel();
+    els.levelVal.textContent = shown.name + (shown.done ? ' \u2713' : '');
     els.levelStat.classList.remove('intermediate','advanced');
-    if(level === 'Intermediate') els.levelStat.classList.add('intermediate');
-    if(level === 'Advanced') els.levelStat.classList.add('advanced');
+    if(shown.name === 'Intermediate') els.levelStat.classList.add('intermediate');
+    if(shown.name === 'Advanced') els.levelStat.classList.add('advanced');
   }
 
   function computeRecommendation(){
@@ -2058,8 +2282,7 @@
     var cur = learnCurrentIndex();
     var anyProg = false;
     for(var q = 0; q < SECTIONS.length; q++){ if(getProgress(q).beginnerDone) anyProg = true; }
-    if(cur < 0 || (!anyProg && !(state.goals && state.goals.length))){ card.classList.add('hidden'); return; }
-    card.classList.remove('hidden');
+    card.classList.add('hidden'); return;
     card.querySelector('.goals-continue-label').textContent = t('path.continue');
     card.querySelector('.goals-continue-title').textContent = t('home.sectionWord') + ' ' + (cur + 1) + ' \u00B7 ' + sectionTitle(cur);
     card.onclick = function(){ learnToggled = {}; learnForceOpen = cur; navigateTo('learn'); };
@@ -2074,9 +2297,15 @@
     GOALS.forEach(function(goal){
       var card = document.createElement('div');
       card.className = 'goal-card' + (selected[goal.id] ? ' selected' : '');
+      var lab = goalLabel(goal), cut = lab.indexOf(': '), gTitle = cut > 0 ? lab.slice(0, cut) : lab, gSub = cut > 0 ? lab.slice(cut + 2) : '';
+      gSub = gSub.charAt(0).toUpperCase() + gSub.slice(1);
+      var gBadge = goal.unit !== null ? String(goal.unit + 1) : (goal.playdata ? trendSVG(16) : funnelSVG());
       card.innerHTML =
-        '<span class="goal-check">'+(selected[goal.id] ? checkSVG() : '')+'</span>'+
-        '<span>'+(goal.unit !== null ? (goal.unit + 1) + '. ' : '')+goalLabel(goal)+'</span>';
+        '<span class="learn-badge goal-badge">' + gBadge + '</span>' +
+        '<span class="learn-head-text"><span class="learn-card-title"></span><span class="learn-card-status"></span></span>' +
+        '<span class="goal-check">'+(selected[goal.id] ? checkSVG() : '')+'</span>';
+      card.querySelector('.learn-card-title').textContent = gTitle;
+      card.querySelector('.learn-card-status').textContent = gSub;
       card.addEventListener('click', function(){
         selected[goal.id] = !selected[goal.id];
         card.classList.toggle('selected', selected[goal.id]);
@@ -2088,11 +2317,17 @@
     });
 
     els.goalsContinueBtn.disabled = !Object.keys(selected).some(function(k){ return selected[k]; });
+    var curSec = learnCurrentIndex(), anyDone = false;
+    for(var gq = 0; gq < SECTIONS.length; gq++){ if(getProgress(gq).beginnerDone) anyDone = true; }
+    var resume = (curSec >= 0 && anyDone);
+    els.goalsContinueBtn.textContent = resume ? (t('path.continue') + ' \u00B7 ' + (function(w){ return w.charAt(0).toUpperCase() + w.slice(1); })(t('home.sectionWord')) + ' ' + (curSec + 1) + ': ' + sectionTitle(curSec)) : t('goals.continue');
+    els.goalsContinueBtn.removeAttribute('data-i18n');
 
     els.goalsContinueBtn.onclick = function(){
       state.goals = Object.keys(selected).filter(function(k){ return selected[k]; });
       state.onboarded = true;
       saveState();
+      if(resume){ learnToggled = {}; learnForceOpen = curSec; }
       navigateTo('learn');
     };
   }
@@ -2194,7 +2429,8 @@
     return segs;
   }
 
-  function buildChartSVG(data, lineColor, fillColor, heightOverride){
+  function buildChartSVG(data, lineColor, fillColor, heightOverride, unitPrefix){
+    unitPrefix = unitPrefix || '';
     var w = 460, h = heightOverride || 290, padL = 46, padR = 8, padT = 14, padB = 28;
     var values = data.map(function(d){ return d.value; });
     var min = Math.min.apply(null, values);
@@ -2220,14 +2456,15 @@
       '<line x1="'+padL+'" y1="'+(padT+plotH)+'" x2="'+(w-padR)+'" y2="'+(padT+plotH)+'" stroke="#C7CCC2" stroke-width="1"/>' +
       '<polygon points="'+areaPoints+'" fill="'+fillColor+'" opacity="0.7"/>' +
       '<polyline points="'+linePoints+'" fill="none" stroke="'+lineColor+'" stroke-width="2"/>' +
-      '<text x="'+padL+'" y="'+(padT+10)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+Math.round(max).toLocaleString()+'</text>' +
-      '<text x="'+padL+'" y="'+(padT+plotH-2)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+Math.round(min).toLocaleString()+'</text>' +
+      '<text x="'+padL+'" y="'+(padT+10)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+unitPrefix+Math.round(max).toLocaleString()+'</text>' +
+      '<text x="'+padL+'" y="'+(padT+plotH-2)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+unitPrefix+Math.round(min).toLocaleString()+'</text>' +
       yearLabels +
       '</svg>'
     );
   }
 
-  function buildComparisonChartSVG(dataA, colorA, dataB, colorB, heightOverride){
+  function buildComparisonChartSVG(dataA, colorA, dataB, colorB, heightOverride, unitPrefix){
+    unitPrefix = unitPrefix || '';
     var w = 460, h = heightOverride || 290, padL = 46, padR = 8, padT = 14, padB = 28;
     var allValues = dataA.map(function(d){ return d.value; }).concat(dataB.map(function(d){ return d.value; }));
     var min = Math.min.apply(null, allValues);
@@ -2251,15 +2488,15 @@
       '<line x1="'+padL+'" y1="'+(padT+plotH)+'" x2="'+(w-padR)+'" y2="'+(padT+plotH)+'" stroke="#C7CCC2" stroke-width="1"/>' +
       '<polyline points="'+lineB+'" fill="none" stroke="'+colorB+'" stroke-width="2"/>' +
       '<polyline points="'+lineA+'" fill="none" stroke="'+colorA+'" stroke-width="2"/>' +
-      '<text x="'+padL+'" y="'+(padT+10)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+Math.round(max).toLocaleString()+'</text>' +
-      '<text x="'+padL+'" y="'+(padT+plotH-2)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+Math.round(min).toLocaleString()+'</text>' +
+      '<text x="'+padL+'" y="'+(padT+10)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+unitPrefix+Math.round(max).toLocaleString()+'</text>' +
+      '<text x="'+padL+'" y="'+(padT+plotH-2)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Mono, monospace">'+unitPrefix+Math.round(min).toLocaleString()+'</text>' +
       '<text x="'+padL+'" y="'+(h-6)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Sans, sans-serif">'+dataA[0].label+'</text>' +
       '<text x="'+(w-padR)+'" y="'+(h-6)+'" font-size="13" fill="#4B564E" font-family="IBM Plex Sans, sans-serif" text-anchor="end">'+dataA[dataA.length-1].label+'</text>' +
       '</svg>'
     );
   }
 
-  function attachChartInteraction(containerId, dataGetter, dotColor){
+  function attachChartInteraction(containerId, dataGetter, dotColor, opts){
     var container = document.getElementById(containerId);
     if(!container) return;
     var svg = container.querySelector('svg');
@@ -2309,7 +2546,9 @@
       svg.appendChild(dot);
     }
 
+    var dot2 = null;
     function handleMove(clientX){
+      if(opts && opts.series){ return handleMoveMulti(clientX); }
       var data = dataGetter();
       if(!data || !data.length) return;
       var rect = svg.getBoundingClientRect();
@@ -2341,10 +2580,36 @@
       tooltip.style.left = Math.min(Math.max(pctLeft, 14), 86) + '%';
     }
 
+    function handleMoveMulti(clientX){
+      var ser = opts.series, n = ser[0].data.length;
+      var rect = svg.getBoundingClientRect(); if(!rect.width || n < 2) return;
+      var xv = (clientX - rect.left) * (w / rect.width);
+      var idx = Math.max(0, Math.min(n - 1, Math.round(((xv - padL) / plotW) * (n - 1))));
+      var all = []; ser.forEach(function(se){ se.data.forEach(function(d){ all.push(d.value); }); });
+      var mn = Math.min.apply(null, all), mx = Math.max.apply(null, all);
+      var px = padL + (idx / (n - 1)) * plotW;
+      var yOf = function(v){ return padT + plotH - ((v - mn) / ((mx - mn) || 1)) * plotH; };
+      guide.setAttribute('x1', px); guide.setAttribute('x2', px); guide.style.display = 'block';
+      dot.setAttribute('cx', px); dot.setAttribute('cy', yOf(ser[0].data[idx].value)); dot.setAttribute('fill', ser[0].color); dot.style.display = 'block';
+      if(ser.length > 1){
+        if(!dot2){ dot2 = svg.querySelector('.hover-dot2'); }
+        if(!dot2){
+          dot2 = document.createElementNS(ns, 'circle'); dot2.setAttribute('class', 'hover-dot2'); dot2.setAttribute('r', 4.5);
+          dot2.setAttribute('stroke', '#fff'); dot2.setAttribute('stroke-width', '1.5'); svg.appendChild(dot2);
+        }
+        dot2.setAttribute('cx', px); dot2.setAttribute('cy', yOf(ser[1].data[idx].value)); dot2.setAttribute('fill', ser[1].color); dot2.style.display = 'block';
+      }
+      tooltip.innerHTML = opts.tip(idx);
+      tooltip.classList.remove('hidden');
+      var cw = container.clientWidth, tw = tooltip.offsetWidth, sx = (px / w) * cw;
+      tooltip.style.left = Math.max(tw / 2 + 2, Math.min(cw - tw / 2 - 2, sx)) + 'px';
+    }
+
     function handleLeave(){
       tooltip.classList.add('hidden');
       guide.style.display = 'none';
       dot.style.display = 'none';
+      if(dot2) dot2.style.display = 'none';
     }
 
     if(!svg.dataset.hoverBound){
@@ -2580,7 +2845,8 @@
     });
   }
 
-  function equalizePlayBoxes(){
+  function equalizePlayBoxes(){ return; }
+  function equalizePlayBoxesOld(){
     var ids = ['playdata-examples','playdata-scenario','playdata-biggest'], items = [], max = 0;
     var cust = document.getElementById('whatif-custom'), custHidden = cust ? cust.classList.contains('hidden') : true;
     if(cust) cust.classList.add('hidden');
@@ -2600,6 +2866,64 @@
     if(cust && !custHidden) cust.classList.remove('hidden');
   }
   window.addEventListener('resize', function(){ try{ equalizePlayBoxes(); }catch(e){} });
+  var PLAY_INFO_KEY = { allworld:'allworld', spx:'spx', gold:'gold', nflx:'nflx', btc:'btc' };
+  function assetMaxDrop(data){
+    var pk = 0, dd = 0;
+    data.forEach(function(d){ pk = Math.max(pk, d.value); if(pk > 0) dd = Math.max(dd, 1 - d.value / pk); });
+    return Math.round(dd * 100);
+  }
+  function riskLevel(dd){
+    if(dd < 25) return 'low';
+    if(dd < 40) return 'med';
+    if(dd < 65) return 'high';
+    return 'vhigh';
+  }
+  var playInsightKey = null;
+  function updatePlayInfo(){
+    var sel = document.getElementById('whatif-asset'); if(!sel) return;
+    var asset = WHATIF_ASSETS[sel.value]; if(!asset) return;
+    var dd = (PLAY_DD[asset.key] !== undefined ? PLAY_DD[asset.key] : assetMaxDrop(asset.data)), lvKey = riskLevel(dd);
+    var badge = document.getElementById('whatif-risk-badge');
+    if(badge){
+      badge.className = 'risk-badge risk-' + lvKey;
+      badge.textContent = t('playdata.risk.' + lvKey);
+      badge.setAttribute('data-dd', String(dd));
+    }
+    playInsightKey = PLAY_INFO_KEY[sel.value] || null;
+    var hook = document.getElementById('whatif-learn');
+    if(hook){
+      var av = sel.value, sIdx = (av === 'allworld' || av === 'spx' || av === 'nasdaq100') ? 4 : ((av === 'gold' || av === 'silver' || av === 'btc' || av === 'eth' || av === 'sol') ? 3 : 2);
+      hook.textContent = t('hook.why', { section:sectionTitle(sIdx) });
+      hook.onclick = function(){ goLearnSection(sIdx); };
+    }
+    updateNudges();
+  }
+  (function(){
+    var sel = document.getElementById('whatif-asset');
+    if(sel) sel.addEventListener('change', updatePlayInfo);
+    var ib = document.getElementById('whatif-info-btn');
+    if(ib) ib.addEventListener('click', function(){
+      var sel2 = document.getElementById('whatif-asset'), asset = sel2 ? WHATIF_ASSETS[sel2.value] : null;
+      if(!asset) return;
+      var badge = document.getElementById('whatif-risk-badge'), k = playInsightKey;
+      var html = '<h3 style="margin:0 0 6px;">' + (function(n){ n = n.replace(/^(the|de|het)\s+/i, ''); return n.charAt(0).toUpperCase() + n.slice(1); })(whatifAssetLabel(asset)) + '</h3>' +
+        '<p><span class="' + (badge ? badge.className : 'risk-badge') + '">' + (badge ? badge.textContent : '') + '</span> <small>' + t('playdata.riskNote', { dd:(badge ? badge.getAttribute('data-dd') : '') }) + '</small></p>';
+      if(k){ html += '<p>' + t('playdata.' + k + 'Intro') + '</p><p>' + t('playdata.' + k + 'Insight') + '</p>'; }
+      var cmpSel = document.getElementById('whatif-compare');
+      if(cmpSel && cmpSel.value && cmpSel.value !== 'none' && cmpSel.value !== sel2.value) html += '<p><small>' + t('playdata.chartIndexedNote') + '</small></p>';
+      var ex = document.getElementById('scenario-info-block');
+      if(ex) html += '<hr style="border:0;border-top:1px solid var(--line);margin:12px 0;">' + ex.innerHTML;
+      openPlayModal(html);
+    });
+    var chip = document.getElementById('whatif-meta');
+    if(chip) chip.addEventListener('click', function(){
+      var box = document.getElementById('whatif-custom'); if(!box) return;
+      var open = box.classList.toggle('hidden') === false;
+      chip.setAttribute('aria-expanded', open ? 'true' : 'false');
+      chip.classList.toggle('open', open);
+    });
+  })();
+
   function switchPlaydataSubtab(subtab){
     var examplesEl = document.getElementById('playdata-examples');
     var scenarioEl = document.getElementById('playdata-scenario');
@@ -2618,7 +2942,7 @@
       var btn = document.getElementById(id);
       if(btn) btn.classList.toggle('active', subtab === 'scenario');
     });
-    try{ equalizePlayBoxes(); }catch(e){}
+    try{ updatePlayInfo(); }catch(e){}
     window.scrollTo(0, 0);
   }
 
@@ -2781,30 +3105,49 @@
     var compareAsset = (compareKey && compareKey !== 'none' && compareKey !== assetEl.value) ? (WHATIF_ASSETS[compareKey] || null) : null;
     var compareResult = compareAsset ? computeReturn(compareAsset.data, buyIdx, sellIdx, strategy, amount) : null;
 
+    var shortName = function(a){ var n = whatifAssetLabel(a).replace(/^(the|de|het)\s+/i, ''); return n.charAt(0).toUpperCase() + n.slice(1); };
     var titleEl = document.getElementById('whatif-chart-title');
     if(titleEl){
-      var shortName = function(a){ var n = whatifAssetLabel(a).replace(/^(the|de|het)\s+/i, ''); return n.charAt(0).toUpperCase() + n.slice(1); };
       titleEl.textContent = shortName(asset) + (compareAsset ? ' vs ' + shortName(compareAsset) : '');
       var metaEl = document.getElementById('whatif-meta');
       if(metaEl) metaEl.textContent = buyLabel + ' \u2013 ' + sellLabel + ' \u00b7 ' + (strategy === 'lump' ? t('playdata.strategyLump') : t('playdata.strategyDca')) + ' \u00b7 \u20AC' + formatEuro(amount);
     }
     var legendEl = document.getElementById('whatif-chart-legend');
+    var eur = function(v){ return '\u20AC' + formatEuro(v); };
+    var pctTxt = function(p){ return (p >= 0 ? '+' : '\u2212') + Math.abs(p).toFixed(1) + '%'; };
+    // value of the user's money over time (lump sum or monthly), in euros
+    var valueSeries = function(slice){
+      var shares = 0, out = [];
+      slice.forEach(function(d, i){
+        var invested;
+        if(strategy === 'lump'){ if(i === 0) shares = amount / d.value; invested = amount; }
+        else { shares += amount / d.value; invested = amount * (i + 1); }
+        out.push({ label: d.label, value: shares * d.value, invested: invested });
+      });
+      return out;
+    };
+    var seriesA = valueSeries(primary.slice);
+    var rowTxt = function(r){ return '<b>' + eur(r.value) + '</b> ' + pctTxt((r.value / r.invested - 1) * 100); };
+    var dateTxt = function(r){ return '<span class="tip-date">' + r.label + (strategy === 'lump' ? '' : ' \u00b7 ' + eur(r.invested) + ' ' + t('playdata.tipInvested')) + '</span>'; };
     if(compareAsset && compareResult){
       var compareC = chartColor(compareAsset.key);
-      var indexedA = primary.slice.map(function(d){ return { label: d.label, value: (d.value/primary.slice[0].value)*100 }; });
-      var indexedB = compareResult.slice.map(function(d){ return { label: d.label, value: (d.value/compareResult.slice[0].value)*100 }; });
-      chartEl.innerHTML = buildComparisonChartSVG(indexedA, assetC.color, indexedB, compareC.color);
-      attachChartInteraction('whatif-chart', function(){ return indexedA; }, assetC.color);
-      if(chartNoteEl) chartNoteEl.classList.remove('hidden');
-      if(legendEl){
-        legendEl.innerHTML =
-          '<div class="whatif-legend-item"><span class="whatif-legend-dot" style="background:' + assetC.color + '"></span>' + assetLabel + '</div>' +
-          '<div class="whatif-legend-item"><span class="whatif-legend-dot" style="background:' + compareC.color + '"></span>' + whatifAssetLabel(compareAsset) + '</div>';
-        legendEl.classList.remove('hidden');
-      }
+      var seriesB = valueSeries(compareResult.slice);
+      chartEl.innerHTML = buildComparisonChartSVG(seriesA, assetC.color, seriesB, compareC.color, undefined, '\u20AC');
+      var dotHtml = function(c){ return '<i class="tip-dot" style="background:' + c + '"></i>'; };
+      attachChartInteraction('whatif-chart', function(){ return seriesA; }, assetC.color, {
+        series: [{ data: seriesA, color: assetC.color }, { data: seriesB, color: compareC.color }],
+        tip: function(i){ return dateTxt(seriesA[i]) +
+          '<span class="tip-row">' + dotHtml(assetC.color) + shortName(asset) + ' ' + rowTxt(seriesA[i]) + '</span>' +
+          '<span class="tip-row">' + dotHtml(compareC.color) + shortName(compareAsset) + ' ' + rowTxt(seriesB[i]) + '</span>'; }
+      });
+      if(chartNoteEl) chartNoteEl.classList.add('hidden');
+      if(legendEl) legendEl.classList.add('hidden');
     } else {
-      chartEl.innerHTML = buildChartSVG(primary.slice, assetC.color, assetC.fill);
-      attachChartInteraction('whatif-chart', function(){ return currentWhatifSlice; }, assetC.color);
+      chartEl.innerHTML = buildChartSVG(seriesA, assetC.color, assetC.fill, undefined, '\u20AC');
+      attachChartInteraction('whatif-chart', function(){ return seriesA; }, assetC.color, {
+        series: [{ data: seriesA, color: assetC.color }],
+        tip: function(i){ return dateTxt(seriesA[i]) + '<span class="tip-row">' + rowTxt(seriesA[i]) + '</span>'; }
+      });
       if(chartNoteEl) chartNoteEl.classList.add('hidden');
       if(legendEl) legendEl.classList.add('hidden');
     }
@@ -2828,11 +3171,11 @@
       html =
         '<div class="trade-result-split">' +
           '<div class="trade-result-col">' +
-            '<div class="trade-result-col-label">' + assetLabel + '</div>' +
+            '<div class="trade-result-col-label"><i class="whatif-legend-dot" style="background:' + assetC.color + '"></i>' + shortName(asset) + '</div>' +
             '<div class="trade-result-pct' + (primary.pct < 0 ? ' neg' : '') + '">' + pctSign + Math.abs(primary.pct).toFixed(1) + '%</div>' + vs(primary) +
           '</div>' +
           '<div class="trade-result-col">' +
-            '<div class="trade-result-col-label">' + whatifAssetLabel(compareAsset) + '</div>' +
+            '<div class="trade-result-col-label"><i class="whatif-legend-dot" style="background:' + chartColor(compareAsset.key).color + '"></i>' + shortName(compareAsset) + '</div>' +
             '<div class="trade-result-pct' + (compareResult.pct < 0 ? ' neg' : '') + '">' + comparePctSign + Math.abs(compareResult.pct).toFixed(1) + '%</div>' + vs(compareResult) +
           '</div>' +
         '</div>';
@@ -2919,6 +3262,8 @@
   }
 
   function resetGeneralFeedbackForm(){
+    feedbackOpenedAt = Date.now();
+    var hpEl = document.getElementById('fb-website'); if(hpEl) hpEl.value = '';
     els.generalFeedbackInput.value = '';
     els.generalFeedbackThanks.classList.add('hidden');
     selectedStars = 0;
@@ -2937,11 +3282,32 @@
     if(!state.feedback) state.feedback = [];
     state.feedback.push(entry);
     saveState();
+    if(!feedbackLooksHuman()) return;
+    feedbackLastSent = Date.now();
     submitFeedbackRemote(entry);
   }
 
+  var feedbackOpenedAt = Date.now(), feedbackLastSent = 0;
+  function feedbackLooksHuman(){
+    var hp = document.getElementById('fb-website');
+    if(hp && hp.value) return false;                 // honeypot filled in: a bot
+    if(Date.now() - feedbackOpenedAt < 2500) return false; // sent faster than a person can
+    if(Date.now() - feedbackLastSent < 15000) return false; // max one message per 15 s
+    return true;
+  }
+  function clipFeedback(entry){
+    var o = {}, cut = function(v, n){ return (typeof v === 'string') ? v.slice(0, n) : v; };
+    o.type = cut(entry.type, 20); o.date = cut(entry.date, 12);
+    o.text = cut(entry.text, 1000); o.customName = cut(entry.customName, 40);
+    o.stars = (typeof entry.stars === 'number' && entry.stars >= 1 && entry.stars <= 5) ? entry.stars : null;
+    o.unit = (typeof entry.unit === 'number') ? entry.unit : undefined;
+    o.topics = (entry.topics || []).slice(0, 12).map(function(x){ return cut(String(x), 40); });
+    o.nameVotes = (entry.nameVotes || []).slice(0, 8).map(function(x){ return cut(String(x), 40); });
+    return o;
+  }
   function submitFeedbackRemote(entry){
     if(!FEEDBACK_ENDPOINT_URL) return;
+    entry = clipFeedback(entry);
     try{
       fetch(FEEDBACK_ENDPOINT_URL, {
         method: 'POST',
@@ -2959,9 +3325,9 @@
       { id:'what-is-stock', label:'Finance: what a stock actually is', value:15 },
       { id:'market-moves', label:'Markets: why prices move the way they do', value:22 },
       { id:'analyze-stocks', label:'Numbers: how to analyze a stock before buying', value:41 },
-      { id:'investment-types', label:'Investment: which investment types exist', value:28 },
+      { id:'investment-types', label:'Investments: which investment types exist', value:28 },
       { id:'build-portfolio', label:'Portfolio: how to diversify your investment', value:34 },
-      { id:'getting-started', label:'Start: which platform to use and how', value:46 },
+      { id:'getting-started', label:'Platforms: which platform to use and how', value:46 },
       { id:'playdata', label:'Play: how would my money have grown if I had invested it', value:52 }
     ],
     avgStars: 4.2,
@@ -2970,6 +3336,7 @@
   };
 
   function loadFeedbackSummary(){
+    return; // summary card is hidden: no request to the feedback endpoint needed
     if(!FEEDBACK_ENDPOINT_URL){
       renderFeedbackSummary(DUMMY_FEEDBACK_SUMMARY);
       return;
@@ -3095,9 +3462,11 @@
   }
 
   function renderWelcomeScreen(){
-    els.welcomeIntroBtn.classList.remove('hidden');
+    els.welcomeIntroBtn.classList.toggle('hidden', !state.onboarded);
     els.welcomeIntroBtn.textContent = t('welcome.introduction');
     els.welcomeIntroBtn.onclick = function(){ navigateTo('experience'); };
+    var pfb = document.getElementById('progress-feedback-btn');
+    if(pfb){ pfb.textContent = t('welcome.feedback'); pfb.onclick = function(){ navigateTo('feedback'); }; }
     var wfb = document.getElementById('welcome-feedback-btn');
     if(wfb){ wfb.textContent = t('welcome.feedback'); wfb.onclick = function(){ navigateTo('feedback'); }; }
     if(state.onboarded){
@@ -3105,7 +3474,7 @@
       els.welcomeContinueBtn.onclick = function(){ navigateTo('goals'); };
     } else {
       els.welcomeContinueBtn.textContent = t('welcome.getStarted');
-      els.welcomeContinueBtn.onclick = function(){ navigateTo('goals'); };
+      els.welcomeContinueBtn.onclick = function(){ navigateTo('experience'); };
     }
     var taglineEl1 = document.getElementById('welcome-tagline-el1');
     var taglineEl2 = document.getElementById('welcome-tagline-el2');
@@ -3132,7 +3501,7 @@
 
   // Add YouTube links here (full URL or video id). Index 0 = overview, 1-6 = quiz sections in order.
   var LEARN_VIDEOS = [
-    'https://youtu.be/bYuRX9Z4qgs',
+    'https://youtu.be/pOGTR_fhC7Y',
     'https://youtu.be/S-v15K5RN0k',
     'https://youtu.be/BB-YNIvCJr4',
     'https://youtu.be/5lLpHNtXUFg',
@@ -3141,6 +3510,34 @@
     'https://youtu.be/-B0RMaT7ALc'
   ];
 
+  function renderWelcomeVideo(){
+    var slot = document.getElementById('welcome-video-slot'); if(!slot) return;
+    slot.outerHTML = ytFacade('pOGTR_fhC7Y', 'How StockFound works');
+  }
+  function ytFacade(vid, title){
+    return '<div class="yt-facade" data-vid="' + String(vid).replace(/[^A-Za-z0-9_-]/g,'') + '" data-title="' + (title || '') + '">' +
+      '<button type="button" class="yt-play" aria-label="' + t('video.play') + '"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><span>' + t('video.play') + '</span></button>' +
+      '<small>' + t('video.note') + '</small></div>';
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('.yt-play') : null; if(!b) return;
+    var f = b.closest('.yt-facade'); if(!f) return;
+    var vid = f.getAttribute('data-vid'); if(!vid) return;
+    var ifr = document.createElement('iframe');
+    ifr.src = 'https://www.youtube-nocookie.com/embed/' + vid + '?autoplay=1&rel=0';
+    ifr.title = f.getAttribute('data-title') || 'Video';
+    ifr.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    ifr.setAttribute('allowfullscreen',''); ifr.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+    f.parentNode.replaceChild(ifr, f);
+  });
+  renderWelcomeVideo();
+  function stopVideos(root){
+    Array.prototype.forEach.call((root || document).querySelectorAll('iframe[src*="youtube-nocookie.com/embed/"]'), function(f){
+      var m = /embed\/([A-Za-z0-9_-]+)/.exec(f.src); if(!m) return;
+      var d = document.createElement('div'); d.innerHTML = ytFacade(m[1], f.title === 'Video' ? '' : f.title);
+      f.parentNode.replaceChild(d.firstChild, f);
+    });
+  }
   function youtubeId(v){
     if(!v) return '';
     var m = String(v).match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([A-Za-z0-9_-]{11})/);
@@ -3158,7 +3555,7 @@
     return -1;
   }
 
-  var LEARN_LINKS = { 1:['play','examples','learn.link.examples'], 2:['play','biggest','learn.link.biggest'], 4:['play','scenario','learn.link.simulate'], 5:['guide','','learn.link.guide'] };
+  var LEARN_LINKS = { 1:['play','examples','learn.link.examples'], 2:['guidebig','','learn.link.biggest'], 4:['play','scenario','learn.link.simulate'], 5:['guide','','learn.link.guide'] };
   function renderLearn(){
     var list = document.getElementById('learn-list');
     if(!list) return;
@@ -3177,6 +3574,7 @@
       var c = cards[idx];
       if(!c) return;
       if(flag) c.fill();
+      if(!flag) stopVideos(c.body);
       c.body.classList.toggle('hidden', !flag);
       c.card.classList.toggle('is-open', flag);
       c.head.setAttribute('aria-expanded', flag ? 'true' : 'false');
@@ -3201,7 +3599,7 @@
       head.querySelector('.learn-badge').textContent = done ? '\u2713' : String(i + 1);
       head.querySelector('.learn-card-title').textContent = sectionTitle(i);
       var recForGoals = computeRecommendation();
-      var statusTxt = done ? t('learn.completed') : (isCur ? t('learn.here') : t('learn.upNext'));
+      var statusTxt = done ? (prog.advancedDone ? t('learn.allDone') : (prog.intermediateDone ? t('learn.intDone') : t('learn.begDone'))) : (isCur ? t('learn.here') : t('learn.upNext'));
       if(!recForGoals.recommendAll && recForGoals.recommendedIndex === i && !done) statusTxt += ' \u00B7 ' + t('learn.forYou');
       head.querySelector('.learn-card-status').textContent = statusTxt;
       card.appendChild(head);
@@ -3212,7 +3610,7 @@
         body.dataset.filled = '1';
         var vid = youtubeId(LEARN_VIDEOS[i + 1]);
         var media = vid
-          ? '<iframe src="https://www.youtube.com/embed/' + vid + '" title="" allowfullscreen loading="lazy"></iframe>'
+          ? ytFacade(vid, '')
           : '<div class="learn-soon">' + t('learn.comingSoon') + '</div>';
         var html = '';
         if(cur >= 0 && i > cur){ html += '<p class="learn-recommend"></p>'; }
@@ -3226,11 +3624,13 @@
         body.appendChild(qLabel);
         var tierRow = document.createElement('div');
         tierRow.className = 'tier-row learn-tiers';
+        var nextTierSet = false;
         [['beginner','Beginner',true],['intermediate','Intermediate',prog.beginnerDone],['advanced','Advanced',prog.intermediateDone]].forEach(function(tr){
           var lvl = tr[0], name = tr[1], unlocked = tr[2];
           var doneFlag = prog[lvl + 'Done'];
           var btn = document.createElement('button');
-          btn.className = 'tier-btn' + (unlocked ? (doneFlag ? ' done' : '') : ' locked');
+          var isNextTier = unlocked && !doneFlag && !nextTierSet; if(isNextTier) nextTierSet = true;
+          btn.className = 'tier-btn' + (unlocked ? (doneFlag ? ' done' : '') : ' locked') + (isNextTier ? ' next' : '');
           if(unlocked){
             btn.textContent = doneFlag ? name + ' \u2713' : name;
             btn.addEventListener('click', function(){ startLesson(i, lvl); });
@@ -3241,13 +3641,21 @@
           tierRow.appendChild(btn);
         });
         body.appendChild(tierRow);
-        var lk = LEARN_LINKS[i];
+        if(playUnlocked() && !guideUnlocked() && GUIDE_NEED.indexOf(i) !== -1 && !prog.intermediateDone){
+          var gh = document.createElement('p');
+          gh.className = 'learn-unlock-hint';
+          gh.innerHTML = lockSVG() + '<span></span>';
+          gh.querySelector('span').textContent = t('lock.hint', { n:guideDoneCount(), total:GUIDE_NEED.length });
+          body.appendChild(gh);
+        }
+        var lk0 = LEARN_LINKS[i], lk = (lk0 && playUnlocked() && (lk0[0] === 'play' || guideUnlocked())) ? lk0 : null;
         if(lk){
           var lb = document.createElement('button');
           lb.type = 'button'; lb.className = 'play-link learn-link';
           lb.textContent = t(lk[2]);
           lb.addEventListener('click', function(){
-            if(lk[0] === 'play'){ navigateTo('playdata'); switchPlaydataSubtab(lk[1]); }
+            if(lk[0] === 'play'){ navigateTo('playdata'); }
+            else if(lk[0] === 'guidebig'){ insSort = { key:'rev', dir:'desc' }; pendingInsView = 'table'; navigateTo('insights'); }
             else navigateTo('guide');
           });
           body.appendChild(lb);
@@ -3268,12 +3676,27 @@
     if(doneCount === SECTIONS.length){
       var nx = document.createElement('div');
       nx.className = 'learn-card learn-next';
-      nx.innerHTML = '<div class="learn-next-title"></div><div class="learn-next-btns"><button type="button" class="secondary-btn" data-go="play"></button><button type="button" class="secondary-btn" data-go="guide"></button></div>';
-      nx.querySelector('.learn-next-title').textContent = t('learn.next.title');
-      var nb = nx.querySelectorAll('button');
-      nb[0].textContent = t('learn.next.play'); nb[1].textContent = t('learn.next.guide');
-      nb[0].addEventListener('click', function(){ navigateTo('playdata'); switchPlaydataSubtab('scenario'); });
-      nb[1].addEventListener('click', function(){ navigateTo('guide'); });
+      nx.innerHTML = '<button type="button" class="learn-head" aria-expanded="false"><span class="learn-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/></svg></span><span class="learn-head-text"><span class="learn-card-title"></span><span class="learn-card-status"></span></span><span class="learn-chev" aria-hidden="true"></span></button>' +
+        '<div class="learn-next-body hidden">' +
+        '<button type="button" class="learn-next-row" data-go="playdata"><span class="lnr-icon"></span><span class="lnr-text"><b></b><small></small></span><span class="lnr-arrow">&#8250;</span></button>' +
+        '<button type="button" class="learn-next-row" data-go="guide"><span class="lnr-icon"></span><span class="lnr-text"><b></b><small></small></span><span class="lnr-arrow">&#8250;</span></button></div>';
+      var gOpenCard = guideUnlocked();
+      nx.querySelector('.learn-card-title').textContent = t(gOpenCard ? 'learn.next.title' : 'learn.next.titlePlay');
+      nx.querySelector('.learn-card-status').textContent = gOpenCard ? t('learn.next.sub') : t('lock.cardSub', { n:guideDoneCount(), total:GUIDE_NEED.length });
+      var nhead = nx.querySelector('.learn-head'), nbody = nx.querySelector('.learn-next-body');
+      nhead.addEventListener('click', function(){
+        var open = nbody.classList.toggle('hidden') === false;
+        nx.classList.toggle('is-open', open);
+        nhead.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      var rows = nx.querySelectorAll('.learn-next-row');
+      rows[0].querySelector('.lnr-icon').innerHTML = els.navPlayIcon ? els.navPlayIcon.innerHTML : '';
+      rows[1].querySelector('.lnr-icon').innerHTML = els.navGuideIcon ? els.navGuideIcon.innerHTML : '';
+      rows[0].querySelector('b').textContent = t('nav.play'); rows[0].querySelector('small').textContent = t('learn.next.play');
+      rows[1].querySelector('b').textContent = t('nav.guide'); rows[1].querySelector('small').textContent = gOpenCard ? t('learn.next.guide') : t('lock.rowSub');
+      if(!gOpenCard){ rows[1].classList.add('is-locked'); rows[1].querySelector('.lnr-icon').innerHTML = lockSVG(); }
+      rows[0].addEventListener('click', function(){ navigateTo('playdata'); });
+      rows[1].addEventListener('click', function(){ if(guideUnlocked()) navigateTo('guide'); else showGuideLock(); });
       list.appendChild(nx);
     }
     learnForceOpen = -1;
@@ -3509,7 +3932,8 @@
         drop1:((s.m1 && s.p) ? (s.p / s.m1 - 1) * 100 : null),
         up1:((s.n1 && s.p) ? (s.p / s.n1 - 1) * 100 : null),
         week:(typeof s.wk === 'number' ? s.wk : null),
-        eps:((s.pet && s.p && fx) ? s.p / fx / s.pet : null)
+        eps:((s.pet && s.p && fx) ? s.p / fx / s.pet : null),
+        rev:((typeof s.rev === 'number' && s.rev > 0 && (GUIDE_FX[s.fcy || s.ccy] || null)) ? s.rev / GUIDE_FX[s.fcy || s.ccy] : null)
       };
       o.app = insAppRating(s, o.drop3);
       o.pe = (typeof s.pe === 'number' && s.pe > 0) ? s.pe : null;
@@ -3547,7 +3971,7 @@
     ['ins-th-min1','min1','insights.th.min1'],['ins-th-min3','min3','insights.th.min3'],
     ['ins-th-drop1','drop1','insights.th.drop1'],['ins-th-drop3','drop3','insights.th.drop3'],
     ['ins-th-week','week','insights.th.week'],['ins-th-up1','up1','insights.th.up1'],['ins-th-pe','pe','insights.th.pe'],['ins-th-pet','pet','insights.th.pet'],
-    ['ins-th-mg','mg','insights.th.margin'],['ins-th-om','om','insights.th.opm'],['ins-th-eps','eps','insights.th.eps'],
+    ['ins-th-mg','mg','insights.th.margin'],['ins-th-om','om','insights.th.opm'],['ins-th-rev','rev','insights.th.rev'],['ins-th-eps','eps','insights.th.eps'],
     ['ins-th-rating','rating','insights.th.rating'],['ins-th-app','apprank','insights.th.apprating'],
     ['ins-th-outlook','outlook','insights.th.outlook'],
     ['ins-th-mo','mo','insights.th.mo'],['ins-th-acc','accr','insights.th.acc'],['ins-th-r1','r1','insights.th.r1'],
@@ -3569,6 +3993,19 @@
   }
   // return colours: green from +10%, red below 0%
   function insRetCls(v){ return v >= 10 ? 'good' : (v >= 0 ? 'warn' : 'bad'); }
+
+  var pendingInsView = null;
+  function setInsView(v){
+    var tv = document.getElementById('ins-table-view'), bv = document.getElementById('ins-big-view');
+    if(tv) tv.classList.toggle('hidden', v !== 'table');
+    if(bv) bv.classList.toggle('hidden', v !== 'big');
+    var tt = document.getElementById('ins-tab-table'), tb = document.getElementById('ins-tab-big');
+    if(tt) tt.classList.toggle('active', v === 'table');
+    if(tb) tb.classList.toggle('active', v === 'big');
+    document.body.classList.toggle('ins-open', v === 'table' && currentScreenTarget === 'insights');
+    if(v === 'big'){ try{ renderBiggest(); }catch(e){} }
+    window.scrollTo(0, 0);
+  }
 
   function renderInsights(){
     var body = document.getElementById('ins-body');
@@ -3596,8 +4033,10 @@
     var money = function(v){ return v === null ? insNa() : insFmtEur(v); };
     var pc = function(v, fn){ return v === null ? insNa() : insPill(insSigned(v), fn(v)); };
     // one entry per metric: each metric is a ROW, each company a COLUMN
+    var maxRev = 1; rows.forEach(function(r){ if(r.rev && r.rev > maxRev) maxRev = r.rev; });
     var METRICS = [
       ['ins-th-app','apprank','eq',null,function(r){ return r.app ? insPill(r.app, insAppCls(r.app)) : insNa(); }],
+      ['ins-th-rating','rating','eq',null,function(r){ return r.s.r || insNa(); }],
       ['ins-th-price','price',null,null,function(r){ return money(r.price); }],
       ['ins-th-drop1','drop1',null,null,function(r){ return pc(r.drop1, insDropCls); }],
       ['ins-th-drop3','drop3',null,null,function(r){ return pc(r.drop3, insDropCls); }],
@@ -3609,7 +4048,7 @@
       ['ins-th-mg','mg','eq',null,function(r){ return mCell(r.s.mg); }],
       ['ins-th-om','om','eq',null,function(r){ return mCell(r.s.om); }],
       ['ins-th-eps','eps','eq',null,function(r){ return r.eps === null ? insNa() : insFmtEur(r.eps); }],
-      ['ins-th-rating','rating','eq',null,function(r){ return r.s.r || insNa(); }],
+      ['ins-th-rev','rev','eq',null,function(r){ return r.rev === null ? insNa() : ('<span class="rev-val">' + String(Math.round(r.rev)) + '</span><span class="rev-bar"><i style="width:' + Math.max(3, r.rev / maxRev * 100).toFixed(0) + '%"></i></span>'); }],
       ['ins-th-outlook','outlook','eq','ins-comment',function(r){ return (state.lang === 'nl' ? r.s.cn : r.s.c) || insNa(); }],
       ['ins-th-acc','accr','etf',null,function(r){ var s = r.s; return s.acc ? insPill(t('insights.acc.' + s.acc), s.acc === 'Acc' ? 'good' : (s.acc === 'Dist' ? 'warn' : 'neu')) : insNa(); }],
       ['ins-th-r1','r1','etf',null,function(r){ return pc(r.r1, insRetCls); }],
@@ -3647,6 +4086,7 @@
     });
     var lg = document.getElementById('ins-legend'), lgb = document.getElementById('ins-legend-toggle');
     if(lg && lgb) lgb.textContent = t(lg.classList.contains('hidden') ? 'playdata.showExplanation' : 'playdata.hideExplanation');
+    try{ applyInsFocus(); }catch(e){}
     var empty = document.getElementById('ins-empty');
     if(empty) empty.classList.toggle('hidden', rows.length > 0 || !insFavOnly);
     var lsel = document.getElementById('ins-list-select'); if(lsel) lsel.value = insList;
@@ -3703,6 +4143,25 @@
     var ps = ov.querySelectorAll('.ins-hl-txt');
     ps[0].innerHTML = '<b>' + t('insights.pop.health') + ':</b> ' + insHealthText(s);
     ps[1].innerHTML = '<b>' + t('insights.pop.value') + ':</b> ' + insPriceText(s, drop);
+    var lhk = document.createElement('button');
+    lhk.type = 'button'; lhk.className = 'learn-hook';
+    lhk.textContent = t('hook.numbers', { section:sectionTitle(2) });
+    lhk.addEventListener('click', function(){ closeInsChart(); goLearnSection(2); });
+    ov.querySelector('.ins-chart-card').appendChild(lhk);
+    var pd = document.createElement('p'); pd.className = 'mini-disc'; pd.textContent = t('disc.pop');
+    ov.querySelector('.ins-chart-card').appendChild(pd);
+  }
+  var insFocusTk = null;
+  function applyInsFocus(){
+    var wrap = document.querySelector('.ins-wrap');
+    if(wrap) wrap.querySelectorAll('.ins-hl').forEach(function(e){ e.classList.remove('ins-hl'); });
+    if(!insFocusTk || !wrap) return;
+    var link = wrap.querySelector('.ins-stock-link[data-t="' + insFocusTk.replace(/"/g, '') + '"]');
+    if(!link) return;
+    var th = link.closest('th'), idx = th.cellIndex;
+    wrap.querySelectorAll('tr').forEach(function(tr){ var c = tr.cells[idx]; if(c) c.classList.add('ins-hl'); });
+    wrap.scrollTop = 0;
+    wrap.scrollLeft += th.getBoundingClientRect().left - wrap.getBoundingClientRect().left - 100;
   }
   function renderInsSearch(){
     var inp = document.getElementById('ins-search'), box = document.getElementById('ins-search-results');
@@ -3727,7 +4186,15 @@
       b.type = 'button'; b.className = 'ins-search-hit';
       b.innerHTML = '<span></span><em></em>';
       b.firstChild.textContent = s.n; b.lastChild.textContent = s.t;
-      b.addEventListener('click', function(){ inp.value = ''; renderInsSearch(); openInsHighlights(s.t); });
+      b.addEventListener('click', function(){
+        inp.value = ''; renderInsSearch();
+        insFocusTk = s.t;
+        if(!insInList(s)) insList = (s.l && s.l[0]) || 'sp100';
+        if(insSector && insSector !== s.s) insSector = '';
+        if(insFavOnly && (state.favorites || []).indexOf(s.t) === -1) insFavOnly = false;
+        renderInsights();
+        openInsHighlights(s.t);
+      });
       box.appendChild(b);
     });
   }
@@ -3744,13 +4211,22 @@
 
   (function(){
     var on = function(id, fn){ var el = document.getElementById(id); if(el) el.addEventListener('click', fn); };
-    on('guide-tab-table', function(){ navigateTo('insights'); });
+    on('guide-tab-table', function(){ pendingInsView = 'table'; navigateTo('insights'); });
+    on('guide-tab-big', function(){ pendingInsView = 'big'; navigateTo('insights'); });
+    on('ins-tab-table', function(){ setInsView('table'); });
+    on('ins-tab-big', function(){ setInsView('big'); });
     on('ins-tab-visual', function(){ navigateTo('guide'); });
     var secSel = document.getElementById('ins-sector');
-    if(secSel) secSel.addEventListener('change', function(){ insSector = secSel.value; renderInsights(); });
+    if(secSel) secSel.addEventListener('change', function(){ insSector = secSel.value; insFocusTk = null; renderInsights(); });
     var lsel2 = document.getElementById('ins-list-select');
-    if(lsel2) lsel2.addEventListener('change', function(){ insList = lsel2.value; insSector = ''; renderInsights(); });
-    on('ins-fav-only', function(){ insFavOnly = !insFavOnly; renderInsights(); });
+    if(lsel2) lsel2.addEventListener('change', function(){ insList = lsel2.value; insSector = ''; insFocusTk = null; renderInsights(); });
+    on('ins-fav-only', function(){ insFavOnly = !insFavOnly; insFocusTk = null; renderInsights(); });
+    on('ins-tools-toggle', function(){
+      var tl = document.getElementById('ins-tools'), tb = document.getElementById('ins-tools-toggle');
+      var open = tl.classList.toggle('hidden') === false;
+      tb.classList.toggle('open', open);
+      tb.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
     on('ins-legend-toggle', function(){
       var lg = document.getElementById('ins-legend');
       if(lg) lg.classList.toggle('hidden');
@@ -3797,6 +4273,36 @@
       })
       .catch(function(){});
   })();
+  // Daily refresh of the Play charts: play.json (GitHub Action) = last 36 months per asset + 5-year max drawdown.
+  (function loadPlayData(){
+    if(typeof fetch !== 'function') return;
+    fetch('play.json?v=' + Date.now(), { cache:'no-store' })
+      .then(function(r){ if(!r.ok) throw new Error('http ' + r.status); return r.json(); })
+      .then(function(d){
+        if(!d || !d.series || !/^\d{4}-\d{2}$/.test(d.start || '')) return;
+        var keys = Object.keys(PLAY_SERIES);
+        for(var i = 0; i < keys.length; i++){
+          var a = d.series[keys[i]];
+          if(!a || a.length !== PLAY_N) return;
+          for(var j = 0; j < a.length; j++){ if(!(a[j] > 0)) return; }
+        }
+        var y0 = parseInt(d.start.slice(0, 4), 10), m0 = parseInt(d.start.slice(5), 10);
+        keys.forEach(function(k){
+          var arr = PLAY_SERIES[k], src = d.series[k];
+          arr.length = 0;
+          src.forEach(function(v, j){
+            var ix = y0 * 12 + (m0 - 1) + j;
+            arr.push({ label:PLAY_MON[ix % 12] + ' ' + Math.floor(ix / 12), value:v });
+          });
+          if(d.dd && d.dd[k] > 0) PLAY_DD[k] = Math.round(d.dd[k]);
+        });
+        PLAY_START = { y:y0, m:m0 };
+        populateMonthYearSelects(true);
+        updateWhatIf();
+        try{ updatePlayInfo(); }catch(e){}
+      })
+      .catch(function(){});
+  })();
   var GUIDE_EXPL = {
     '0:UAA':  { en:'loss-making, net margin about -10%.', nl:'verliesgevend, nettomarge ongeveer -10%.' },
     '0:NKE':  { en:'profitable, but net margin only about 7%.', nl:'winstgevend, maar nettomarge slechts ongeveer 7%.' },
@@ -3820,13 +4326,20 @@
     guidePopEl = null; guidePopChip = null;
   }
 
-  function showGuidePop(chip, name){
+  function showGuidePop(chip, name, learnIdx){
     var same = (guidePopChip === chip);
     closeGuidePop();
     if(same) return;
     var pop = document.createElement('div');
     pop.className = 'funnel-pop';
     pop.textContent = name;
+    if(learnIdx !== undefined && learnIdx !== null){
+      var lh = document.createElement('button');
+      lh.type = 'button'; lh.className = 'learn-hook';
+      lh.textContent = t('hook.guide', { section:sectionTitle(learnIdx) });
+      lh.addEventListener('click', function(){ closeGuidePop(); goLearnSection(learnIdx); });
+      pop.appendChild(lh);
+    }
     document.body.appendChild(pop);
     var r = chip.getBoundingClientRect();
     var sx = window.pageXOffset || 0, sy = window.pageYOffset || 0;
@@ -3840,14 +4353,14 @@
     guidePopEl = pop; guidePopChip = chip;
   }
 
-  function makeGuideChip(stock, extraCls, popText){
+  function makeGuideChip(stock, extraCls, popText, learnIdx){
     var b = document.createElement('button');
     b.type = 'button';
     b.className = 'funnel-chip' + (extraCls ? ' ' + extraCls : '');
     if(stock){
       b.textContent = stock.abbr;
       b.setAttribute('aria-label', stock.name);
-      b.addEventListener('click', function(ev){ ev.stopPropagation(); showGuidePop(b, popText || stock.name); });
+      b.addEventListener('click', function(ev){ ev.stopPropagation(); showGuidePop(b, popText || stock.name, learnIdx); });
     } else {
       b.textContent = '\u2014';
       b.className += ' is-empty';
@@ -3858,6 +4371,7 @@
 
   function renderGuide(){
     closeGuidePop();
+    try{ updateNudges(); }catch(e){}
     var sel = document.getElementById('guide-industry');
     var key = sel ? sel.value : 'consumer';
     var data = GUIDE_DATA[key] || null;
@@ -3877,7 +4391,7 @@
       for(var q = 0; q < 10; q++) none10.push(null);
       (data ? data.stocks : none10).forEach(function(st){
         var step = st ? elim[st.abbr] : 0;
-        var chip = makeGuideChip(st, '', (st && step) ? (st.name + ' \u2014 ' + t('guide.outStep', { n:step }) + ': ' + reasonFor(step - 1, st)) : null);
+        var chip = makeGuideChip(st, '', (st && step) ? (st.name + ' \u2014 ' + t('guide.outStep', { n:step }) + ': ' + reasonFor(step - 1, st)) : null, step ? GUIDE_LEARN[step - 1] : 2);
         top.appendChild(chip);
       });
     }
@@ -3889,7 +4403,7 @@
         if(!data){ for(var k = 0; k < 3; k++) el.appendChild(makeGuideChip(null, '')); return; }
         data.steps[stepIdx].forEach(function(a){
           var st = byAbbr[a];
-          var chip = makeGuideChip(st, 'funnel-chip-bad is-x', st.name + ': ' + reasonFor(stepIdx, st));
+          var chip = makeGuideChip(st, 'funnel-chip-bad is-x', st.name + ': ' + reasonFor(stepIdx, st), GUIDE_LEARN[stepIdx]);
           chip.textContent = '\u2715 ' + st.abbr;
           el.appendChild(chip);
         });
@@ -3899,7 +4413,12 @@
     if(fin){
       fin.innerHTML = '';
       (data ? data.finalists.map(function(a){ return byAbbr[a]; }) : [null, null, null]).forEach(function(st){
-        var fc = makeGuideChip(st, 'funnel-chip-final');
+        var fpop = null;
+        if(st && st.dd && st.dd.price != null){
+          var dd = st.dd, below = dd.max ? Math.max(0, Math.round((1 - dd.price / dd.max) * 100)) : 0;
+          fpop = t('guide.passed', { name:st.name }) + ' ' + t('guide.passedNums', { adv:dd.advice, out:t('guide.outlook.' + dd.outlook).toLowerCase(), m:Math.round(dd.margin), pe:(dd.pe ? Math.round(dd.pe) : 'n/a'), d:below });
+        } else if(st){ fpop = t('guide.passed', { name:st.name }); }
+        var fc = makeGuideChip(st, 'funnel-chip-final', fpop, 2);
         if(st) fc.textContent = '\u2713 ' + st.abbr;
         fin.appendChild(fc);
       });
@@ -3945,6 +4464,8 @@
   (function(){
     var sel = document.getElementById('guide-industry');
     if(sel) sel.addEventListener('change', renderGuide);
+    var cmp = document.getElementById('guide-compare-btn');
+    if(cmp) cmp.addEventListener('click', function(){ navigateTo('insights'); });
     var btn = document.getElementById('guide-details-btn');
     if(btn) btn.addEventListener('click', function(){
       var det = document.getElementById('guide-details');
@@ -3972,38 +4493,91 @@
     window.setTimeout(function(){ el.style.strokeDashoffset = (C * (1 - f)).toFixed(1); }, 60);
   }
 
-  function renderProgress(){
-    var tiers = 0, total = SECTIONS.length * 3;
-    for(var i = 0; i < SECTIONS.length; i++){
-      var p = getProgress(i);
-      if(p.beginnerDone) tiers++;
-      if(p.intermediateDone) tiers++;
-      if(p.advancedDone) tiers++;
-    }
-    var lvl = computeUserLevel().toLowerCase();
-    var lvlKey = lvl === 'advanced' ? 'progress.levelAdvanced' : (lvl === 'intermediate' ? 'progress.levelIntermediate' : 'progress.levelBeginner');
-    document.getElementById('ring-level-big').textContent = t(lvlKey);
-    document.getElementById('ring-level-small').textContent = tiers + '/' + total;
-    setRing('ring-level-fg', tiers / total);
-
-    var score = Math.min(1000, state.score || 0);
-    document.getElementById('ring-score-big').textContent = String(score);
-    setRing('ring-score-fg', score / 1000);
-
-    var areas = ['learn','quiz','play','guide'];
-    var act = state.activity || {};
-    var done = areas.filter(function(a){ return act[a]; }).length;
-    document.getElementById('ring-activity-big').textContent = done + '/4';
-    setRing('ring-activity-fg', done / 4);
-    var box = document.getElementById('ring-areas');
-    box.innerHTML = '';
-    areas.forEach(function(a){
-      var s = document.createElement('span');
-      s.className = 'ring-area' + (act[a] ? ' done' : '');
-      s.textContent = (act[a] ? '\u2713 ' : '') + t('progress.area' + a.charAt(0).toUpperCase() + a.slice(1));
-      box.appendChild(s);
+  function goLearnSection(idx){ learnToggled = {}; learnForceOpen = idx; navigateTo('learn'); }
+  var GUIDE_LEARN = [2, 1, 2, 1];
+  function updateNudges(){
+    var ns = nextLearnStep(), gs = (playUnlocked() && !guideUnlocked()) ? nextGuideStep() : null;
+    ['play-nudge','guide-nudge'].forEach(function(id){
+      var b = document.getElementById(id); if(!b) return;
+      if(gs !== null){
+        b.classList.remove('hidden');
+        b.textContent = t('nudge.guide', { section:sectionTitle(gs), n:guideDoneCount(), total:GUIDE_NEED.length });
+        b.onclick = function(){ goLearnSection(gs); };
+        return;
+      }
+      if(!ns){ b.classList.add('hidden'); return; }
+      b.classList.remove('hidden');
+      b.textContent = t('nudge.next', { level:ns.level, section:sectionTitle(ns.idx) });
+      b.onclick = function(){ goLearnSection(ns.idx); };
     });
   }
+
+  function nextLearnStep(){
+    var lv = [['beginner','Beginner'],['intermediate','Intermediate'],['advanced','Advanced']];
+    for(var l = 0; l < lv.length; l++){
+      for(var i = 0; i < SECTIONS.length; i++){
+        if(!getProgress(i)[lv[l][0] + 'Done']) return { idx:i, level:lv[l][1] };
+      }
+    }
+    return null;
+  }
+
+  function renderProgress(){
+    var uab = document.getElementById('progress-unlockall-btn');
+    if(uab){
+      uab.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span></span>';
+      uab.querySelector('span').textContent = t('progress.unlockAll') + (state.unlockAll ? ' \u2713' : '');
+      uab.classList.toggle('on', !!state.unlockAll);
+      uab.setAttribute('aria-pressed', state.unlockAll ? 'true' : 'false');
+    }
+    var pbtn = document.getElementById('progress-proceed'), nsp = nextLearnStep();
+    if(pbtn) pbtn.textContent = nsp ? t('progress.next', { level:nsp.level, section:sectionTitle(nsp.idx) }) : t('progress.proceed');
+    var total = SECTIONS.length, any = 0;
+    ['beginner','intermediate','advanced'].forEach(function(lv){
+      var n = 0;
+      for(var i = 0; i < total; i++){ if(getProgress(i)[lv + 'Done']) n++; }
+      any += n;
+      var bar = document.getElementById('pb-' + lv), num = document.getElementById('pn-' + lv);
+      if(bar) bar.style.width = Math.round(n / total * 100) + '%';
+      if(num) num.textContent = n + '/' + total;
+    });
+    var lvl = shownLevel().name.toLowerCase();
+    var lvlKey = lvl === 'advanced' ? 'progress.levelAdvanced' : (lvl === 'intermediate' ? 'progress.levelIntermediate' : 'progress.levelBeginner');
+    var lv = document.getElementById('pc-level'); if(lv) lv.textContent = t(lvlKey) + (shownLevel().done ? ' \u2713' : '');
+    var hd = document.getElementById('progress-headline'); if(hd) hd.textContent = t(any > 0 ? 'progress.headlineDone' : 'progress.headline');
+    var score = Math.min(1000, state.score || 0);
+    var sc = document.getElementById('pc-score'); if(sc) sc.textContent = score + ' / 1000';
+    var sb2 = document.getElementById('pb-score'); if(sb2) sb2.style.width = Math.round(score / 10) + '%';
+    var box = document.getElementById('pc-unlocks');
+    if(box){
+      box.innerHTML = '';
+      var pOpen = playUnlocked(), gOpen = guideUnlocked();
+      ['play','guide'].forEach(function(k){
+        var open = k === 'play' ? pOpen : gOpen;
+        var c = document.createElement('span');
+        c.className = 'pchip' + (open ? ' on' : '');
+        c.innerHTML = (open ? '\u2713' : lockSVG()) + '<span></span>';
+        c.querySelector('span').textContent = t('nav.' + k) + ((k === 'guide' && pOpen && !gOpen) ? ' ' + guideDoneCount() + '/' + GUIDE_NEED.length : '');
+        box.appendChild(c);
+      });
+      if(!gOpen){
+        var hint = document.createElement('span');
+        hint.className = 'pbar-n'; hint.style.cssText = 'flex:1 1 100%;text-align:left;font-family:inherit;';
+        hint.textContent = pOpen ? t('progress.unlockGuide', { n:guideDoneCount(), total:GUIDE_NEED.length }) : t('progress.unlockHint');
+        box.appendChild(hint);
+      }
+    }
+  }
+
+  (function(){
+    var ub = document.getElementById('progress-unlockall-btn');
+    if(ub) ub.addEventListener('click', function(){
+      state.unlockAll = !state.unlockAll;
+      saveState();
+      updateTopbar();
+      renderProgress();
+    });
+  })();
 
   (function(){
     var sb = document.getElementById('stats-btn');
@@ -4015,15 +4589,46 @@
 
   (function(){
     var pb = document.getElementById('progress-proceed');
-    if(pb) pb.addEventListener('click', function(){ navigateTo('home'); });
+    if(pb) pb.addEventListener('click', function(){
+      var ns = nextLearnStep();
+      if(ns){ learnToggled = {}; learnForceOpen = ns.idx; }
+      navigateTo('home');
+    });
   })();
 
   var currentScreenTarget = null;
 
+  function showTabIntro(navTarget){
+    var key = navTarget === 'playdata' ? 'play' : (navTarget === 'guide' ? 'guide' : null);
+    ['play','guide'].forEach(function(k){ var old = document.getElementById('tab-intro-' + k); if(old && k !== key) old.parentNode.removeChild(old); });
+    if(!key) return;
+    if(!state.introSeen) state.introSeen = {};
+    var ok = key === 'play' ? playUnlocked() : guideUnlocked();
+    var el = document.getElementById('tab-intro-' + key);
+    if(!ok || state.introSeen[key]){ if(el) el.parentNode.removeChild(el); return; }
+    if(el) return;
+    var sc = document.getElementById(key === 'play' ? 'playdata-screen' : 'guide-screen'); if(!sc) return;
+    el = document.createElement('div'); el.id = 'tab-intro-' + key; el.className = 'tab-intro';
+    el.innerHTML = '<b></b><p></p><button type="button" class="tab-intro-ok"></button>';
+    el.querySelector('b').textContent = t('intro.' + key + 'Title');
+    el.querySelector('p').textContent = t('intro.' + key);
+    var btn = el.querySelector('button'); btn.textContent = t('intro.ok');
+    btn.addEventListener('click', function(){
+      state.introSeen[key] = true; saveState();
+      if(el.parentNode) el.parentNode.removeChild(el);
+    });
+    var hd = sc.querySelector('.home-header');
+    if(hd && hd.parentNode) hd.parentNode.insertBefore(el, hd.nextSibling); else sc.insertBefore(el, sc.firstChild);
+  }
+
   function navigateTo(target){
     if(target === 'home') target = 'learn';
+    if(target === 'playdata' && !playUnlocked()) target = 'learn';
+    if((target === 'guide' || target === 'insights') && !guideUnlocked()) target = 'learn';
+    applyNavLock();
     currentScreenTarget = target;
     if(target !== 'summary') stopSpeaking();
+    stopVideos();
     SCREENS.forEach(function(key){ els[key].classList.add('hidden'); });
     var appEl = document.querySelector('.app');
     if(appEl) appEl.classList.toggle('wide', false);
@@ -4069,7 +4674,7 @@
       els.playdataScreen.classList.remove('hidden');
       markActivity('play');
       renderSPXChart();
-      switchPlaydataSubtab('examples');
+      switchPlaydataSubtab('scenario');
     } else if(target === 'guide'){
       els.guideScreen.classList.remove('hidden');
       markActivity('guide');
@@ -4078,6 +4683,7 @@
       els.insightsScreen.classList.remove('hidden');
       markActivity('guide');
       renderInsights();
+      setInsView(pendingInsView || 'table'); pendingInsView = null;
     } else if(target === 'progress'){
       els.progressScreen.classList.remove('hidden');
       renderProgress();
@@ -4087,6 +4693,12 @@
     }
 
     var navTarget = (target === 'quiz' || target === 'summary') ? 'learn' : (target === 'insights' ? 'guide' : target);
+    showTabIntro(navTarget);
+    if((navTarget === 'playdata' && playUnlocked()) || (navTarget === 'guide' && guideUnlocked())){
+      if(!state.navSeen) state.navSeen = {};
+      var seenKey = navTarget === 'playdata' ? 'play' : 'guide';
+      if(!state.navSeen[seenKey]){ state.navSeen[seenKey] = true; saveState(); applyNavLock(); }
+    }
     [els.navGoals, els.navLearn, els.navPlay, els.navGuide].forEach(function(btn){
       btn.classList.toggle('active', btn.dataset.target === navTarget);
     });
@@ -4178,6 +4790,7 @@
 
   [els.navGoals, els.navLearn, els.navPlay, els.navGuide].forEach(function(btn){
     btn.addEventListener('click', function(){
+      if(btn === els.navGuide && playUnlocked() && !guideUnlocked()){ showGuideLock(); return; }
       navigateTo(btn.dataset.target);
     });
   });
@@ -4344,6 +4957,7 @@
     state.activity.quiz = true;
 
     var wasAllBeginnerDoneBefore = isAllBeginnerDone();
+    var wasGuideOpenBefore = guideUnlocked();
 
     var prog = getProgress(session.unitIndex);
     if(session.level === 'beginner'){
@@ -4359,6 +4973,7 @@
 
     var isAllBeginnerDoneNow = isAllBeginnerDone();
     var justCompletedAllBeginner = isAllBeginnerDoneNow && !wasAllBeginnerDoneBefore;
+    var justGuide = guideUnlocked() && !wasGuideOpenBefore;
 
     saveState();
     updateTopbar();
@@ -4377,7 +4992,10 @@
     els.sumStreak.textContent = state.streak + 'd';
 
     var isGettingStarted = session.unitIndex === 5 && session.level === 'beginner';
-    if(justCompletedAllBeginner){
+    if(justGuide){
+      els.congratsBanner.textContent = t('summary.congratsGuide');
+      els.congratsBanner.classList.add('show');
+    } else if(justCompletedAllBeginner){
       els.congratsBanner.textContent = t('summary.congratsAll');
       els.congratsBanner.classList.add('show');
     } else if(isGettingStarted){
@@ -4464,11 +5082,18 @@
     nl: ['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december']
   };
 
-  function populateMonthYearSelects(){
+  function playEnd(){
+    var i = PLAY_START.y * 12 + (PLAY_START.m - 1) + PLAY_N - 1;
+    return { y:Math.floor(i / 12), m:(i % 12) + 1 };
+  }
+  function populateMonthYearSelects(force){
+    if(force){
+      ['trade-buy-month-select','trade-buy-year-select','trade-sell-month-select','trade-sell-year-select'].forEach(function(id){ var e = document.getElementById(id); if(e){ e.innerHTML = ''; e.value = ''; } });
+    }
     var names = MONTH_NAMES[state.lang] || MONTH_NAMES.en;
     var monthSelects = [
-      { el: document.getElementById('trade-buy-month-select'), defaultVal: 8 },
-      { el: document.getElementById('trade-sell-month-select'), defaultVal: 7 }
+      { el: document.getElementById('trade-buy-month-select'), defaultVal: PLAY_START.m },
+      { el: document.getElementById('trade-sell-month-select'), defaultVal: playEnd().m }
     ];
     monthSelects.forEach(function(cfg){
       if(!cfg.el) return;
@@ -4480,21 +5105,21 @@
     });
 
     var yearSelects = [
-      { el: document.getElementById('trade-buy-year-select'), defaultVal: 2021 },
-      { el: document.getElementById('trade-sell-year-select'), defaultVal: 2026 }
+      { el: document.getElementById('trade-buy-year-select'), defaultVal: PLAY_START.y },
+      { el: document.getElementById('trade-sell-year-select'), defaultVal: playEnd().y }
     ];
     yearSelects.forEach(function(cfg){
       if(!cfg.el || cfg.el.options.length) return;
-      var years = [2021,2022,2023,2024,2025,2026];
+      var years = []; for(var yy = PLAY_START.y; yy <= playEnd().y; yy++) years.push(yy);
       cfg.el.innerHTML = years.map(function(y){ return '<option value="'+y+'">'+y+'</option>'; }).join('');
       cfg.el.value = cfg.defaultVal;
     });
   }
 
   function monthYearToIndex(month, year){
-    var idx = (year - 2021) * 12 + (month - 8);
+    var idx = (year - PLAY_START.y) * 12 + (month - PLAY_START.m);
     if(idx < 0) idx = 0;
-    if(idx > 59) idx = 59;
+    if(idx > PLAY_N - 1) idx = PLAY_N - 1;
     return idx;
   }
 
