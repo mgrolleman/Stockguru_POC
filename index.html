@@ -2118,6 +2118,19 @@ button#progress-unlockall-btn.on{color:#C4B5FD !important;}
 .chart-tooltip .tip-row{display:block;white-space:nowrap;}
 .chart-tooltip .tip-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;}
 
+
+/* round: wider tab intro, shorter Play card, one-line intro, taller progress */
+#playdata-screen .tab-intro,#guide-screen .tab-intro{margin-left:-12px;margin-right:-12px;padding:12px 12px;}
+#playdata-screen .tab-intro p,#guide-screen .tab-intro p{text-align:justify !important;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto;}
+#experience-screen [data-i18n-html="experience.how0"]{white-space:nowrap;font-size:clamp(10.5px,3.3vw,12px);}
+#allworld-chart,#spx-chart,#gold-chart,#btc-chart,#netflix-chart,#whatif-chart{aspect-ratio:460/258 !important;}
+#big-chart{height:calc((min(100vw,520px) - 66px) * 0.56 + 95px) !important;}
+#playdata-examples .play-box,#playdata-biggest .play-box{min-height:420px !important;}
+#progress-screen:not(.hidden){display:flex;flex-direction:column;min-height:calc(100vh - 45px - 74px);min-height:calc(100dvh - 45px - 74px);}
+#progress-screen .pcard{padding:18px 16px;}
+#progress-screen .pbar-row{margin-bottom:12px;}
+#progress-screen #progress-unlockall-btn{margin-top:auto !important;}
+#goals-screen .goals-bar{position:sticky;bottom:62px;z-index:4;margin:0 -16px;padding:14px 16px 10px !important;background:linear-gradient(to top,var(--paper) 72%,rgba(11,13,23,0));}
 /* 8. calmer text */
 p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.trade-result-desc,.whatif-compare-line{text-align:left;}
 .cross-link-note p,.trade-result-desc,.ins-asof,.big-sub,.progress-sub{font-size:var(--fs-small);}
@@ -2200,9 +2213,9 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       </div>
       <div class="didyouknow">
         <div class="didyouknow-title" data-i18n="experience.howTitle">How StockFound works</div>
-        <p class="howitworks-line" data-i18n-html="experience.name"><strong>Foundation</strong> to learn investing, <strong>Found</strong> for your potential stock shortlist.<br>Watch the video to get started with StockFound.</p>
+        <p class="howitworks-line" data-i18n-html="experience.name"><strong>Foundation</strong> to learn, <strong>Found</strong> for your potential investment.</p>
         <div class="learn-video" style="margin:12px 0 18px;"><span id="welcome-video-slot"></span></div>
-        <p class="howitworks-line" data-i18n-html="experience.how0"><strong>Learn</strong>, <strong>play</strong> with real data, and use the <strong>guide</strong> to build your investment shortlist.</p>
+        <p class="howitworks-line" data-i18n-html="experience.how0"><strong>Learn</strong>, <strong>play</strong> with real data and <strong>guide</strong> to invest</p>
       </div>
       <button class="primary go" id="experience-continue-btn" style="margin-top:24px;" disabled>Continue</button>
     </div>
