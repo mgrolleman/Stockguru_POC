@@ -214,7 +214,7 @@
           q:"What is the difference between a trailing P/E and a forward P/E?",
           options:["Trailing uses last year's profit, forward uses the profit analysts expect", "Trailing is for bonds and funds, forward is only for shares of single companies", "Forward P/E includes the dividend, while trailing P/E leaves the dividend out", "They only differ in which stock exchange publishes the number each day"],
           correct:0,
-          explain:"Trailing P/E looks back at the last 12 months of profit. Forward P/E uses expected profit, so it says more about what you are paying for the future. Guide's App rating uses the forward P/E."
+          explain:"Trailing P/E looks back at the last 12 months of profit. Forward P/E uses expected profit, so it says more about what you are paying for the future. Guide's Guide score uses the forward P/E."
         },
         {
           q:"A stock is 35% below its 3-year high. What does that tell you on its own?",
@@ -975,7 +975,7 @@
       intermediate:[
         { q:"Een aandeel met een erg lage K/W-verhouding vergeleken met de sector kan betekenen dat:", options:["Het geen belasting betaalt","Het geen winst heeft","Het kan ondergewaardeerd zijn — of de markt prijst echte problemen in","Het altijd een koopje is, omdat goedkope aandelen vanzelf weer in waarde herstellen"], correct:2, explain:"Een goedkoop ogende K/W kan een echte kans zijn of juist een waarschuwingssignaal — er is meer onderzoek nodig om het verschil te zien." },
         { q:"Een bedrijf heeft €200 miljoen omzet en €30 miljoen nettowinst. Wat is de nettowinstmarge?", options:["30%", "15%", "6,7%", "85%"], correct:1, explain:"Nettowinstmarge = nettowinst ÷ omzet: €30 mln ÷ €200 mln = 15%. Het laat zien hoeveel van elke verkochte euro als winst overblijft. In Guide telt 15% of meer als gezond en onder 5% als fragiel." },
-        { q:"Wat is het verschil tussen een trailing K/W en een forward K/W?", options:["Trailing gebruikt de winst van het afgelopen jaar, forward de verwachte winst", "Trailing is voor obligaties en fondsen, forward alleen voor aandelen van losse bedrijven", "Forward K/W telt het dividend mee, terwijl trailing K/W het dividend weglaat", "Ze verschillen alleen in welke beurs het getal dagelijks publiceert"], correct:0, explain:"Trailing K/W kijkt terug naar de winst van de afgelopen 12 maanden. Forward K/W gebruikt de verwachte winst en zegt dus meer over wat je betaalt voor de toekomst. De App rating in Guide gebruikt de forward K/W." },
+        { q:"Wat is het verschil tussen een trailing K/W en een forward K/W?", options:["Trailing gebruikt de winst van het afgelopen jaar, forward de verwachte winst", "Trailing is voor obligaties en fondsen, forward alleen voor aandelen van losse bedrijven", "Forward K/W telt het dividend mee, terwijl trailing K/W het dividend weglaat", "Ze verschillen alleen in welke beurs het getal dagelijks publiceert"], correct:0, explain:"Trailing K/W kijkt terug naar de winst van de afgelopen 12 maanden. Forward K/W gebruikt de verwachte winst en zegt dus meer over wat je betaalt voor de toekomst. De Gids-score in Guide gebruikt de forward K/W." },
         { q:"Een aandeel staat 35% onder zijn 3-jaarshoogtepunt. Wat zegt dat op zichzelf?", options:["Het is gegarandeerd een koopje, want koersen herstellen altijd naar het oude hoogtepunt", "Het bedrijf gaat vrijwel zeker failliet en moet je vermijden", "Het is te duur, want alleen stijgende aandelen zijn het waard om te bezitten", "Het is goedkoper dan eerst, maar je moet nog nagaan waarom"], correct:3, explain:"Een grote daling kan een koopje zijn of een bedrijf in echte problemen. Daarom combineert Guide de daling met K/W, winstmarge en vooruitzicht voordat een aandeel op de shortlist komt. De stap Historical potential kijkt eerst hoe ver een aandeel onder zijn hoogtepunt staat." },
         { q:"Waarom is omzet alleen niet genoeg om een bedrijf te beoordelen?", options:["Omzet is hetzelfde getal als winst, alleen onder een andere naam gerapporteerd", "Een bedrijf kan veel verkopen en toch weinig of geen winst maken", "Omzet telt alleen voor banken, andere bedrijven rapporteren iets anders", "Omzet verandert elke seconde, dus je kunt het nooit tussen bedrijven vergelijken"], correct:1, explain:"Omzet is de totale verkoop, winst is wat overblijft na kosten. Hoge omzet met een dunne marge is een waarschuwingssignaal. Daarom toont de Guide-tabel de omzet naast de marge." }
       ],
@@ -1046,8 +1046,8 @@
     { id:'analyze-stocks', label:'Numbers: how to analyze a stock', unit:2 },
     { id:'investment-types', label:'Investments: which types exist', unit:3 },
     { id:'build-portfolio', label:'Portfolio: how to diversify', unit:4 },
-    { id:'getting-started', label:'Platforms: which platform to use', unit:5 },
-    { id:'playdata', label:'Play: how would my money have grown?', unit:null, playdata:true },
+    { id:'getting-started', label:'Platforms: how to start on a platform', unit:5 },
+    { id:'playdata', label:'Play: how would my money have grown', unit:null, playdata:true },
     { id:'guide', label:'Guide: identify your own stock', unit:null, guide:true }
   ];
 
@@ -1085,12 +1085,15 @@
       'experience.yes': 'Yes, I have',
       'experience.no': 'Not yet',
       'experience.howTitle': 'How StockFound works',
-      'experience.name': '<strong>Foundation</strong> to learn investing, <strong>Found</strong> for your potential stock shortlist.<br>Watch the video to get started with StockFound.',
-      'experience.how0': '<strong>Learn</strong>, <strong>play</strong> with real data, and use the <strong>guide</strong> to build your investment shortlist.',
+      'experience.name': '<strong>Foundation</strong> to learn, <strong>Found</strong> for your potential investment.',
+      'experience.how0': '<strong>Learn</strong>, <strong>play</strong> with real data and <strong>guide</strong> to invest',
       'experience.how1': '<strong>Play</strong> unlocks once you finish the Beginner level of the quiz, <strong>Guide</strong> after two Intermediate quizzes.',
       'experience.didYouKnowTitle': 'Did you know?',
       'experience.stat1': 'of EU adults aged 18-50 want to invest but don\'t know how to start.',
       'experience.continue': 'Get started and set your goals!',
+      'experience.watchFirst': 'Continue',
+      'experience.popupTitle': 'Watch the video first',
+      'experience.popupText': 'Press play on the intro video above. It shows you in a few minutes how StockFound works. After that you can continue.',
       'experience.backToApp': 'Back to app',
 
       'goals.title': 'What do you want to learn?',
@@ -1266,6 +1269,16 @@
       'feedback.placeholder': "What should StockFound cover next, or what's not working?",
       'feedback.send': 'Send feedback',
       'feedback.thanks': 'Thanks — your feedback is saved.',
+      'privacy.link': 'Privacy',
+      'install.btn': 'Add on phone',
+      'install.iosTitle': 'Add to home screen',
+      'install.iosText': 'Tap the Share icon in Safari, then choose Add to Home Screen. You get a StockFound icon, like an app.',
+      'install.andText': 'Open the Chrome menu (the three dots) and choose Add to Home screen or Install app.',
+      'install.deskText': 'Open this page on your phone. Or on a computer, choose the install icon in the address bar of Chrome or Edge.',
+      'install.hint': 'Install first, then start learning: progress saved in Safari does not move to the app icon.',
+      'privacy.title': 'Privacy',
+      'privacy.text': 'We save the rating, topics and text you send, plus the date. We do not ask for your name or email, so feedback cannot be linked to you. Please do not put personal details in your text.',
+      'privacy.stats': 'We also count visits anonymously, without cookies.',
       'feedback.disclaimerConfigured': 'Your feedback is saved on this device, and shared with the StockFound team so we can improve the app.',
       'feedback.disclaimerLocal': "Feedback stays on this device for now — there's no server behind this proof of concept yet.",
       'feedback.avgRating': 'Average rating: <strong>{avg} \u2605</strong> ({n} rating{plural})',
@@ -1316,10 +1329,10 @@
       'progress.levelAdvanced': 'Advanced',
       'guide.shortlist': 'Investment shortlist',
       'guide.outStep': 'out in step {n}',
-      'guide.legend': 'Tap a stock to see why it drops out. Example, not advice.',
+      'guide.legend': 'Tap a stock to see why it drops out.',
       'insights.hint': 'Tap a row name to sort.',
       'guide.endText': 'Apply your knowledge and prepare for investing by further reviewing your shortlist.',
-      'guide.compare': 'Compare in All stocks table',
+      'guide.compare': 'See stock data',
       'guide.showDetails': 'Show details',
       'guide.passed': '{name} passed all 4 checks.',
       'guide.passedNums': 'Analysts: {adv}, outlook {out}, margin {m}%, P/E {pe}, {d}% below the 3-year high.',
@@ -1344,7 +1357,7 @@
       'insights.th.price': "Price",
       'insights.search': 'Search a stock\u2026',
       'insights.noResult': 'No stock found.',
-      'insights.pop.app': 'App rating',
+      'insights.pop.app': 'Guide score',
       'insights.pop.price': 'Price',
       'insights.pop.drop': '% vs 3yr max',
       'insights.pop.health': 'Financial health',
@@ -1372,9 +1385,9 @@
       'insights.th.eps': "EPS",
       'insights.th.rev': "Revenue (\u20AC billion)",
       'insights.th.rating': "Analysts rating",
-      'insights.th.apprating': "App rating",
+      'insights.th.apprating': "Guide score",
       'insights.th.outlook': "Future outlook",
-      'insights.legend': "<b>Colors:</b> green is strong, orange neutral, red weak. All prices in euros.<details class=\"ins-more\"><summary>Thresholds and rating details</summary><p>% vs max: green above \u221210%, red below \u221230%. Vs last week: green from +2%, red from \u22122%. Vs last month (ETFs): green from +5%, red from \u22125%. ETF return over 1 and 3 years is the price change only: for accumulating funds the reinvested dividend is already inside the price, for distributing funds the payouts are not counted. Green from +10%, red below 0%. P/E: green up to 15, red above 30. Margins: green from 15%, red below 5%. All prices in euros.</p><p><b>App rating:</b> our own rating, calculated by the app from the drop vs the 3-year max, forward P/E, net margin and outlook. Strong Buy = drop over 30%, P/E under 20, margin over 20% and strong growth. Buy = drop over 20%, P/E under 25, margin over 15% and strong growth. Hold = drop over 20%, margin over 15%, but P/E 25 or higher or weaker growth. Sell = within 10% of the max, P/E over 30 and weaker growth. Neutral = none of these.</p><p><b>Analysts rating:</b> the consensus of the analysts covering the stock (Strong Buy, Buy, Hold or Sell). The app does not calculate it, and it is not part of the App rating. It only plays an indirect role: a Hold or Sell counts as a warning sign in the outlook text, which the App rating uses.</p></details>",
+      'insights.legend': "<b>Colors:</b> green is strong, orange neutral, red weak. All prices in euros.<details class=\"ins-more\"><summary>Thresholds and rating details</summary><p>% vs max: green above \u221210%, red below \u221230%. Vs last week: green from +2%, red from \u22122%. Vs last month (ETFs): green from +5%, red from \u22125%. ETF return over 1 and 3 years is the price change only: for accumulating funds the reinvested dividend is already inside the price, for distributing funds the payouts are not counted. Green from +10%, red below 0%. P/E: green up to 15, red above 30. Margins: green from 15%, red below 5%. All prices in euros.</p><p><b>Guide score:</b> a simple screening score calculated by the app from the drop vs the 3-year max, forward P/E, net margin and outlook. It is not advice. Very strong = drop over 30%, P/E under 20, margin over 20% and strong growth. Strong = drop over 20%, P/E under 25, margin over 15% and strong growth. Weak = within 10% of the max, P/E over 30 and weaker growth. Neutral = none of these.</p><p><b>Analysts rating:</b> the consensus of the analysts covering the stock, as published by them. The app does not calculate it, and it is not part of the Guide score. It only plays an indirect role: a Hold or Sell counts as a warning sign in the outlook text, which the Guide score uses.</p></details>",
       'guide.th.outlook': 'Outlook',
       'guide.outlook.high': 'High',
       'guide.outlook.medium': 'Medium',
@@ -1395,6 +1408,7 @@
       'learn.progress': '{done} of {total} sections completed',
       'learn.here': 'Continue here',
       'learn.forYou': 'For you',
+      'learn.goalTag': 'Goal',
       'learn.link.examples': 'Play: see real price moves',
       'learn.link.biggest': 'Guide: the biggest companies',
       'learn.link.simulate': 'Play: simulate an investment',
@@ -1411,13 +1425,13 @@
       'hook.why': 'Why this risk? Learn it in {section} \u203A',
       'hook.numbers': 'Learn to read these numbers in {section} \u203A',
       'hook.guide': 'Learn this in {section} \u203A',
-      'nudge.next': 'Next level: {level} \u00B7 {section} \u203A',
+      'nudge.next': 'Continue learn',
       'progress.unlockAll': 'Unlock all functionality',
       'progress.relock': 'Back to unlocking step by step',
       'intro.playTitle': 'Welcome to Play',
       'intro.play': 'Play lets you travel back in time with real market data. Pick an investment, such as an ETF, a stock, gold or crypto, and see what your money would have become over the last 3 years. Tap the line under the chart to choose when you bought and sold, compare buying once with buying monthly, and check the risk label to see how bumpy the ride was. Past results are no guarantee for the future.',
       'intro.guideTitle': 'Welcome to Guide',
-      'intro.guide': 'Guide helps you find your own stock shortlist, the "Found" in StockFound. Pick an industry and follow the funnel: stocks drop out on financial health, competitor risk, future outlook and historical potential, until a shortlist remains. Tap any stock to see why it dropped out or stayed in, then use Compare in All stocks table to see the numbers behind it.',
+      'intro.guide': 'Guide helps you find your own stock shortlist, the "Found" in StockFound. Pick an industry and follow the funnel: stocks drop out on financial health, competitor risk, future outlook and historical potential, until a shortlist remains. Tap any stock to see why it dropped out or stayed in, then tap See stock data to see the numbers behind it. In the All stocks table, tap a stock name to see its price chart.',
       'intro.ok': 'Got it',
       'disc.play': 'Education only, not financial advice.',
       'disc.guide': 'Education only, not financial advice.',
@@ -1441,6 +1455,7 @@
       'learn.intDone': 'Intermediate \u2713 \u00B7 try Advanced',
       'learn.allDone': 'All levels completed',
       'learn.upNext': 'Up next',
+      'learn.locked': 'Locked \u00B7 finish section {n} first',
       'learn.recommend': 'Recommended: complete section {n} first.',
       'summary.nextVideo': 'Next: video of section {n}',
       'learn.watchIntro': 'Watch the video above first, then test yourself.',
@@ -1453,8 +1468,8 @@
 
       'welcome.kicker': 'Welkom bij',
       'welcome.mission': '<span style="color:var(--gold);">Vertrouwen</span> voor elke belegger.',
-      'welcome.taglineLine1': 'Een quiz die <span style="color:var(--gold);">leert</span>.',
-      'welcome.taglineLine2': 'Echte data om mee te <span style="color:var(--gold);">spelen</span>.',
+      'welcome.taglineLine1': 'Een quiz waarbij je <span style="color:var(--gold);">leert</span>.',
+      'welcome.taglineLine2': 'Echte data om mee te <span style="color:var(--gold);">oefenen</span>.',
       'welcome.taglineSub2': 'Met aandelen, fondsen en crypto.',
       'welcome.taglineSub': '<span style="color:var(--gold);">Begeleiding</span> bij beleggen.',
       'welcome.getStarted': 'Aan de slag',
@@ -1467,12 +1482,15 @@
       'experience.yes': 'Ja, dat heb ik',
       'experience.no': 'Nog niet',
       'experience.howTitle': 'Hoe StockFound werkt',
-      'experience.name': '<strong>Foundation</strong> om te leren beleggen, <strong>Found</strong> voor je potentiële aandelen-shortlist.<br>Bekijk de video om met StockFound aan de slag te gaan.',
-      'experience.how0': '<strong>Leer</strong>, <strong>speel</strong> met echte data en bouw met de <strong>guide</strong> je beleggingsshortlist.',
+      'experience.name': '<strong>Foundation</strong> om te leren, <strong>Found</strong> voor je potentiële belegging.',
+      'experience.how0': '<strong>Leer</strong>, <strong>speel</strong> met echte data en <strong>beleg</strong> met de guide',
       'experience.how1': '<strong>Play</strong> ontgrendelt zodra je het Beginner-niveau van de quiz afrondt, <strong>Guide</strong> na twee Intermediate-quizzen.',
       'experience.didYouKnowTitle': 'Wist je dat?',
       'experience.stat1': 'van de 18-50-jarigen in de EU wil beleggen maar weet niet hoe te beginnen.',
       'experience.continue': 'Aan de slag en stel je doelen in!',
+      'experience.watchFirst': 'Doorgaan',
+      'experience.popupTitle': 'Kijk eerst de video',
+      'experience.popupText': 'Start de introvideo hierboven. Daarin zie je in een paar minuten hoe StockFound werkt. Daarna kun je verder.',
       'experience.backToApp': 'Terug naar de app',
 
       'goals.title': 'Wat wil je leren?',
@@ -1648,24 +1666,34 @@
       'feedback.placeholder': 'Wat moet StockFound hierna behandelen, of wat werkt niet goed?',
       'feedback.send': 'Feedback versturen',
       'feedback.thanks': 'Bedankt — je feedback is opgeslagen.',
+      'privacy.link': 'Privacy',
+      'install.btn': 'Zet op je telefoon',
+      'install.iosTitle': 'Zet op beginscherm',
+      'install.iosText': 'Tik in Safari op het Deel-icoon en kies Zet op beginscherm. Je krijgt een StockFound-icoon, net als een app.',
+      'install.andText': 'Open het menu van Chrome (de drie puntjes) en kies Toevoegen aan startscherm of App installeren.',
+      'install.deskText': 'Open deze pagina op je telefoon. Of kies op je computer in Chrome of Edge het installatie-icoon in de adresbalk.',
+      'install.hint': 'Installeer eerst en begin dan met leren: voortgang uit Safari verhuist niet mee naar het icoon.',
+      'privacy.title': 'Privacy',
+      'privacy.text': 'We bewaren de beoordeling, onderwerpen en tekst die je stuurt, plus de datum. We vragen niet om je naam of e-mail, dus feedback is niet aan jou te koppelen. Zet liever geen persoonlijke gegevens in je tekst.',
+      'privacy.stats': 'We tellen ook anoniem het aantal bezoeken, zonder cookies.',
       'feedback.disclaimerConfigured': 'Je feedback wordt op dit apparaat opgeslagen, en gedeeld met het StockFound-team zodat we de app kunnen verbeteren.',
       'feedback.disclaimerLocal': 'Feedback blijft voorlopig op dit apparaat — er zit nog geen server achter dit proof of concept.',
       'feedback.avgRating': 'Gemiddelde beoordeling: <strong>{avg} \u2605</strong> ({n} beoordeling{plural})',
 
       'nav.goals': 'Doelen',
       'nav.learn': 'Leren',
-      'nav.playdata': 'Speel met data',
+      'nav.playdata': 'Oefen met data',
       'nav.quiz': 'Quiz',
-      'nav.play': 'Play',
-      'nav.guide': 'Guide',
-      'play.title': 'Spelen met echte data',
+      'nav.play': 'Oefenen',
+      'nav.guide': 'Gids',
+      'play.title': 'Oefenen met echte data',
       'guide.filterLabel': 'Kies industrie',
       'guide.ind.automotive': 'Automotive',
       'guide.ind.consumer': 'Consumer & retail',
       'guide.ind.energy': 'Energie',
       'guide.ind.financial': 'Financieel',
       'guide.ind.technology': 'Technologie',
-      'guide.title': 'Guide richting beleggen in aandelen',
+      'guide.title': 'Gids richting beleggen in aandelen',
       'guide.subtitle': 'Pas je kennis toe en bereid je voor op beleggen!',
       'guide.step1': 'Financiële gezondheid',
       'guide.step1Sub': 'Elimineer: is het bedrijf vandaag ongezond?',
@@ -1679,7 +1707,7 @@
       'progress.headlineDone': 'Goed gedaan!',
       'progress.pointsTitle': 'Punten',
       'progress.unlocksTitle': 'Ontgrendeld',
-      'progress.unlockHint': 'Play ontgrendelt na Beginner, Guide na Intermediate bij Markten en Cijfers.',
+      'progress.unlockHint': 'Oefenen ontgrendelt na Beginner, Gids na Intermediate bij Markten en Cijfers.',
       'progress.proceed': 'Ga door met het bereiken van je volgende niveau!',
       'progress.levelTitle': 'Niveau',
       'progress.levelCap': 'Beginner, intermediate, advanced',
@@ -1687,21 +1715,21 @@
       'progress.scoreCap': 'Maximaal 1000 punten',
       'progress.scoreMax': 'van 1000',
       'progress.activityTitle': 'Activiteit',
-      'progress.activityCap': 'Over learn, quiz, play en guide',
+      'progress.activityCap': 'Over leren, quiz, oefenen en gids',
       'progress.activitySmall': 'onderdelen',
       'progress.areaLearn': 'Learn',
       'progress.areaQuiz': 'Quiz',
-      'progress.areaPlay': 'Play',
-      'progress.areaGuide': 'Guide',
+      'progress.areaPlay': 'Oefenen',
+      'progress.areaGuide': 'Gids',
       'progress.levelBeginner': 'Beginner',
       'progress.levelIntermediate': 'Intermediate',
       'progress.levelAdvanced': 'Advanced',
       'guide.shortlist': 'Beleggingsshortlist',
       'guide.outStep': 'afgevallen in stap {n}',
-      'guide.legend': 'Tik op een aandeel voor de reden van afvallen. Voorbeeld, geen advies.',
+      'guide.legend': 'Tik op een aandeel om te zien waarom het afvalt.',
       'insights.hint': 'Tik op een rijnaam om te sorteren.',
       'guide.endText': 'Pas je kennis toe en bereid je voor op beleggen door je shortlist verder te bekijken.',
-      'guide.compare': 'Vergelijk in de tabel',
+      'guide.compare': 'Bekijk aandelendata',
       'guide.showDetails': 'Toon details',
       'guide.passed': '{name} kwam door alle 4 checks.',
       'guide.passedNums': 'Analisten: {adv}, vooruitzicht {out}, marge {m}%, K/W {pe}, {d}% onder het 3-jaarshoogtepunt.',
@@ -1713,9 +1741,9 @@
       'insights.th.drop3': "% vs 3-jr max",
       'insights.sortDrop3': "Grootste daling vs 3-jr max",
       'insights.sortDrop1': "Grootste daling vs 1-jr max",
-      'guide.tabVisual': "Visuele guide",
+      'guide.tabVisual': "Visuele gids",
       'guide.tabTable': "Alle aandelen-tabel",
-      'insights.back': "← Guide",
+      'insights.back': "← Gids",
       'insights.title': "Alle aandelen-tabel",
       'insights.asof': "Bijgewerkt {date}",
       'insights.sortWeek': "Grootste weekverandering",
@@ -1726,7 +1754,7 @@
       'insights.th.price': "Koers",
       'insights.search': 'Zoek een aandeel\u2026',
       'insights.noResult': 'Geen aandeel gevonden.',
-      'insights.pop.app': 'App-rating',
+      'insights.pop.app': 'Gids-score',
       'insights.pop.price': 'Koers',
       'insights.pop.drop': '% t.o.v. 3-jr max',
       'insights.pop.health': 'Financi\u00eble gezondheid',
@@ -1754,9 +1782,9 @@
       'insights.th.eps': "WPA",
       'insights.th.rev': "Omzet (\u20AC miljard)",
       'insights.th.rating': "Analisten-rating",
-      'insights.th.apprating': "App-rating",
+      'insights.th.apprating': "Gids-score",
       'insights.th.outlook': "Vooruitzicht",
-      'insights.legend': "<b>Kleuren:</b> groen is sterk, oranje neutraal, rood zwak. Alle bedragen in euro.<details class=\"ins-more\"><summary>Drempels en uitleg van de ratings</summary><p>Daling vs max: groen boven \u221210%, rood onder \u221230%. T.o.v. vorige week: groen vanaf +2%, rood vanaf \u22122%. T.o.v. vorige maand (ETF's): groen vanaf +5%, rood vanaf \u22125%. Het ETF-rendement over 1 en 3 jaar is alleen de koersverandering: bij accumulerende fondsen zit het herbelegde dividend al in de koers, bij uitkerende fondsen tellen de uitkeringen niet mee. Groen vanaf +10%, rood onder 0%. K/W: groen tot 15, rood boven 30. Marges: groen vanaf 15%, rood onder 5%. Alle bedragen in euro.</p><p><b>App-rating:</b> onze eigen rating, door de app berekend uit de daling t.o.v. de 3-jaarsmax, verwachte K/W, nettomarge en vooruitzicht. Strong Buy = daling meer dan 30%, K/W onder 20, marge boven 20% en sterke groei. Buy = daling meer dan 20%, K/W onder 25, marge boven 15% en sterke groei. Hold = daling meer dan 20%, marge boven 15%, maar K/W 25 of hoger of zwakkere groei. Sell = binnen 10% van de max, K/W boven 30 en zwakkere groei. Neutral = geen van deze.</p><p><b>Analisten-rating:</b> de consensus van de analisten die het aandeel volgen (Strong Buy, Buy, Hold of Sell). De app berekent die niet en hij maakt geen deel uit van de App-rating. Hij speelt alleen indirect mee: een Hold of Sell telt als waarschuwingssignaal in de vooruitzicht-tekst, die de App-rating gebruikt.</p></details>",
+      'insights.legend': "<b>Kleuren:</b> groen is sterk, oranje neutraal, rood zwak. Alle bedragen in euro.<details class=\"ins-more\"><summary>Drempels en uitleg van de ratings</summary><p>Daling vs max: groen boven \u221210%, rood onder \u221230%. T.o.v. vorige week: groen vanaf +2%, rood vanaf \u22122%. T.o.v. vorige maand (ETF's): groen vanaf +5%, rood vanaf \u22125%. Het ETF-rendement over 1 en 3 jaar is alleen de koersverandering: bij accumulerende fondsen zit het herbelegde dividend al in de koers, bij uitkerende fondsen tellen de uitkeringen niet mee. Groen vanaf +10%, rood onder 0%. K/W: groen tot 15, rood boven 30. Marges: groen vanaf 15%, rood onder 5%. Alle bedragen in euro.</p><p><b>Gids-score:</b> een eenvoudige screeningsscore, door de app berekend uit de daling t.o.v. de 3-jaarsmax, verwachte K/W, nettomarge en vooruitzicht. Het is geen advies. Zeer sterk = daling meer dan 30%, K/W onder 20, marge boven 20% en sterke groei. Sterk = daling meer dan 20%, K/W onder 25, marge boven 15% en sterke groei. Zwak = binnen 10% van de max, K/W boven 30 en zwakkere groei. Neutraal = geen van deze.</p><p><b>Analisten-rating:</b> de consensus van de analisten die het aandeel volgen, zoals zij die publiceren. De app berekent die niet en hij maakt geen deel uit van de Gids-score. Hij speelt alleen indirect mee: een Hold of Sell telt als waarschuwingssignaal in de vooruitzicht-tekst, die de Gids-score gebruikt.</p></details>",
       'guide.th.outlook': 'Vooruitzicht',
       'guide.outlook.high': 'Hoog',
       'guide.outlook.medium': 'Middel',
@@ -1777,14 +1805,15 @@
       'learn.progress': '{done} van {total} secties afgerond',
       'learn.here': 'Ga hier verder',
       'learn.forYou': 'Voor jou',
-      'learn.link.examples': 'Play: bekijk echte koersbewegingen',
-      'learn.link.biggest': 'Guide: de grootste bedrijven',
-      'learn.link.simulate': 'Play: simuleer een belegging',
-      'learn.link.guide': 'Guide: bekijk echte aandelen',
+      'learn.goalTag': 'Doel',
+      'learn.link.examples': 'Oefenen: bekijk echte koersbewegingen',
+      'learn.link.biggest': 'Gids: de grootste bedrijven',
+      'learn.link.simulate': 'Oefenen: simuleer een belegging',
+      'learn.link.guide': 'Gids: bekijk echte aandelen',
       'learn.next.badge': 'Ontgrendeld',
-      'learn.next.title': 'Play en Guide ontgrendeld',
+      'learn.next.title': 'Oefenen en Gids ontgrendeld',
       'learn.next.sub': 'Nieuwe tabs open \u00B7 tik om ze te proberen',
-      'learn.skip': 'Ken je de basis al? Ontgrendel Play en Guide',
+      'learn.skip': 'Ken je de basis al? Ontgrendel Oefenen en Gids',
       'insights.tools': 'Zoeken & filteren',
       'learn.next.play': 'Simuleer een belegging met echte data',
       'learn.next.guide': 'Bouw een shortlist van echte aandelen',
@@ -1793,12 +1822,13 @@
       'hook.why': 'Waarom dit risico? Leer het bij {section} \u203A',
       'hook.numbers': 'Leer deze cijfers lezen bij {section} \u203A',
       'hook.guide': 'Leer dit bij {section} \u203A',
-      'nudge.next': 'Volgend niveau: {level} \u00B7 {section} \u203A',
+      'nudge.next': 'Verder leren',
       'progress.unlockAll': 'Alle functies ontgrendelen',
       'progress.relock': 'Terug naar stap voor stap ontgrendelen',
-      'intro.playTitle': 'Welkom bij Play',
-      'intro.guideTitle': 'Welkom bij Guide',
-      'intro.guide': 'Guide helpt je om je eigen aandelen-shortlist te vinden, het \"Found\" in StockFound. Kies een industrie en volg de trechter: aandelen vallen af op financiële gezondheid, concurrentierisico, toekomstverwachting en historisch potentieel, tot er een shortlist overblijft. Tik op een aandeel om te zien waarom het afviel of bleef, en gebruik Compare in All stocks table voor de cijfers erachter.',
+      'intro.play': 'Met Oefenen reis je terug in de tijd met echte marktdata. Kies een belegging, zoals een ETF, aandeel, goud of crypto, en zie wat je geld de afgelopen 3 jaar zou zijn geworden. Tik op de lijn onder de grafiek om te kiezen wanneer je kocht en verkocht, vergelijk eenmalig kopen met maandelijks kopen, en bekijk het risicolabel om te zien hoe wild de rit was. Resultaten uit het verleden bieden geen garantie voor de toekomst.',
+      'intro.playTitle': 'Welkom bij Oefenen',
+      'intro.guideTitle': 'Welkom bij Gids',
+      'intro.guide': 'Gids helpt je om je eigen aandelen-shortlist te vinden, het \"Found\" in StockFound. Kies een industrie en volg de trechter: aandelen vallen af op financiële gezondheid, concurrentierisico, toekomstverwachting en historisch potentieel, tot er een shortlist overblijft. Tik op een aandeel om te zien waarom het afviel of bleef, en tik op Bekijk aandelendata voor de cijfers erachter. Tik in de tabel met alle aandelen op de naam van een aandeel om de koersgrafiek te zien.',
       'intro.ok': 'Begrepen',
       'disc.play': 'Alleen educatie, geen financieel advies.',
       'disc.guide': 'Alleen educatie, geen financieel advies.',
@@ -1807,21 +1837,22 @@
       'disc.progress': 'Alleen educatie, geen financieel advies.',
       'video.play': 'Video afspelen',
       'video.note': 'Laadt YouTube (privacymodus) zodra je op play drukt.',
-      'lock.title': 'Guide ontgrendelt na 2 quizzen',
-      'lock.sub': 'Rond Intermediate af bij Markten en Cijfers ({n}/{total} klaar). Dat zijn de onderdelen waar de Guide op bouwt.',
+      'lock.title': 'Gids ontgrendelt na 2 quizzen',
+      'lock.sub': 'Rond Intermediate af bij Markten en Cijfers ({n}/{total} klaar). Dat zijn de onderdelen waar de Gids op bouwt.',
       'lock.start': 'Start quiz',
       'lock.done': 'Klaar',
-      'lock.hint': 'Intermediate hier telt mee voor het ontgrendelen van Guide ({n}/{total})',
-      'lock.cardSub': 'Guide volgt \u00B7 {n}/{total} quizzen',
+      'lock.hint': 'Intermediate hier telt mee voor het ontgrendelen van Gids ({n}/{total})',
+      'lock.cardSub': 'Gids volgt \u00B7 {n}/{total} quizzen',
       'lock.rowSub': 'Ontgrendelt na 2 Intermediate-quizzen',
-      'learn.next.titlePlay': 'Play ontgrendeld',
-      'nudge.guide': 'Ontgrendel Guide: {section} \u00B7 Intermediate ({n}/{total}) \u203A',
-      'progress.unlockGuide': 'Guide ontgrendelt na Intermediate bij Markten en Cijfers ({n}/{total}).',
-      'summary.congratsGuide': 'Guide ontgrendeld! Je vindt hem in de balk onderaan.',
+      'learn.next.titlePlay': 'Oefenen ontgrendeld',
+      'nudge.guide': 'Ontgrendel Gids: {section} \u00B7 Intermediate ({n}/{total}) \u203A',
+      'progress.unlockGuide': 'Gids ontgrendelt na Intermediate bij Markten en Cijfers ({n}/{total}).',
+      'summary.congratsGuide': 'Gids ontgrendeld! Je vindt die in de balk onderaan.',
       'learn.begDone': 'Beginner \u2713 \u00B7 probeer Intermediate',
       'learn.intDone': 'Intermediate \u2713 \u00B7 probeer Advanced',
       'learn.allDone': 'Alle niveaus afgerond',
       'learn.upNext': 'Hierna',
+      'learn.locked': 'Vergrendeld \u00B7 rond eerst onderdeel {n} af',
       'learn.recommend': 'Aanbevolen: rond eerst sectie {n} af.',
       'summary.nextVideo': 'Volgende: video van sectie {n}',
       'learn.watchIntro': 'Bekijk eerst de video hierboven en test jezelf daarna.',
@@ -1844,9 +1875,9 @@
     'analyze-stocks': 'Cijfers: een aandeel analyseren',
     'investment-types': 'Beleggingen: welke soorten er zijn',
     'build-portfolio': 'Portefeuille: hoe je spreidt',
-    'getting-started': 'Platforms: welk platform te gebruiken',
-    'playdata': 'Spelen: hoe was mijn geld gegroeid?',
-    'guide': 'Guide: vind je eigen aandeel'
+    'getting-started': 'Platforms: hoe begin je op een platform',
+    'playdata': 'Oefenen: hoe was mijn geld gegroeid',
+    'guide': 'Gids: vind je eigen aandeel'
   };
 
   var WHATIF_ASSET_LABELS_NL = {
@@ -1892,7 +1923,7 @@
   }
 
   (function(){
-    var map = { 'experience-screen':'disc.play', 'goals-screen':'disc.play', 'learn-screen':'disc.play', 'playdata-screen':'disc.play', 'guide-screen':'disc.guide', 'insights-screen':'disc.table', 'progress-screen':'disc.progress' };
+    var map = { 'experience-screen':'disc.play', 'goals-screen':'disc.play', 'learn-screen':'disc.play', 'playdata-screen':'disc.play', 'guide-screen':'disc.guide', 'insights-screen':'disc.table' };
     Object.keys(map).forEach(function(id){
       var sc = document.getElementById(id); if(!sc) return;
       var p = document.createElement('p'); p.className = 'mini-disc'; p.setAttribute('data-i18n', map[id]);
@@ -1931,6 +1962,7 @@
       unlockAll:false,
       navSeen:{},
       introSeen:{},
+      introVideoStarted:false,
       feedback:[],
       progress:{},
       activity:{},
@@ -1947,7 +1979,7 @@
         var parsed = JSON.parse(raw);
         var d = defaultState();
         for(var k in d){ if(!(k in parsed)) parsed[k] = d[k]; }
-        parsed.lang = 'en'; parsed.theme = 'dark';
+        parsed.lang = (parsed.lang === 'nl') ? 'nl' : 'en'; parsed.theme = 'dark';
         return parsed;
       }
     }catch(e){}
@@ -3479,6 +3511,7 @@
     var taglineEl1 = document.getElementById('welcome-tagline-el1');
     var taglineEl2 = document.getElementById('welcome-tagline-el2');
     var taglineEl3 = document.getElementById('welcome-tagline-el3');
+    [taglineEl1, taglineEl2, taglineEl3].forEach(function(e){ if(e) e._twRun = (e._twRun || 0) + 1; });
     if(taglineEl2) taglineEl2.innerHTML = '';
     if(taglineEl3) taglineEl3.innerHTML = '';
     if(taglineEl1){
@@ -3495,19 +3528,27 @@
     Array.prototype.forEach.call(document.querySelectorAll('.experience-btn'), function(b){
       b.classList.toggle('selected', b.dataset.value === chosenExperience);
     });
+    updateExperienceGate();
+  }
+
+  function introVideoOk(){ return !!(state.introVideoStarted || state.onboarded); }
+  function updateExperienceGate(){
+    var ok = introVideoOk();
     els.experienceContinueBtn.disabled = false;
-    els.experienceContinueBtn.textContent = t('experience.continue');
+    els.experienceContinueBtn.classList.toggle('is-gated', !ok);
+    els.experienceContinueBtn.setAttribute('aria-disabled', ok ? 'false' : 'true');
+    els.experienceContinueBtn.textContent = ok ? t('experience.continue') : t('experience.watchFirst');
   }
 
   // Add YouTube links here (full URL or video id). Index 0 = overview, 1-6 = quiz sections in order.
   var LEARN_VIDEOS = [
     'https://youtu.be/pOGTR_fhC7Y',
-    'https://youtu.be/S-v15K5RN0k',
-    'https://youtu.be/BB-YNIvCJr4',
-    'https://youtu.be/5lLpHNtXUFg',
-    'https://youtu.be/bZaXckAWGWc',
-    'https://youtu.be/PpvCNHgk70Y',
-    'https://youtu.be/-B0RMaT7ALc'
+    'https://youtu.be/govrdadL25g',
+    'https://youtu.be/bdlJgPxad4w',
+    'https://youtu.be/LDGFJm91c-c',
+    'https://youtu.be/pbTE3YuVsyI',
+    'https://youtu.be/5fMwMEyTRj0',
+    'https://youtu.be/vUBwDCSW2wc'
   ];
 
   function renderWelcomeVideo(){
@@ -3528,8 +3569,45 @@
     ifr.title = f.getAttribute('data-title') || 'Video';
     ifr.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     ifr.setAttribute('allowfullscreen',''); ifr.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+    var inIntro = !!(f.closest && f.closest('#experience-screen'));
+    track(inIntro ? 'intro-video-start' : 'learn-video-start');
     f.parentNode.replaceChild(ifr, f);
+    if(inIntro && state && !state.introVideoStarted){ state.introVideoStarted = true; saveState(); updateExperienceGate(); }
   });
+  var GOATCOUNTER_CODE = 'stockfound';  // e.g. 'stockfound' for https://stockfound.goatcounter.com
+  function track(name){
+    try{ if(GOATCOUNTER_CODE && window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path:'event/' + name, title:name, event:true }); }catch(e){}
+  }
+  if(GOATCOUNTER_CODE){
+    var gcs = document.createElement('script');
+    gcs.async = true; gcs.src = 'https://gc.zgo.at/count.js';
+    gcs.setAttribute('data-goatcounter', 'https://' + GOATCOUNTER_CODE + '.goatcounter.com/count');
+    document.head.appendChild(gcs);
+  }
+  (function(){
+    var pl = document.getElementById('privacy-link');
+    if(pl) pl.addEventListener('click', function(){
+      openPlayModal('<h3 style="margin:0 0 6px;">' + t('privacy.title') + '</h3><p>' + t('privacy.text') + (GOATCOUNTER_CODE ? ' ' + t('privacy.stats') : '') + '</p>');
+    });
+  })();
+  (function(){
+    var btn = document.getElementById('install-btn'); if(!btn) return;
+    var dp = null;
+    var ua = navigator.userAgent || '';
+    var ios = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+    function show(){ if(!standalone) btn.classList.remove('hidden'); }
+    window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); dp = e; show(); });
+    window.addEventListener('appinstalled', function(){ dp = null; btn.classList.add('hidden'); try{ track('app-installed'); }catch(_){} });
+    show();
+    btn.addEventListener('click', function(){
+      try{ track('install-click'); }catch(_){}
+      if(dp){ var p = dp; p.prompt(); if(p.userChoice) p.userChoice.then(function(){ dp = null; btn.classList.add('hidden'); }); return; }
+      var android = /android/i.test(ua);
+      var txt = ios ? t('install.iosText') : (android ? t('install.andText') : t('install.deskText'));
+      openPlayModal('<h3 style="margin:0 0 6px;">' + t('install.iosTitle') + '</h3><p>' + txt + '</p><p>' + t('install.hint') + '</p>');
+    });
+  })();
   renderWelcomeVideo();
   function stopVideos(root){
     Array.prototype.forEach.call((root || document).querySelectorAll('iframe[src*="youtube-nocookie.com/embed/"]'), function(f){
@@ -3584,9 +3662,10 @@
       var prog = getProgress(i);
       var done = prog.beginnerDone;
       var isCur = (i === cur);
-      var open = (learnToggled[i] !== undefined) ? learnToggled[i] : (i === learnForceOpen || (learnForceOpen < 0 && isCur));
+      var locked = !state.unlockAll && cur >= 0 && i > cur && !done;
+      var open = !locked && ((learnToggled[i] !== undefined) ? learnToggled[i] : (i === learnForceOpen || (learnForceOpen < 0 && isCur)));
       var card = document.createElement('div');
-      card.className = 'learn-card' + (done ? ' is-done' : '') + (isCur ? ' is-current' : '') + (open ? ' is-open' : '');
+      card.className = 'learn-card' + (done ? ' is-done' : '') + (isCur ? ' is-current' : '') + (open ? ' is-open' : '') + (locked ? ' is-locked' : '');
       var head = document.createElement('button');
       head.className = 'learn-head';
       head.setAttribute('aria-expanded', open ? 'true' : 'false');
@@ -3599,8 +3678,12 @@
       head.querySelector('.learn-badge').textContent = done ? '\u2713' : String(i + 1);
       head.querySelector('.learn-card-title').textContent = sectionTitle(i);
       var recForGoals = computeRecommendation();
+      if(recForGoals.uniqueSections.indexOf(i) !== -1){
+        var gt = document.createElement('span'); gt.className = 'learn-goal-tag'; gt.textContent = t('learn.goalTag');
+        head.querySelector('.learn-card-title').appendChild(gt);
+      }
       var statusTxt = done ? (prog.advancedDone ? t('learn.allDone') : (prog.intermediateDone ? t('learn.intDone') : t('learn.begDone'))) : (isCur ? t('learn.here') : t('learn.upNext'));
-      if(!recForGoals.recommendAll && recForGoals.recommendedIndex === i && !done) statusTxt += ' \u00B7 ' + t('learn.forYou');
+      if(locked){ statusTxt = t('learn.locked', { n:cur + 1 }); head.disabled = true; head.setAttribute('aria-disabled','true'); var chv = head.querySelector('.learn-chev'); if(chv){ chv.innerHTML = lockSVG(); } }
       head.querySelector('.learn-card-status').textContent = statusTxt;
       card.appendChild(head);
       var body = document.createElement('div');
@@ -3878,13 +3961,15 @@
     ]
   };
 
-  var insSort = { key:'drop3', dir:'desc' };
+  var insSort = { key:'apprank', dir:'desc' };
   var insFavOnly = false;
   var insSector = '';
   var insList = 'sp100';
   function insInList(s){ return (s.l || ['sp100','sp500']).indexOf(insList) !== -1; }
   var INS_RATING_RANK = { 'Strong Buy':4, 'Buy':3, 'Hold':2, 'Sell':1 };
-  var INS_APP_RANK = { 'Strong Buy':5, 'Buy':4, 'Hold':3, 'Neutral':2, 'Sell':1 };
+  var INS_APP_RANK = { 'Very strong':4, 'Strong':3, 'Neutral':2, 'Weak':1 };
+  var INS_APP_NL = { 'Very strong':'Zeer sterk', 'Strong':'Sterk', 'Neutral':'Neutraal', 'Weak':'Zwak' };
+  function insAppLabel(r){ return state.lang === 'nl' ? (INS_APP_NL[r] || r) : r; }
   function INS_OUTLOOK_RANK(c){
     if(!c) return null;
     if(c.indexOf('Strong') === 0) return 6;
@@ -3911,13 +3996,12 @@
   function insAppRating(s, drop3){
     if(drop3 === null || s.pe === null || s.pe === undefined || s.mg === null || s.mg === undefined) return null;
     var strong = s.c === 'Strong earnings growth expected';
-    if(strong && drop3 <= -30 && s.pe < 20 && s.mg > 20) return 'Strong Buy';
-    if(strong && drop3 <= -20 && s.pe < 25 && s.mg > 15) return 'Buy';
-    if(drop3 <= -20 && s.mg > 15 && (s.pe >= 25 || !strong)) return 'Hold';
-    if(!strong && drop3 >= -10 && s.pe > 30) return 'Sell';
+    if(strong && drop3 <= -30 && s.pe < 20 && s.mg > 20) return 'Very strong';
+    if(strong && drop3 <= -20 && s.pe < 25 && s.mg > 15) return 'Strong';
+    if(!strong && drop3 >= -10 && s.pe > 30) return 'Weak';
     return 'Neutral';
   }
-  function insAppCls(r){ return (r === 'Strong Buy' || r === 'Buy') ? 'good' : (r === 'Neutral' ? 'neu' : (r === 'Hold' ? 'warn' : 'bad')); }
+  function insAppCls(r){ return (r === 'Very strong' || r === 'Strong') ? 'good' : (r === 'Neutral' ? 'neu' : 'bad'); }
 
   function insRows(){
     var fav = state.favorites || [];
@@ -3960,7 +4044,12 @@
       if(vb === null) return -1;
       var isDrop = insSort.key.indexOf('drop') === 0;
       var asc = isDrop ? (insSort.dir === 'desc') : (insSort.dir === 'asc');
-      return asc ? va - vb : vb - va;
+      var d = asc ? va - vb : vb - va;
+      if(d === 0 && insSort.key === 'apprank'){
+        var da = (a.drop3 === null || a.drop3 === undefined) ? 0 : a.drop3, db = (b.drop3 === null || b.drop3 === undefined) ? 0 : b.drop3;
+        return da - db;
+      }
+      return d;
     });
     return rows;
   }
@@ -4035,7 +4124,7 @@
     // one entry per metric: each metric is a ROW, each company a COLUMN
     var maxRev = 1; rows.forEach(function(r){ if(r.rev && r.rev > maxRev) maxRev = r.rev; });
     var METRICS = [
-      ['ins-th-app','apprank','eq',null,function(r){ return r.app ? insPill(r.app, insAppCls(r.app)) : insNa(); }],
+      ['ins-th-app','apprank','eq',null,function(r){ return r.app ? insPill(insAppLabel(r.app), insAppCls(r.app)) : insNa(); }],
       ['ins-th-rating','rating','eq',null,function(r){ return r.s.r || insNa(); }],
       ['ins-th-price','price',null,null,function(r){ return money(r.price); }],
       ['ins-th-drop1','drop1',null,null,function(r){ return pc(r.drop1, insDropCls); }],
@@ -4137,7 +4226,7 @@
     ov.querySelector('.ins-chart-sub').textContent = s.t + ' \u00b7 ' + insSectorLabel(s.s);
     var grid = ov.querySelector('.ins-hl-grid');
     var cell = function(label, val){ return '<div><span class="ins-hl-k">' + label + '</span><span class="ins-hl-v">' + val + '</span></div>'; };
-    grid.innerHTML = cell(t('insights.pop.app'), app ? insPill(app, insAppCls(app)) : insNa()) +
+    grid.innerHTML = cell(t('insights.pop.app'), app ? insPill(insAppLabel(app), insAppCls(app)) : insNa()) +
       cell(t('insights.pop.price'), (s.p && fx) ? insFmtEur(s.p / fx) : insNa()) +
       cell(t('insights.pop.drop'), drop === null ? insNa() : insPill(insSigned(drop), insDropCls(drop)));
     var ps = ov.querySelectorAll('.ins-hl-txt');
@@ -4507,7 +4596,7 @@
       }
       if(!ns){ b.classList.add('hidden'); return; }
       b.classList.remove('hidden');
-      b.textContent = t('nudge.next', { level:ns.level, section:sectionTitle(ns.idx) });
+      b.innerHTML = '<svg class="nudge-ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg><span></span>'; b.querySelector('span').textContent = t('nudge.next', {});
       b.onclick = function(){ goLearnSection(ns.idx); };
     });
   }
@@ -4708,14 +4797,18 @@
     window.scrollTo(0, 0);
   }
 
+  function syncLangButtons(){
+    Array.prototype.forEach.call(document.querySelectorAll('.lang-btn[data-lang]'), function(btn){
+      btn.classList.toggle('active', btn.dataset.lang === state.lang);
+    });
+  }
+
   function switchLanguage(lang){
     if(state.lang === lang) return;
     state.lang = lang;
     saveState();
     applyTranslations();
-    [document.getElementById('lang-en'), document.getElementById('lang-nl')].forEach(function(btn){
-      if(btn) btn.classList.toggle('active', btn.dataset.lang === lang);
-    });
+    syncLangButtons();
     if(currentScreenTarget) navigateTo(currentScreenTarget);
   }
 
@@ -4746,8 +4839,8 @@
     if(btn) btn.addEventListener('click', function(){ switchTheme(btn.dataset.theme); });
   });
 
-  [document.getElementById('lang-en'), document.getElementById('lang-nl')].forEach(function(btn){
-    if(btn) btn.addEventListener('click', function(){ switchLanguage(btn.dataset.lang); });
+  Array.prototype.forEach.call(document.querySelectorAll('.lang-btn[data-lang]'), function(btn){
+    btn.addEventListener('click', function(){ switchLanguage(btn.dataset.lang); });
   });
 
   els.brandBtn.addEventListener('click', function(){
@@ -4761,11 +4854,15 @@
       Array.prototype.forEach.call(document.querySelectorAll('.experience-btn'), function(b){
         b.classList.toggle('selected', b === btn);
       });
-      els.experienceContinueBtn.disabled = false;
+      updateExperienceGate();
     });
   });
 
   els.experienceContinueBtn.addEventListener('click', function(){
+    if(!introVideoOk()){
+      openPlayModal('<h3 style="margin:0 0 6px;">' + t('experience.popupTitle') + '</h3><p>' + t('experience.popupText') + '</p>');
+      return;
+    }
     state.priorExperience = chosenExperience;
     saveState();
     navigateTo('goals');
@@ -5219,12 +5316,7 @@
   try{
     state = loadState();
     applyTranslations();
-    var initialLangBtn = document.getElementById('lang-' + state.lang);
-    if(initialLangBtn){
-      [document.getElementById('lang-en'), document.getElementById('lang-nl')].forEach(function(btn){
-        if(btn) btn.classList.toggle('active', btn === initialLangBtn);
-      });
-    }
+    syncLangButtons();
     applyThemeClass();
     var initialThemeBtn = document.getElementById('theme-' + state.theme);
     if(initialThemeBtn){

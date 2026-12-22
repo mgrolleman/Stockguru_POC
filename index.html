@@ -23,6 +23,11 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="StockFound">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -2064,7 +2069,6 @@ body.ins-open .ins-wrap{max-height:calc(100vh - 340px) !important;max-height:cal
 .learn-next-row.is-locked .lnr-text small{color:#C4B5FD;}
 button#progress-unlockall-btn,button#progress-feedback-btn{color:var(--ink-soft) !important;}
 button#progress-unlockall-btn{display:flex !important;align-items:center;justify-content:center;gap:8px;}
-button#progress-unlockall-btn.on{color:#C4B5FD !important;}
 
 /* privacy, disclaimers, honeypot */
 .fb-hp{position:absolute !important;left:-9999px !important;width:1px;height:1px;overflow:hidden;opacity:0;}
@@ -2130,6 +2134,29 @@ button#progress-unlockall-btn.on{color:#C4B5FD !important;}
 #progress-screen .pcard{padding:18px 16px;}
 #progress-screen .pbar-row{margin-bottom:12px;}
 #progress-screen #progress-unlockall-btn{margin-top:auto !important;}
+/* round: learn lock, full-width nudge/compare */
+.learn-card.is-locked .learn-head{cursor:not-allowed;}
+.learn-card.is-locked .learn-card-title,.learn-card.is-locked .learn-badge{opacity:.5;}
+.learn-card.is-locked .learn-card-status{color:#C4B5FD;white-space:normal;}
+.learn-card.is-locked .learn-chev::after{content:none;}
+.learn-card.is-locked .learn-chev{display:flex;align-items:center;color:#C4B5FD;}
+.learn-card.is-locked .learn-chev svg{width:16px;height:16px;}
+#guide-compare-btn{width:48% !important;min-width:150px !important;}
+.level-nudge{display:flex;align-items:center;justify-content:center;gap:8px;width:48%;min-width:150px;min-height:var(--tap);border-radius:var(--radius);margin-left:auto;margin-right:auto;}
+.level-nudge .nudge-ic{flex:0 0 auto;color:#C4B5FD;}
+#progress-screen .lang-toggle{margin:20px 0 0;}
+#progress-screen #progress-unlockall-btn{margin-top:auto !important;}
+.learn-goal-tag{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;border:1px solid rgba(196,181,253,.5);background:rgba(139,92,246,.16);color:#C4B5FD;font:600 11px/1.5 'IBM Plex Sans',sans-serif;vertical-align:middle;}
+#experience-continue-btn.is-gated{background:rgba(255,255,255,.12) !important;color:var(--ink-soft) !important;}
+/* no focus ring on selects and steppers */
+select:focus,select:focus-visible,.play-stepper button:focus,.play-stepper button:focus-visible,.ins-select:focus,.whatif-field select:focus,.whatif-field input:focus{outline:none !important;box-shadow:none !important;}
+select,button,.funnel-chip{-webkit-tap-highlight-color:transparent;}
+#install-btn{margin-top:10px;display:flex;align-items:center;justify-content:center;gap:10px;}
+#install-btn img{width:28px;height:28px;border-radius:7px;flex:0 0 auto;box-shadow:0 0 0 1px rgba(255,255,255,.22);}
+#install-btn.hidden{display:none !important;}
+/* same text colour for the small link buttons */
+button.welcome-feedback-small,button#install-btn,button#privacy-link,button#progress-unlockall-btn,button#progress-feedback-btn{color:var(--ink-soft) !important;}
+
 /* 8. calmer text */
 p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.trade-result-desc,.whatif-compare-line{text-align:left;}
 .cross-link-note p,.trade-result-desc,.ins-asof,.big-sub,.progress-sub{font-size:var(--fs-small);}
@@ -2177,7 +2204,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       <p class="welcome-tagline" id="welcome-tagline-el3" style="margin-bottom:2px;" data-i18n-html="welcome.taglineSub"><span style="color:var(--gold);">Guidance</span> to investing.</p>
       <button class="primary go" id="welcome-continue-btn" data-i18n="welcome.getStarted">Get started</button>
       <button class="secondary-btn hidden" id="welcome-intro-btn" data-i18n="welcome.introduction">Introduction</button>
-      <div class="lang-toggle hidden" id="lang-toggle">
+      <div class="lang-toggle" id="lang-toggle">
         <button class="lang-btn active" id="lang-en" data-lang="en" aria-label="English">
           <svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#00247d"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#cf142b" stroke-width="2"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6"/><path d="M15 0V20M0 10H30" stroke="#cf142b" stroke-width="3"/></svg>
         </button>
@@ -2537,7 +2564,16 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       <div class="pcard-head"><span data-i18n="progress.unlocksTitle">Unlocks</span></div>
       <div class="pchips" id="pc-unlocks"></div>
     </div>
+<div class="lang-toggle" style="margin-top:16px;">
+        <button class="lang-btn active" data-lang="en" aria-label="English">
+          <svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#00247d"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#cf142b" stroke-width="2"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6"/><path d="M15 0V20M0 10H30" stroke="#cf142b" stroke-width="3"/></svg>
+        </button>
+        <button class="lang-btn" data-lang="nl" aria-label="Nederlands">
+          <svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#21468B"/><rect width="30" height="13.33" fill="#FFFFFF"/><rect width="30" height="6.66" fill="#AE1C28"/></svg>
+        </button>
+      </div>
     <button type="button" class="secondary-btn welcome-feedback-small" id="progress-unlockall-btn"></button>
+    <button type="button" class="secondary-btn welcome-feedback-small hidden" id="install-btn"><img src="apple-touch-icon.png" alt="" width="28" height="28"><span data-i18n="install.btn">Add on phone</span></button>
     <button type="button" class="secondary-btn welcome-feedback-small" id="progress-feedback-btn">Give feedback</button>
   </div>
 
@@ -2560,7 +2596,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
         <option value="technology" data-i18n="guide.ind.technology">Technology</option>
       </select>
     </label>
-    <p class="funnel-legend" data-i18n="guide.legend">Greyed-out stocks are eliminated; the number shows in which step. Tap a stock for the reason. Example only, not advice.</p>
+    <p class="funnel-legend" data-i18n="guide.legend">Tap a stock to see why it drops out.</p>
     <div class="funnel" id="guide-funnel">
       <div class="funnel-stage funnel-s0">
         <div class="funnel-chips funnel-chips-5" id="funnel-top"></div>
@@ -2590,7 +2626,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
         <div class="funnel-chips funnel-chips-col" id="funnel-final"></div>
       </div>
     </div>
-    <button class="secondary-btn funnel-compare-btn" id="guide-compare-btn" data-i18n="guide.compare">Compare in All stocks table</button>
+    <button class="secondary-btn funnel-compare-btn" id="guide-compare-btn" data-i18n="guide.compare">See stock data</button>
     <button type="button" class="level-nudge hidden" id="guide-nudge"></button>
   </div>
 
@@ -2645,6 +2681,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       <div class="fb-hp" aria-hidden="true"><label>Website <input type="text" id="fb-website" name="website" tabindex="-1" autocomplete="off"></label></div>
       <button class="primary go" id="general-feedback-submit" data-i18n="feedback.send">Send feedback</button>
       <div class="feedback-thanks hidden" id="general-feedback-thanks" data-i18n="feedback.thanks">Thanks — your feedback is saved.</div>
+      <button type="button" class="secondary-btn welcome-feedback-small" id="privacy-link" data-i18n="privacy.link">Privacy</button>
     </div>
 
     <div id="feedback-summary-card" class="feedback-summary-card hidden">
