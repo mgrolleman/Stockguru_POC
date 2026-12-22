@@ -1307,8 +1307,8 @@
       'guide.step3Sub': 'Eliminate: analyst with low expectation?',
       'guide.step4': 'Historical potential',
       'guide.step4Sub': 'Eliminate: is it close to all time high?',
-      'progress.headline': 'Your progress',
-      'progress.headlineDone': 'Well done!',
+      'progress.headline': 'Learning progress & score',
+      'progress.headlineDone': 'Learning progress & score',
       'progress.pointsTitle': 'Points',
       'progress.unlocksTitle': 'Unlocks',
       'progress.unlockHint': 'Play unlocks after Beginner, Guide after Intermediate in Markets and Numbers.',
@@ -1457,6 +1457,7 @@
       'learn.allDone': 'All levels completed',
       'learn.upNext': 'Up next',
       'learn.locked': 'Locked \u00B7 finish section {n} first',
+      'learn.lockedPlain': 'Locked',
       'learn.recommend': 'Recommended: complete section {n} first.',
       'summary.nextVideo': 'Next: video of {title}',
       'learn.watchIntro': 'Watch the video above first, then test yourself.',
@@ -1705,8 +1706,8 @@
       'guide.step3Sub': 'Elimineer: analist met lage verwachting?',
       'guide.step4': 'Historisch potentieel',
       'guide.step4Sub': 'Elimineer: dicht bij het hoogste punt ooit?',
-      'progress.headline': 'Jouw voortgang',
-      'progress.headlineDone': 'Goed gedaan!',
+      'progress.headline': 'Leervoortgang & score',
+      'progress.headlineDone': 'Leervoortgang & score',
       'progress.pointsTitle': 'Punten',
       'progress.unlocksTitle': 'Ontgrendeld',
       'progress.unlockHint': 'Oefenen ontgrendelt na Beginner, Gids na Intermediate bij Markten en Cijfers.',
@@ -1855,6 +1856,7 @@
       'learn.allDone': 'Alle niveaus afgerond',
       'learn.upNext': 'Hierna',
       'learn.locked': 'Vergrendeld \u00B7 rond eerst onderdeel {n} af',
+      'learn.lockedPlain': 'Vergrendeld',
       'learn.recommend': 'Aanbevolen: rond eerst sectie {n} af.',
       'summary.nextVideo': 'Volgende: video van {title}',
       'learn.watchIntro': 'Bekijk eerst de video hierboven en test jezelf daarna.',
@@ -3500,7 +3502,7 @@
     els.welcomeIntroBtn.textContent = t('welcome.introduction');
     els.welcomeIntroBtn.onclick = function(){ navigateTo('experience'); };
     var pfb = document.getElementById('progress-feedback-btn');
-    if(pfb){ pfb.textContent = t('welcome.feedback'); pfb.onclick = function(){ navigateTo('feedback'); }; }
+    if(pfb){ pfb.onclick = function(){ navigateTo('feedback'); }; }
     var wfb = document.getElementById('welcome-feedback-btn');
     if(wfb){ wfb.textContent = t('welcome.feedback'); wfb.onclick = function(){ navigateTo('feedback'); }; }
     if(state.onboarded){
@@ -3687,7 +3689,7 @@
         head.querySelector('.learn-card-title').appendChild(gt);
       }
       var statusTxt = done ? (prog.advancedDone ? t('learn.allDone') : (prog.intermediateDone ? t('learn.intDone') : t('learn.begDone'))) : (isCur ? t('learn.here') : t('learn.upNext'));
-      if(locked){ statusTxt = t('learn.locked', { n:cur + 1 }); head.disabled = true; head.setAttribute('aria-disabled','true'); var chv = head.querySelector('.learn-chev'); if(chv){ chv.innerHTML = lockSVG(); } }
+      if(locked){ statusTxt = (i === cur + 1) ? t('learn.locked', { n:cur + 1 }) : t('learn.lockedPlain'); head.disabled = true; head.setAttribute('aria-disabled','true'); var chv = head.querySelector('.learn-chev'); if(chv){ chv.innerHTML = lockSVG(); } }
       head.querySelector('.learn-card-status').textContent = statusTxt;
       card.appendChild(head);
       var body = document.createElement('div');
@@ -4618,8 +4620,8 @@
   function renderProgress(){
     var uab = document.getElementById('progress-unlockall-btn');
     if(uab){
-      uab.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span></span>';
-      uab.querySelector('span').textContent = t('progress.unlockAll') + (state.unlockAll ? ' \u2713' : '');
+      uab.innerHTML = '<span class="fb-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span><span></span>';
+      uab.querySelector('span:not(.fb-ic)').textContent = t('progress.unlockAll') + (state.unlockAll ? ' \u2713' : '');
       uab.classList.toggle('on', !!state.unlockAll);
       uab.setAttribute('aria-pressed', state.unlockAll ? 'true' : 'false');
     }
@@ -4714,6 +4716,18 @@
     if(hd && hd.parentNode) hd.parentNode.insertBefore(el, hd.nextSibling); else sc.insertBefore(el, sc.firstChild);
   }
 
+  function goTop(){
+    try{ window.scrollTo({ top:0, left:0, behavior:'instant' }); }catch(e){ window.scrollTo(0, 0); }
+    var se = document.scrollingElement || document.documentElement;
+    if(se) se.scrollTop = 0;
+    if(document.body) document.body.scrollTop = 0;
+  }
+  function goTopSoon(){
+    goTop();
+    if(window.requestAnimationFrame) window.requestAnimationFrame(goTop);
+    setTimeout(goTop, 120);
+  }
+
   function navigateTo(target){
     if(target === 'home') target = 'learn';
     if(target === 'playdata' && !playUnlocked()) target = 'learn';
@@ -4798,13 +4812,13 @@
 
     els.bottomNav.classList.toggle('hidden', target === 'welcome' || target === 'experience');
 
-    window.scrollTo(0, 0);
+    goTopSoon();
   }
 
   // every screen change and sub-tab switch starts at the top
   (function(){
     try{ if('scrollRestoration' in history) history.scrollRestoration = 'manual'; }catch(_){}
-    function top(){ window.scrollTo(0, 0); }
+    function top(){ goTopSoon(); }
     if(window.MutationObserver){
       var mo = new MutationObserver(function(list){
         for(var i = 0; i < list.length; i++){
