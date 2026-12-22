@@ -1090,7 +1090,7 @@
       'experience.how1': '<strong>Play</strong> unlocks once you finish the Beginner level of the quiz, <strong>Guide</strong> after two Intermediate quizzes.',
       'experience.didYouKnowTitle': 'Did you know?',
       'experience.stat1': 'of EU adults aged 18-50 want to invest but don\'t know how to start.',
-      'experience.continue': 'Get started and set your goals!',
+      'experience.continue': 'Set your goals!',
       'experience.watchFirst': 'Continue',
       'experience.popupTitle': 'Watch the video first',
       'experience.popupText': 'Press play on the intro video above. It shows you in a few minutes how StockFound works. After that you can continue.',
@@ -1271,6 +1271,35 @@
       'feedback.thanks': 'Thanks — your feedback is saved.',
       'privacy.link': 'Privacy',
       'install.btn': 'Add on phone',
+      'share.btn': 'Share result',
+      'sotd.label': 'Stock of the day',
+      'sotd.status': "Financial status",
+      'sotd.price': "Price level",
+      'sotd.outlook': "Outlook",
+      'sotd.score': "Guide score",
+      'sotd.vs3': "vs 3yr max",
+      'sotd.chart3': "Last 3 years",
+      'play.medalHint': "Change a date + the strategy: earn a medal",
+      'badge.first': "Earn your first medal",
+      'badge.more': "{n} more to earn",
+      'badge.unlocked': "Medal unlocked",
+      'badge.close': "Nice!",
+      'progress.badgesTitle': "Medals",
+      'fav.title': "Favorites: what changed",
+      'fav.sinceVisit': "since your last visit",
+      'fav.lastWeek': "vs last week",
+      'fav.rating': "Guide score: {from} → {to}",
+      'quizdata.dropQ': "Real data: which of these two stocks is further below its 3-year high today?",
+      'quizdata.peQ': "Real data: which of these two stocks has the higher P/E (forward), so it is more expensive compared to its profit?",
+      'quizdata.dropExp': "{a} is {pa}% below its 3-year high, {b} is {pb}%. The charts show the last 3 years.",
+      'quizdata.peExp': "{a} has a P/E of {pa}, {b} has {pb}. A higher P/E means you pay more per euro of profit. The charts show the last 3 years.",
+      'quizdata.table': "See these in the All stocks table",
+      'quizdata.tapChart': "Tap a chart for details",
+      'share.text': 'I scored {c} on StockFound: learning to invest with real data. https://stockfound.app',
+      'share.correct': 'correct',
+      'share.score': 'score earned',
+      'share.streak': 'streak',
+      'share.tag': 'Learn to invest with real data',
       'install.tip': 'Tip: add StockFound to your phone',
       'install.iosTitle': 'Add on phone',
       'install.iosText': 'Tap the Share icon in Safari, then choose Add to Home Screen. You get a StockFound icon, like an app.',
@@ -1355,13 +1384,15 @@
       'insights.favOnly': "★ Favorites only",
       'insights.noFav': "No favorites yet. Tap the star next to a stock to save it.",
       'insights.th.stock': "Stock",
+      'insights.info.title': 'Definitions',
+      'insights.info.body': '<dl class="ins-info-list"><dt>Guide score</dt><dd>Our own score, based on the drop vs the 3yr max, P/E, margin and outlook. Not advice.</dd><dt>Analysts rating</dt><dd>What the analysts who cover the stock say, from Sell to Strong Buy.</dd><dt>% vs 1yr / 3yr max</dt><dd>How far the price is below its highest price of that period.</dd><dt>% vs last week</dt><dd>The price change over the past week.</dd><dt>% vs 1yr min</dt><dd>How far the price is above its lowest price of the past year.</dd><dt>P/E</dt><dd>Price divided by expected yearly profit per share. Lower means cheaper compared to profit. P/E trail uses last year\'s real profit.</dd><dt>Margin %</dt><dd>The part of sales that is left as profit. Op. margin is before interest and tax.</dd><dt>EPS</dt><dd>Profit per share.</dd><dt>Revenue</dt><dd>Yearly sales, in billions of euros.</dd><dt>Future outlook</dt><dd>A short view on expected growth.</dd><dt>Dividend (ETFs)</dt><dd>Accumulating reinvests the payouts. Distributing pays them out to you.</dd></dl>',
       'insights.th.price': "Price",
       'insights.search': 'Search a stock\u2026',
       'insights.noResult': 'No stock found.',
       'insights.pop.app': 'Guide score',
       'insights.pop.price': 'Price',
       'insights.pop.drop': '% vs 3yr max',
-      'insights.pop.health': 'Financial health',
+      'insights.pop.health': 'Financial status',
       'insights.pop.value': 'Price rating',
       'insights.th.max3': "3yr max",
       'insights.th.max1': "1yr max",
@@ -1424,7 +1455,7 @@
       'learn.completed': 'Completed',
       'progress.next': 'Next: {level} \u00B7 {section}',
       'hook.why': 'Why this risk? Learn it in {section} \u203A',
-      'hook.numbers': 'Learn to read these numbers in {section} \u203A',
+      'hook.numbers': 'Learn about {section} & unlock all stocks data \u203A',
       'hook.guide': 'Learn this in {section} \u203A',
       'nudge.next': 'Continue learn',
       'progress.unlockAll': 'Unlock all functionality',
@@ -1489,7 +1520,7 @@
       'experience.how1': '<strong>Play</strong> ontgrendelt zodra je het Beginner-niveau van de quiz afrondt, <strong>Guide</strong> na twee Intermediate-quizzen.',
       'experience.didYouKnowTitle': 'Wist je dat?',
       'experience.stat1': 'van de 18-50-jarigen in de EU wil beleggen maar weet niet hoe te beginnen.',
-      'experience.continue': 'Aan de slag en stel je doelen in!',
+      'experience.continue': 'Stel je doelen in!',
       'experience.watchFirst': 'Doorgaan',
       'experience.popupTitle': 'Kijk eerst de video',
       'experience.popupText': 'Start de introvideo hierboven. Daarin zie je in een paar minuten hoe StockFound werkt. Daarna kun je verder.',
@@ -1670,6 +1701,35 @@
       'feedback.thanks': 'Bedankt — je feedback is opgeslagen.',
       'privacy.link': 'Privacy',
       'install.btn': 'Zet op je telefoon',
+      'share.btn': 'Deel resultaat',
+      'sotd.label': 'Aandeel van de dag',
+      'sotd.status': "Financiële status",
+      'sotd.price': "Prijsniveau",
+      'sotd.outlook': "Vooruitzicht",
+      'sotd.score': "Gids-score",
+      'sotd.vs3': "t.o.v. 3-jaarsmax",
+      'sotd.chart3': "Laatste 3 jaar",
+      'play.medalHint': "Pas datum + strategie aan: haal een medaille",
+      'badge.first': "Haal je eerste medaille",
+      'badge.more': "nog {n} te halen",
+      'badge.unlocked': "Medaille behaald",
+      'badge.close': "Mooi!",
+      'progress.badgesTitle': "Medailles",
+      'fav.title': "Favorieten: wat is er veranderd",
+      'fav.sinceVisit': "sinds je vorige bezoek",
+      'fav.lastWeek': "t.o.v. vorige week",
+      'fav.rating': "Gids-score: {from} → {to}",
+      'quizdata.dropQ': "Echte data: welk van deze twee aandelen staat vandaag verder onder zijn 3-jaarshoogtepunt?",
+      'quizdata.peQ': "Echte data: welk van deze twee aandelen heeft de hoogste K/W (forward), is dus duurder ten opzichte van de winst?",
+      'quizdata.dropExp': "{a} staat {pa}% onder het 3-jaarshoogtepunt, {b} {pb}%. De grafieken tonen de laatste 3 jaar.",
+      'quizdata.peExp': "{a} heeft een K/W van {pa}, {b} heeft {pb}. Een hogere K/W betekent dat je meer betaalt per euro winst. De grafieken tonen de laatste 3 jaar.",
+      'quizdata.table': "Bekijk deze in de All stocks-tabel",
+      'quizdata.tapChart': "Tik op een grafiek voor details",
+      'share.text': 'Ik scoorde {c} op StockFound: beleggen leren met echte data. https://stockfound.app',
+      'share.correct': 'goed',
+      'share.score': 'score erbij',
+      'share.streak': 'reeks',
+      'share.tag': 'Leer beleggen met echte data',
       'install.tip': 'Tip: zet StockFound op je telefoon',
       'install.iosTitle': 'Zet op je telefoon',
       'install.iosText': 'Tik in Safari op het Deel-icoon en kies Zet op beginscherm. Je krijgt een StockFound-icoon, net als een app.',
@@ -1754,13 +1814,15 @@
       'insights.favOnly': "★ Alleen favorieten",
       'insights.noFav': "Nog geen favorieten. Tik op de ster naast een aandeel om het te bewaren.",
       'insights.th.stock': "Aandeel",
+      'insights.info.title': 'Definities',
+      'insights.info.body': '<dl class="ins-info-list"><dt>Gids-score</dt><dd>Onze eigen score, op basis van de daling t.o.v. het 3-jaarsmaximum, de P/E, de marge en het vooruitzicht. Geen advies.</dd><dt>Analisten-rating</dt><dd>Wat de analisten die het aandeel volgen zeggen, van Sell tot Strong Buy.</dd><dt>% vs 1jr / 3jr max</dt><dd>Hoeveel de koers onder de hoogste koers van die periode zit.</dd><dt>% vs vorige week</dt><dd>De koersverandering over de afgelopen week.</dd><dt>% vs 1jr min</dt><dd>Hoeveel de koers boven de laagste koers van het afgelopen jaar zit.</dd><dt>P/E</dt><dd>Koers gedeeld door de verwachte jaarwinst per aandeel. Lager betekent goedkoper ten opzichte van de winst. P/E trail gebruikt de echte winst van vorig jaar.</dd><dt>Marge %</dt><dd>Het deel van de omzet dat overblijft als winst. Op. marge is voor rente en belasting.</dd><dt>EPS</dt><dd>Winst per aandeel.</dd><dt>Omzet</dt><dd>Jaaromzet, in miljarden euro.</dd><dt>Vooruitzicht</dt><dd>Een korte blik op de verwachte groei.</dd><dt>Dividend (ETF\'s)</dt><dd>Accumulerend herbelegt de uitkeringen. Uitkerend betaalt ze aan jou uit.</dd></dl>',
       'insights.th.price': "Koers",
       'insights.search': 'Zoek een aandeel\u2026',
       'insights.noResult': 'Geen aandeel gevonden.',
       'insights.pop.app': 'Gids-score',
       'insights.pop.price': 'Koers',
       'insights.pop.drop': '% t.o.v. 3-jr max',
-      'insights.pop.health': 'Financi\u00eble gezondheid',
+      'insights.pop.health': 'Financi\u00eble status',
       'insights.pop.value': 'Koersbeoordeling',
       'insights.th.max3': "3-jr max",
       'insights.th.max1': "1-jr max",
@@ -1823,7 +1885,7 @@
       'learn.completed': 'Afgerond',
       'progress.next': 'Volgende: {level} \u00B7 {section}',
       'hook.why': 'Waarom dit risico? Leer het bij {section} \u203A',
-      'hook.numbers': 'Leer deze cijfers lezen bij {section} \u203A',
+      'hook.numbers': 'Leer over {section} & ontgrendel alle aandelendata \u203A',
       'hook.guide': 'Leer dit bij {section} \u203A',
       'nudge.next': 'Verder leren',
       'progress.unlockAll': 'Alle functies ontgrendelen',
@@ -1971,6 +2033,8 @@
       progress:{},
       activity:{},
       favorites:[],
+      badges:{},
+      playTweaks:{},
       lang:'en',
       theme:'dark'
     };
@@ -3233,8 +3297,21 @@
 
   ['whatif-asset','whatif-compare','whatif-strategy','whatif-amount','trade-buy-month-select','trade-buy-year-select','trade-sell-month-select','trade-sell-year-select'].forEach(function(id){
     var el = document.getElementById(id);
-    if(el) el.addEventListener('change', updateWhatIf);
+    if(el){ el.addEventListener('change', updateWhatIf); el.addEventListener('change', function(){ playTweak(id); }); }
   });
+  function playTweak(id){
+    if(state.badges && state.badges['play-tweak']) return;
+    var kind = id === 'whatif-strategy' ? 'strategy' : (/^trade-/.test(id) ? 'date' : null);
+    if(!kind) return;
+    if(!state.playTweaks) state.playTweaks = {};
+    state.playTweaks[kind] = true; saveState();
+    if(state.playTweaks.strategy && state.playTweaks.date){ awardBadge('play-tweak', 500); setTimeout(updatePlayMedalHint, 100); }
+  }
+  function updatePlayMedalHint(){
+    var el = document.getElementById('play-medal-hint');
+    if(el) el.classList.toggle('hidden', !!(state.badges && state.badges['play-tweak']));
+  }
+  setTimeout(updatePlayMedalHint, 0);
 
   var NAME_VOTE_OPTIONS = ['FinBattle','FinRival','FinDuel','FinChallenge','FinRace','InvestBattle','StockRace','MoneyChamp','AlphaPlay'];
   var nameVoteSelected = {};
@@ -3640,10 +3717,142 @@
   }
 
   var LEARN_LINKS = { 1:['play','examples','learn.link.examples'], 2:['guidebig','','learn.link.biggest'], 4:['play','scenario','learn.link.simulate'], 5:['guide','','learn.link.guide'] };
+  var BIG_TICKERS = ['AAPL','MSFT','GOOGL','AMZN','NVDA','META','TSLA','BRK.B','JPM','V','MA','JNJ','PG','KO','PEP','WMT','COST','HD','DIS','NFLX','NKE','MCD','SBUX','XOM','CVX','PFE','MRK','ABBV','UNH','LLY','ORCL','ADBE','CRM','INTC','AMD','CSCO','IBM','BAC','WFC','GS','T','VZ','BA','CAT','GE','MMM','HON','UPS','AMGN','TMO','ABT','LOW','TXN','QCOM','AVGO','PYPL','UBER','ABNB'];
+  // Real-data quiz question (Intermediate/Advanced, only once the Guide is open)
+  function buildDataQuestion(){
+    var st = (INSIGHTS_DATA && INSIGHTS_DATA.stocks) || [];
+    var c = st.filter(function(s){ return BIG_TICKERS.indexOf(s.t) !== -1 && s.p > 0 && s.m3 > 0; });
+    if(c.length < 4) return null;
+    var kind = Math.random() < 0.6 ? 'drop' : 'pe';
+    for(var tries = 0; tries < 60; tries++){
+      var x = c[Math.floor(Math.random() * c.length)], y = c[Math.floor(Math.random() * c.length)];
+      if(x === y) continue;
+      var vx, vy, gap;
+      if(kind === 'drop'){ vx = Math.abs((x.p / x.m3 - 1) * 100); vy = Math.abs((y.p / y.m3 - 1) * 100); gap = 8; }
+      else { if(!(x.pe > 0 && y.pe > 0)) continue; vx = x.pe; vy = y.pe; gap = 5; }
+      if(Math.abs(vx - vy) < gap) continue;
+      var hi = vx > vy ? x : y, lo = vx > vy ? y : x, order = Math.random() < 0.5;
+      var opts = order ? [hi.n, lo.n] : [lo.n, hi.n];
+      var f = function(v){ return String(Math.round(v)); };
+      var vh = Math.max(vx, vy), vl = Math.min(vx, vy);
+      return {
+        q: t(kind === 'drop' ? 'quizdata.dropQ' : 'quizdata.peQ'),
+        options: opts, correct: order ? 0 : 1,
+        explain: t(kind === 'drop' ? 'quizdata.dropExp' : 'quizdata.peExp', { a:hi.n, pa:f(vh), b:lo.n, pb:f(vl) }),
+        data: [hi.t, lo.t]
+      };
+    }
+    return null;
+  }
+  function renderQuizCharts(tks){
+    var body = document.querySelector('#quiz-screen .quiz-body');
+    if(!body) return;
+    var old = body.querySelector('.q-charts'); if(old) old.parentNode.removeChild(old);
+    var box = document.createElement('div'); box.className = 'q-charts';
+    body.appendChild(box);
+    var hint = document.createElement('p'); hint.className = 'q-charts-hint'; hint.textContent = t('quizdata.tapChart'); box.appendChild(hint);
+    var slots = {};
+    tks.forEach(function(tk){
+      var s = INSIGHTS_DATA.stocks.filter(function(x){ return x.t === tk; })[0]; if(!s) return;
+      var card = document.createElement('div'); card.className = 'q-chart';
+      card.innerHTML = '<div class="q-chart-head"><b></b><span></span></div><div class="q-chart-body"></div>';
+      card.querySelector('b').textContent = s.n;
+      var dr = (s.p && s.m3) ? (s.p / s.m3 - 1) * 100 : null;
+      card.querySelector('span').innerHTML = dr === null ? '' : insPill(insSigned(dr), insDropCls(dr));
+      card.addEventListener('click', function(){ openInsChart(tk); });
+      box.appendChild(card); slots[tk] = card.querySelector('.q-chart-body');
+    });
+    var lk = document.createElement('button'); lk.type = 'button'; lk.className = 'learn-hook'; lk.textContent = t('quizdata.table');
+    lk.addEventListener('click', function(){
+      var s = INSIGHTS_DATA.stocks.filter(function(x){ return x.t === tks[0]; })[0]; if(!s) return;
+      insFocusTk = s.t;
+      if(!insInList(s)) insList = (s.l && s.l[0]) || 'sp100';
+      if(insSector && insSector !== s.s) insSector = '';
+      if(insFavOnly) insFavOnly = false;
+      navigateTo('insights'); renderInsights();
+    });
+    box.appendChild(lk);
+    insLoadHistory().then(function(all){
+      tks.forEach(function(tk){
+        var el = slots[tk]; if(!el) return;
+        var s = INSIGHTS_DATA.stocks.filter(function(x){ return x.t === tk; })[0];
+        var hs = all[tk], fx = (s && GUIDE_FX[s.ccy]) || 1;
+        if(!hs || !hs.v || hs.v.length < 5){ el.innerHTML = '<p class="ins-chart-msg">' + t('insights.chart.soon') + '</p>'; return; }
+        el.innerHTML = insChartSvg(hs.v.map(function(v){ return v / fx; }), hs.s);
+      });
+    });
+  }
+
+  function favChangeRows(){
+    var favs = (state.favorites || []).filter(function(tk){ return INSIGHTS_DATA.stocks.some(function(s){ return s.t === tk && s.p > 0; }); });
+    if(!favs.length) return [];
+    var today = todayStr(), snap = state.favSnap || null, cur = {};
+    favs.forEach(function(tk){
+      var s = INSIGHTS_DATA.stocks.filter(function(x){ return x.t === tk; })[0];
+      cur[tk] = { p:s.p, r:insAppRating(s, (s.p && s.m3) ? (s.p / s.m3 - 1) * 100 : null) };
+    });
+    if(!snap){ state.favSnap = snap = { date:today, cur:cur, prev:null }; saveState(); }
+    else if(snap.date !== today){ snap = state.favSnap = { date:today, cur:Object.assign({}, snap.cur, cur), prev:snap.cur }; saveState(); }
+    var prev = snap.prev, rows = [];
+    favs.slice(0, 8).forEach(function(tk){
+      var s = INSIGHTS_DATA.stocks.filter(function(x){ return x.t === tk; })[0];
+      var pv = prev && prev[tk], chg = null, label = '';
+      if(pv && pv.p > 0){ chg = (s.p / pv.p - 1) * 100; label = t('fav.sinceVisit'); }
+      else if(typeof s.wk === 'number'){ chg = s.wk; label = t('fav.lastWeek'); }
+      if(chg === null) return;
+      var rc = pv && pv.r && cur[tk].r && pv.r !== cur[tk].r;
+      rows.push({ s:s, chg:chg, note: rc ? t('fav.rating', { from:insAppLabel(pv.r), to:insAppLabel(cur[tk].r) }) : label, changed:!!rc });
+    });
+    return rows;
+  }
+  function renderFavChanges(){
+    var chip = document.getElementById('fav-chip'); if(!chip) return;
+    var rows = favChangeRows();
+    chip.classList.toggle('hidden', !rows.length);
+    chip.classList.toggle('has-new', rows.some(function(r){ return r.changed; }));
+    chip.setAttribute('aria-label', t('fav.title')); chip.title = t('fav.title');
+    chip.onclick = function(){
+      var rs = favChangeRows();
+      openPlayModal('<h3 style="margin:0 0 8px;"></h3><div id="fav-ch-list"></div>');
+      document.querySelector('#play-modal-body h3').textContent = '\u2605 ' + t('fav.title');
+      var box = document.getElementById('fav-ch-list');
+      rs.forEach(function(r){
+        var row = document.createElement('button'); row.type = 'button'; row.className = 'fav-ch-row';
+        row.innerHTML = '<span class="fav-ch-name"></span><span class="fav-ch-note"></span>' + insPill(insSigned(r.chg), insWeekCls(r.chg));
+        row.querySelector('.fav-ch-name').textContent = r.s.n;
+        row.querySelector('.fav-ch-note').textContent = r.note;
+        row.addEventListener('click', function(){ closePlayModal(); openInsHighlights(r.s.t); });
+        box.appendChild(row);
+      });
+    };
+  }
+
+  function renderSotd(){
+    var el = document.getElementById('sotd'); if(!el) return;
+    var st = (INSIGHTS_DATA && INSIGHTS_DATA.stocks) || [];
+    var BIG = BIG_TICKERS;
+    var cand = st.filter(function(s){ return BIG.indexOf(s.t) !== -1 && s.p > 0 && s.m3 > 0; }).map(function(s){
+      var dr = (s.p / s.m3 - 1) * 100; return { s:s, r:insAppRating(s, dr) };
+    }).filter(function(o){ return o.r === 'Neutral' || o.r === 'Strong' || o.r === 'Very strong'; });
+    var day = Math.floor(Date.now() / 86400000);
+    var good = cand.filter(function(o){ return o.r !== 'Neutral'; }), neu = cand.filter(function(o){ return o.r === 'Neutral'; });
+    var pool = (day % 2 === 0 && good.length) ? good : (neu.length ? neu : good);
+    if(!pool.length){ el.classList.add('hidden'); return; }
+    pool.sort(function(x, y){ return x.s.t < y.s.t ? -1 : 1; });
+    var s = pool[Math.floor(day / 2) % pool.length].s;
+    var drop = (s.p / s.m3 - 1) * 100, app = insAppRating(s, drop);
+    el.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/></svg><span></span>';
+    el.lastChild.textContent = t('sotd.label');
+    el.onclick = function(){ openSotd(s.t); };
+    el.classList.remove('hidden');
+  }
+
   function renderLearn(){
     var list = document.getElementById('learn-list');
     if(!list) return;
     list.innerHTML = '';
+    try{ renderSotd(); }catch(e){}
+    try{ renderFavChanges(); }catch(e){}
     var cur = learnCurrentIndex();
     var doneCount = 0;
     for(var d = 0; d < SECTIONS.length; d++){ if(getProgress(d).beginnerDone) doneCount++; }
@@ -4105,6 +4314,7 @@
   function renderInsights(){
     var body = document.getElementById('ins-body');
     if(!body) return;
+    try{ renderFavChanges(); }catch(e){}
     var d = new Date(INSIGHTS_DATA.asof + 'T12:00:00');
     var dateStr = d.toLocaleDateString(state.lang === 'nl' ? 'nl-NL' : 'en-GB', { day:'numeric', month:'short', year:'numeric' });
     document.getElementById('ins-asof').textContent = t('insights.asof').replace('{date}', dateStr).replace('{n}', INSIGHTS_DATA.stocks.filter(insInList).length).replace('{m}', INSIGHTS_DATA.stocks.filter(function(s){ return insInList(s) && s.p !== null; }).length);
@@ -4191,6 +4401,14 @@
       th.classList.toggle('on', insSort.key === p[1]);
       var arrow = insSort.key === p[1] ? (insSort.dir === 'desc' ? ' ↓' : ' ↑') : '';
       th.textContent = t(p[2]) + arrow;
+      if(p[0] === 'ins-th-name'){
+        var ib = document.createElement('span');
+        ib.className = 'ins-info'; ib.setAttribute('role', 'button'); ib.setAttribute('tabindex', '0'); ib.setAttribute('aria-label', 'Info'); ib.textContent = 'i';
+        var openInfo = function(e){ e.stopPropagation(); e.preventDefault(); openPlayModal('<h3 style="margin:0 0 8px;">' + t('insights.info.title') + '</h3>' + t('insights.info.body')); };
+        ib.addEventListener('click', openInfo);
+        ib.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' ') openInfo(e); });
+        th.insertBefore(ib, th.firstChild);
+      }
     });
   }
 
@@ -4200,21 +4418,183 @@
     var nl = state.lang === 'nl', mg = (typeof s.mg === 'number') ? s.mg : null;
     if(mg === null) return nl ? 'Nog geen cijfers beschikbaar.' : 'No figures available yet.';
     var m = Math.round(mg);
-    if(mg < 0) return nl ? ('Zwak: verliesgevend, nettomarge ongeveer ' + m + '%.') : ('Weak: loss-making, net margin about ' + m + '%.');
-    if(mg < 5) return nl ? ('Matig: dunne winstmarge van ongeveer ' + m + '%.') : ('Fragile: thin profit margin of about ' + m + '%.');
-    if(mg < 15) return nl ? ('Redelijk: nettomarge ongeveer ' + m + '%.') : ('Fair: net margin about ' + m + '%.');
-    return nl ? ('Gezond: sterke nettomarge van ongeveer ' + m + '%.') : ('Healthy: strong net margin of about ' + m + '%.');
+    if(mg < 0) return nl ? ('Zwak (verliesgevend, nettomarge ongeveer ' + m + '%).') : ('Weak (loss-making, net margin about ' + m + '%).');
+    if(mg < 5) return nl ? ('Matig (nettomarge slechts ongeveer ' + m + '%).') : ('Fragile (net margin only about ' + m + '%).');
+    if(mg < 15) return nl ? ('Redelijk (nettomarge ongeveer ' + m + '%).') : ('Fair (net margin about ' + m + '%).');
+    return nl ? ('Gezond (nettomarge ongeveer ' + m + '%).') : ('Healthy (net margin about ' + m + '%).');
   }
   function insPriceText(s, drop){
     var nl = state.lang === 'nl';
     if(drop === null) return nl ? 'Nog geen koersgegevens beschikbaar.' : 'No price data available yet.';
     var d = Math.abs(Math.round(drop)), pe = (typeof s.pe === 'number' && s.pe > 0) ? Math.round(s.pe) : null;
-    var peTxt = pe === null ? '' : (nl ? (' Koers-winstverhouding ' + pe + '.') : (' Price/earnings ' + pe + '.'));
-    if(drop <= -30) return (nl ? ('Aantrekkelijk: ' + d + '% onder het 3-jaarshoogtepunt.') : ('Attractive: ' + d + '% below its 3-year high.')) + peTxt;
-    if(drop <= -10) return (nl ? ('Redelijk: ' + d + '% onder het 3-jaarshoogtepunt.') : ('Fair: ' + d + '% below its 3-year high.')) + peTxt;
-    return (nl ? ('Duur: slechts ' + d + '% onder het 3-jaarshoogtepunt, weinig ruimte voor herstel.') : ('Pricey: only ' + d + '% below its 3-year high, little room to recover.')) + peTxt;
+    var peTxt = pe === null ? '' : (nl ? (', K/W ' + pe) : (', P/E ' + pe));
+    if(drop <= -30) return (nl ? ('Laag (' + d + '% onder het 3-jaarshoogtepunt') : ('Low (' + d + '% below its 3-year high')) + peTxt + ').';
+    if(drop <= -10) return (nl ? ('Gemiddeld (' + d + '% onder het 3-jaarshoogtepunt') : ('Medium (' + d + '% below its 3-year high')) + peTxt + ').';
+    return (nl ? ('Hoog (slechts ' + d + '% onder het 3-jaarshoogtepunt') : ('High (only ' + d + '% below its 3-year high')) + peTxt + ').';
   }
-  function openInsHighlights(tk){
+  var CO_DESC = { en:{
+    'AAPL':'Makes the iPhone, Mac and other devices, plus services like the App Store.',
+    'MSFT':'Software and cloud company behind Windows, Office and Azure.',
+    'GOOGL':'Owns Google Search, YouTube and Android; earns mostly from advertising.',
+    'AMZN':'Online store and the cloud platform Amazon Web Services.',
+    'NVDA':'Designs the chips that power AI and graphics.',
+    'META':'Owns Facebook, Instagram and WhatsApp; earns mostly from advertising.',
+    'TSLA':'Builds electric cars and energy storage.',
+    'BRK.B':'Holding company of Warren Buffett: insurance plus many businesses and stakes.',
+    'JPM':'The largest US bank, serving consumers, companies and investors.',
+    'V':'Runs a global card payment network.',
+    'MA':'Runs a global card payment network.',
+    'JNJ':'Health care group: medicines and medical devices.',
+    'PG':'Makes household brands like Pampers, Gillette and Ariel.',
+    'KO':'Makes and sells Coca-Cola and other soft drinks.',
+    'PEP':'Drinks and snacks: Pepsi, Lay\u2019s, Doritos and more.',
+    'WMT':'The world\u2019s largest retailer, with supermarkets and online sales.',
+    'COST':'Warehouse stores where members buy in bulk at low prices.',
+    'HD':'Largest US chain for home improvement and DIY.',
+    'DIS':'Film, streaming and theme parks: Disney, Pixar, Marvel.',
+    'NFLX':'Streaming service for series and films.',
+    'NKE':'Sells sportswear and sneakers worldwide.',
+    'MCD':'Fast-food chain, mostly run by franchisees.',
+    'SBUX':'Coffee shop chain with thousands of stores worldwide.',
+    'XOM':'Oil and gas company, one of the largest in the world.',
+    'CVX':'Oil and gas company active worldwide.',
+    'PFE':'Pharma company making medicines and vaccines.',
+    'MRK':'Pharma company making medicines and vaccines.',
+    'ABBV':'Pharma company known for Humira and other specialty drugs.',
+    'UNH':'Largest US health insurer, plus health care services.',
+    'LLY':'Pharma company known for diabetes and weight-loss drugs.',
+    'ORCL':'Database and business software, plus cloud services.',
+    'ADBE':'Software for creative work: Photoshop, Acrobat and more.',
+    'CRM':'Cloud software for managing customers and sales.',
+    'INTC':'Makes computer processors and chips.',
+    'AMD':'Makes processors and graphics chips for PCs and data centers.',
+    'CSCO':'Network equipment and security for the internet.',
+    'IBM':'IT services, hybrid cloud and enterprise software.',
+    'BAC':'Major US bank for consumers and companies.',
+    'WFC':'Major US bank, strong in home loans and consumer banking.',
+    'GS':'Investment bank: trading, deals and wealth management.',
+    'T':'Telecom company: mobile, internet and fiber in the US.',
+    'VZ':'Telecom company: mobile and internet in the US.',
+    'BA':'Builds airplanes, defense and space systems.',
+    'CAT':'Builds construction and mining machines.',
+    'GE':'Makes jet engines and aerospace equipment.',
+    'MMM':'Industrial group: tapes, adhesives, Post-it and safety products.',
+    'HON':'Industrial technology: aerospace, buildings and automation.',
+    'UPS':'Global package delivery and logistics.',
+    'AMGN':'Biotech company making medicines for serious diseases.',
+    'TMO':'Supplies equipment and materials for labs and research.',
+    'ABT':'Medical devices, diagnostics and nutrition products.',
+    'LOW':'US chain for home improvement and DIY.',
+    'TXN':'Makes analog chips used in cars, factories and devices.',
+    'QCOM':'Designs chips and modems for smartphones.',
+    'AVGO':'Makes chips and software for networks and data centers.',
+    'PYPL':'Online payments: PayPal and Venmo.',
+    'UBER':'Ride-hailing and food delivery app.',
+    'ABNB':'Platform for renting out homes and stays.',
+  }, nl:{
+    'AAPL':'Maakt de iPhone, Mac en andere apparaten, plus diensten zoals de App Store.',
+    'MSFT':'Software- en cloudbedrijf achter Windows, Office en Azure.',
+    'GOOGL':'Eigenaar van Google Search, YouTube en Android; verdient vooral aan advertenties.',
+    'AMZN':'Webwinkel en cloudplatform Amazon Web Services.',
+    'NVDA':'Ontwerpt de chips voor AI en beeld.',
+    'META':'Eigenaar van Facebook, Instagram en WhatsApp; verdient vooral aan advertenties.',
+    'TSLA':'Bouwt elektrische auto\u2019s en energieopslag.',
+    'BRK.B':'Holding van Warren Buffett: verzekeringen plus veel bedrijven en aandelenbelangen.',
+    'JPM':'De grootste Amerikaanse bank voor consumenten, bedrijven en beleggers.',
+    'V':'Beheert een wereldwijd netwerk voor kaartbetalingen.',
+    'MA':'Beheert een wereldwijd netwerk voor kaartbetalingen.',
+    'JNJ':'Zorgconcern: medicijnen en medische hulpmiddelen.',
+    'PG':'Maakt huismerken zoals Pampers, Gillette en Ariel.',
+    'KO':'Maakt en verkoopt Coca-Cola en andere frisdranken.',
+    'PEP':'Dranken en snacks: Pepsi, Lay\u2019s, Doritos en meer.',
+    'WMT':'De grootste retailer ter wereld, met supermarkten en online verkoop.',
+    'COST':'Warenhuizen waar leden in bulk kopen voor lage prijzen.',
+    'HD':'Grootste Amerikaanse keten voor klussen en bouwmaterialen.',
+    'DIS':'Film, streaming en pretparken: Disney, Pixar, Marvel.',
+    'NFLX':'Streamingdienst voor series en films.',
+    'NKE':'Verkoopt wereldwijd sportkleding en sneakers.',
+    'MCD':'Fastfoodketen, grotendeels gerund door franchisenemers.',
+    'SBUX':'Koffieketen met duizenden winkels wereldwijd.',
+    'XOM':'Olie- en gasbedrijf, een van de grootste ter wereld.',
+    'CVX':'Olie- en gasbedrijf, wereldwijd actief.',
+    'PFE':'Farmaceut die medicijnen en vaccins maakt.',
+    'MRK':'Farmaceut die medicijnen en vaccins maakt.',
+    'ABBV':'Farmaceut, bekend van Humira en andere gespecialiseerde medicijnen.',
+    'UNH':'Grootste Amerikaanse zorgverzekeraar, plus zorgdiensten.',
+    'LLY':'Farmaceut, bekend van diabetes- en afslankmedicijnen.',
+    'ORCL':'Database- en bedrijfssoftware, plus clouddiensten.',
+    'ADBE':'Software voor creatief werk: Photoshop, Acrobat en meer.',
+    'CRM':'Cloudsoftware voor klant- en salesbeheer.',
+    'INTC':'Maakt processors en chips voor computers.',
+    'AMD':'Maakt processors en grafische chips voor pc\u2019s en datacenters.',
+    'CSCO':'Netwerkapparatuur en beveiliging voor het internet.',
+    'IBM':'IT-diensten, hybride cloud en bedrijfssoftware.',
+    'BAC':'Grote Amerikaanse bank voor consumenten en bedrijven.',
+    'WFC':'Grote Amerikaanse bank, sterk in hypotheken en retailbankieren.',
+    'GS':'Investeringsbank: handel, overnames en vermogensbeheer.',
+    'T':'Telecombedrijf: mobiel, internet en glasvezel in de VS.',
+    'VZ':'Telecombedrijf: mobiel en internet in de VS.',
+    'BA':'Bouwt vliegtuigen, defensie- en ruimtevaartsystemen.',
+    'CAT':'Bouwt machines voor bouw en mijnbouw.',
+    'GE':'Maakt vliegtuigmotoren en luchtvaartapparatuur.',
+    'MMM':'Industrieel concern: tape, lijm, Post-it en veiligheidsproducten.',
+    'HON':'Industri\u00eble technologie: luchtvaart, gebouwen en automatisering.',
+    'UPS':'Wereldwijde pakketbezorging en logistiek.',
+    'AMGN':'Biotechbedrijf dat medicijnen maakt voor ernstige ziektes.',
+    'TMO':'Levert apparatuur en materialen voor labs en onderzoek.',
+    'ABT':'Medische hulpmiddelen, diagnostiek en voedingsproducten.',
+    'LOW':'Amerikaanse keten voor klussen en bouwmaterialen.',
+    'TXN':'Maakt analoge chips voor auto\u2019s, fabrieken en apparaten.',
+    'QCOM':'Ontwerpt chips en modems voor smartphones.',
+    'AVGO':'Maakt chips en software voor netwerken en datacenters.',
+    'PYPL':'Online betalen: PayPal en Venmo.',
+    'UBER':'App voor taxiritten en maaltijdbezorging.',
+    'ABNB':'Platform voor het verhuren van huizen en verblijven.',
+  } };
+  function openSotd(tk){
+    var s = INSIGHTS_DATA.stocks.filter(function(x){ return x.t === tk; })[0]; if(!s) return;
+    closeInsChart();
+    var nl = state.lang === 'nl', fx = GUIDE_FX[s.ccy] || null;
+    var drop = (s.m3 && s.p) ? (s.p / s.m3 - 1) * 100 : null, app = insAppRating(s, drop), mg = (typeof s.mg === 'number') ? s.mg : null;
+    var hv = mg === null ? null : (mg < 0 ? [nl ? 'Zwak' : 'Weak', 'bad'] : (mg < 5 ? [nl ? 'Matig' : 'Fragile', 'warn'] : (mg < 15 ? [nl ? 'Redelijk' : 'Fair', 'warn'] : [nl ? 'Gezond' : 'Healthy', 'good'])));
+    var pv = drop === null ? null : (drop <= -30 ? [nl ? 'Laag' : 'Low', 'good'] : (drop <= -10 ? [nl ? 'Gemiddeld' : 'Medium', 'warn'] : [nl ? 'Hoog' : 'High', 'bad']));
+    var ol = nl ? s.cn : s.c;
+    var ov = document.createElement('div'); ov.className = 'ins-chart-overlay';
+    ov.innerHTML = '<div class="ins-chart-card sotd-card"><button class="ins-chart-close" aria-label="close">\u00d7</button>' +
+      '<div class="sotd-kicker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/></svg><span></span></div>' +
+      '<div class="ins-chart-name"></div><div class="ins-chart-sub"></div><p class="sotd-about"></p>' +
+      '<div class="sotd-spark"></div><div class="sotd-cap"></div><div class="sotd-rows"></div></div>';
+    ov.addEventListener('click', function(e){ if(e.target === ov || (e.target.classList && e.target.classList.contains('ins-chart-close'))) closeInsChart(); });
+    document.body.appendChild(ov); insChartEl = ov;
+    ov.querySelector('.sotd-kicker span').textContent = t('sotd.label');
+    ov.querySelector('.ins-chart-name').textContent = s.n;
+    ov.querySelector('.ins-chart-sub').textContent = s.t + ' \u00b7 ' + insSectorLabel(s.s);
+    var about = (CO_DESC[nl ? 'nl' : 'en'] || {})[s.t], ap = ov.querySelector('.sotd-about');
+    if(about) ap.textContent = about; else ap.parentNode.removeChild(ap);
+    ov.querySelector('.sotd-cap').innerHTML = (s.p && fx ? '<b>' + insFmtEur(s.p / fx) + '</b>' : '') + (drop === null ? '' : ' ' + insPill(insSigned(drop), insDropCls(drop)) + ' <span>' + t('sotd.vs3') + '</span>');
+    var rows = ov.querySelector('.sotd-rows');
+    var row = function(label, pill){ return pill ? '<div><span>' + label + '</span>' + pill + '</div>' : ''; };
+    rows.innerHTML = row(t('sotd.score'), app ? insPill(insAppLabel(app), insAppCls(app)) : '') + row(t('sotd.status'), hv ? insPill(hv[0], hv[1]) : '') + row(t('sotd.price'), pv ? insPill(pv[0], pv[1]) : '') + row(t('sotd.outlook'), ol ? '<em class="sotd-ol"></em>' : '');
+    var olEl = ov.querySelector('.sotd-ol'); if(olEl) olEl.textContent = ol;
+    var sp = ov.querySelector('.sotd-spark');
+    insLoadHistory().then(function(all){
+      if(insChartEl !== ov) return;
+      var hs = all[tk];
+      if(!hs || !hs.v || hs.v.length < 5){ sp.parentNode.removeChild(sp); return; }
+      var vals = hs.v, mn = Math.min.apply(null, vals), mx = Math.max.apply(null, vals), W = 300, H = 64, pad = 4;
+      if(mx === mn){ mx += 1; mn -= 1; }
+      var pts = vals.map(function(v, i){ return (pad + (W - 2 * pad) * i / (vals.length - 1)).toFixed(1) + ',' + (pad + (H - 2 * pad) * (1 - (v - mn) / (mx - mn))).toFixed(1); });
+      var last = pts[pts.length - 1].split(',');
+      sp.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" role="img"><defs><linearGradient id="sotdg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b72f0" stop-opacity=".35"/><stop offset="1" stop-color="#6b72f0" stop-opacity="0"/></linearGradient></defs><path d="M' + pts.join(' L') + ' L' + (W - pad) + ',' + H + ' L' + pad + ',' + H + ' Z" fill="url(#sotdg)"/><path d="M' + pts.join(' L') + '" fill="none" stroke="#6b72f0" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg><i class="sotd-dot" style="left:' + (parseFloat(last[0]) / W * 100) + '%;top:' + (parseFloat(last[1]) / H * 100) + '%"></i>';
+      sp.title = t('sotd.chart3'); sp.style.cursor = 'pointer';
+      sp.addEventListener('click', function(){ openInsChart(tk); });
+    });
+    var lhk = document.createElement('button'); lhk.type = 'button'; lhk.className = 'learn-hook';
+    lhk.textContent = t('hook.numbers', { section:sectionTitle(2) });
+    lhk.addEventListener('click', function(){ closeInsChart(); goLearnSection(2); });
+    ov.querySelector('.ins-chart-card').appendChild(lhk);
+  }
+  function openInsHighlights(tk, opts){
     var s = INSIGHTS_DATA.stocks.filter(function(x){ return x.t === tk; })[0];
     if(!s) return;
     closeInsChart();
@@ -4224,12 +4604,14 @@
     var ov = document.createElement('div');
     ov.className = 'ins-chart-overlay';
     ov.innerHTML = '<div class="ins-chart-card ins-hl-card"><button class="ins-chart-close" aria-label="close">\u00d7</button>' +
-      '<div class="ins-chart-name"></div><div class="ins-chart-sub"></div><div class="ins-hl-grid"></div><p class="ins-hl-txt"></p><p class="ins-hl-txt"></p></div>';
+      '<div class="ins-chart-name"></div><div class="ins-chart-sub"></div><div class="ins-hl-grid"></div><p class="ins-hl-txt"></p><p class="ins-hl-txt"></p><p class="ins-hl-txt"></p></div>';
     ov.addEventListener('click', function(e){ if(e.target === ov || (e.target.classList && e.target.classList.contains('ins-chart-close'))) closeInsChart(); });
     document.body.appendChild(ov);
     insChartEl = ov;
     ov.querySelector('.ins-chart-name').textContent = s.n;
     ov.querySelector('.ins-chart-sub').textContent = s.t + ' \u00b7 ' + insSectorLabel(s.s);
+    var about = (CO_DESC[state.lang === 'nl' ? 'nl' : 'en'] || {})[s.t];
+    if(about){ var ab = document.createElement('p'); ab.className = 'ins-hl-about'; ab.textContent = about; ov.querySelector('.ins-chart-sub').insertAdjacentElement('afterend', ab); }
     var grid = ov.querySelector('.ins-hl-grid');
     var cell = function(label, val){ return '<div><span class="ins-hl-k">' + label + '</span><span class="ins-hl-v">' + val + '</span></div>'; };
     grid.innerHTML = cell(t('insights.pop.app'), app ? insPill(insAppLabel(app), insAppCls(app)) : insNa()) +
@@ -4238,13 +4620,14 @@
     var ps = ov.querySelectorAll('.ins-hl-txt');
     ps[0].innerHTML = '<b>' + t('insights.pop.health') + ':</b> ' + insHealthText(s);
     ps[1].innerHTML = '<b>' + t('insights.pop.value') + ':</b> ' + insPriceText(s, drop);
+    var olTxt = (state.lang === 'nl' ? s.cn : s.c);
+    if(olTxt){ ps[2].innerHTML = '<b>' + t('insights.th.outlook') + ':</b> '; ps[2].appendChild(document.createTextNode(olTxt + '.')); } else { ps[2].parentNode.removeChild(ps[2]); }
     var lhk = document.createElement('button');
     lhk.type = 'button'; lhk.className = 'learn-hook';
     lhk.textContent = t('hook.numbers', { section:sectionTitle(2) });
     lhk.addEventListener('click', function(){ closeInsChart(); goLearnSection(2); });
     ov.querySelector('.ins-chart-card').appendChild(lhk);
-    var pd = document.createElement('p'); pd.className = 'mini-disc'; pd.textContent = t('disc.pop');
-    ov.querySelector('.ins-chart-card').appendChild(pd);
+    if(!(opts && opts.sotd)){ var pd = document.createElement('p'); pd.className = 'mini-disc'; pd.textContent = t('disc.pop'); ov.querySelector('.ins-chart-card').appendChild(pd); }
   }
   var insFocusTk = null;
   function applyInsFocus(){
@@ -4339,6 +4722,7 @@
         var i = state.favorites.indexOf(tk);
         if(i === -1) state.favorites.push(tk); else state.favorites.splice(i, 1);
         saveState();
+        if(i === -1) awardBadge('first-fav', 350);
         renderInsights();
         return;
       }
@@ -4365,6 +4749,8 @@
         renderInsights();
         try{ renderBiggest(); }catch(e){}
         try{ renderGuide(); }catch(e){}
+        try{ renderSotd(); }catch(e){}
+        try{ renderFavChanges(); }catch(e){}
       })
       .catch(function(){});
   })();
@@ -4618,6 +5004,8 @@
   }
 
   function renderProgress(){
+    try{ updatePlayMedalHint(); }catch(e){}
+    try{ renderBadgeChips(); }catch(e){}
     var uab = document.getElementById('progress-unlockall-btn');
     if(uab){
       uab.innerHTML = '<span class="fb-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span><span></span>';
@@ -4935,6 +5323,10 @@
     var section = SECTIONS[unitIndex];
     var sourceSection = (state.lang === 'nl' && SECTIONS_NL[unitIndex]) ? SECTIONS_NL[unitIndex] : section;
     var questionSet = level === 'intermediate' ? sourceSection.intermediate : (level === 'advanced' ? sourceSection.advanced : sourceSection.questions);
+    if(level !== 'beginner' && guideUnlocked()){
+      var dq = null; try{ dq = buildDataQuestion(); }catch(e){}
+      if(dq) questionSet = questionSet.concat([dq]);
+    }
     session = {
       unitIndex: unitIndex,
       level: level,
@@ -5001,6 +5393,7 @@
     els.questionText.textContent = q.q;
     els.optionsContainer.innerHTML = '';
     els.feedbackBox.className = 'feedback';
+    var oldQc = document.querySelector('#quiz-screen .q-charts'); if(oldQc) oldQc.parentNode.removeChild(oldQc);
     window.scrollTo(0, 0);
     els.continueBtn.textContent = t('quiz.check');
     els.continueBtn.disabled = true;
@@ -5054,6 +5447,7 @@
     els.feedbackBox.classList.add('show', isCorrect ? 'correct' : 'incorrect');
     els.feedbackHead.textContent = isCorrect ? t('quiz.correct') : t('quiz.notQuite');
     els.feedbackText.textContent = q.explain;
+    if(q.data){ try{ renderQuizCharts(q.data); }catch(e){} }
 
     els.continueBtn.textContent = (session.qIndex < session.questionSet.length - 1) ? t('quiz.continue') : t('quiz.seeResults');
     els.continueBtn.classList.add('go');
@@ -5127,6 +5521,11 @@
     els.sumCorrect.textContent = correctCount + '/' + total;
     els.sumXp.textContent = '+' + earnedScore;
     els.sumStreak.textContent = state.streak + 'd';
+    try{
+      if(levelAllDone(session.level)) awardBadge('lvl-' + session.level, 900);
+      if(state.streak >= 7) awardBadge('streak7', 900);
+    }catch(e){}
+    lastShare = { title:sectionTitle(session.unitIndex), level:session.level, correct:correctCount, total:total, xp:earnedScore, streak:state.streak, answers:session.answers.slice() };
 
     var isGettingStarted = session.unitIndex === 5 && session.level === 'beginner';
     if(justGuide){
@@ -5165,6 +5564,122 @@
 
     navigateTo('summary');
   }
+
+  // ---- Badges ----
+  var BADGES = [
+    { id:'lvl-beginner', en:['Beginner complete','You finished all Beginner quizzes.'], nl:['Beginner voltooid','Je hebt alle Beginner-quizzen afgerond.'] },
+    { id:'lvl-intermediate', en:['Intermediate complete','You finished all Intermediate quizzes.'], nl:['Intermediate voltooid','Je hebt alle Intermediate-quizzen afgerond.'] },
+    { id:'lvl-advanced', en:['Advanced complete','You finished all Advanced quizzes.'], nl:['Advanced voltooid','Je hebt alle Advanced-quizzen afgerond.'] },
+    { id:'first-fav', en:['First favorite','You saved your first stock with the star.'], nl:['Eerste favoriet','Je hebt je eerste aandeel met de ster bewaard.'] },
+    { id:'play-tweak', en:['Play explorer','You changed both the dates and the strategy in Play.'], nl:['Play-ontdekker','Je hebt in Play zowel de datums als de strategie aangepast.'] },
+    { id:'streak7', en:['7 days in a row','You learned 7 days in a row.'], nl:['7 dagen op rij','Je hebt 7 dagen op rij geleerd.'] }
+  ];
+  var badgeQueue = [], badgeShowing = false;
+  function badgeDef(id){ return BADGES.filter(function(b){ return b.id === id; })[0]; }
+  function badgeText(b){ return b[state.lang === 'nl' ? 'nl' : 'en']; }
+  function medalSvg(on){
+    var c1 = on ? '#8B5CF6' : '#3a3f55', c2 = on ? '#34C28F' : '#4b5068';
+    return '<svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="' + c1 + '" stroke-width="3"/><circle cx="32" cy="32" r="23" fill="' + c1 + '" fill-opacity="' + (on ? '.18' : '.25') + '"/><rect x="19" y="33" width="6" height="12" rx="1.5" fill="' + c2 + '"/><rect x="29" y="26" width="6" height="19" rx="1.5" fill="' + c2 + '"/><rect x="39" y="18" width="6" height="27" rx="1.5" fill="' + (on ? '#A78BFA' : c2) + '"/></svg>';
+  }
+  function awardBadge(id, delay){
+    if(!badgeDef(id)) return;
+    if(!state.badges) state.badges = {};
+    if(state.badges[id]) return;
+    state.badges[id] = todayStr(); saveState();
+    try{ track('badge-' + id); }catch(e){}
+    badgeQueue.push(id);
+    setTimeout(showNextBadge, delay || 400);
+  }
+  function showNextBadge(){
+    if(badgeShowing || !badgeQueue.length) return;
+    var id = badgeQueue.shift(), b = badgeDef(id); if(!b) return;
+    badgeShowing = true;
+    var tx = badgeText(b);
+    var ov = document.createElement('div'); ov.className = 'ins-chart-overlay badge-pop';
+    ov.innerHTML = '<div class="ins-chart-card badge-card" role="dialog" aria-modal="true"><div class="badge-medal"></div><div class="badge-kicker"></div><div class="badge-title"></div><p class="badge-desc"></p><button type="button" class="primary go badge-ok"></button></div>';
+    ov.querySelector('.badge-medal').innerHTML = medalSvg(true);
+    ov.querySelector('.badge-kicker').textContent = t('badge.unlocked');
+    ov.querySelector('.badge-title').textContent = tx[0];
+    ov.querySelector('.badge-desc').textContent = tx[1];
+    var ok = ov.querySelector('.badge-ok'); ok.textContent = t('badge.close');
+    var close = function(){ if(ov.parentNode) ov.parentNode.removeChild(ov); badgeShowing = false; setTimeout(showNextBadge, 250); };
+    ok.addEventListener('click', close);
+    ov.addEventListener('click', function(e){ if(e.target === ov) close(); });
+    document.body.appendChild(ov);
+  }
+  function levelAllDone(level){
+    for(var i = 0; i < SECTIONS.length; i++){ if(!getProgress(i)[level + 'Done']) return false; }
+    return true;
+  }
+  function medalMini(){
+    return '<svg viewBox="0 0 64 64" width="14" height="14" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="6"/><rect x="18" y="34" width="8" height="12" rx="2" fill="#34C28F"/><rect x="28" y="26" width="8" height="20" rx="2" fill="#34C28F"/><rect x="38" y="18" width="8" height="28" rx="2" fill="currentColor"/></svg>';
+  }
+  function renderBadgeChips(){
+    var wrap = document.getElementById('pc-badges-wrap'), box = document.getElementById('pc-badges-chips'); if(!box) return;
+    box.innerHTML = ''; var got = 0;
+    BADGES.forEach(function(b){
+      if(!(state.badges && state.badges[b.id])) return;
+      got++;
+      var c = document.createElement('span'); c.className = 'pchip on pchip-sm';
+      c.innerHTML = medalMini() + '<span></span>';
+      c.querySelector('span').textContent = badgeText(b)[0];
+      box.appendChild(c);
+    });
+    if(got < BADGES.length){
+      var ph = document.createElement('span'); ph.className = 'pchip pchip-sm pchip-ph';
+      ph.innerHTML = medalMini() + '<span></span>';
+      ph.querySelector('span').textContent = got ? t('badge.more', { n:BADGES.length - got }) : t('badge.first');
+      box.appendChild(ph);
+    }
+    if(wrap) wrap.classList.remove('hidden');
+  }
+
+  var lastShare = null;
+  function drawShareCard(d){
+    var W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H;
+    var x = c.getContext('2d');
+    var sans = "'IBM Plex Sans', Helvetica, Arial, sans-serif", serif = "'IBM Plex Serif', Georgia, 'Times New Roman', serif";
+    var g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#221E4A'); g.addColorStop(0.45, '#0B0D17'); g.addColorStop(1, '#0B0D17');
+    x.fillStyle = g; x.fillRect(0, 0, W, H);
+    function rr(px, py, w, h, r, fill){ x.beginPath(); x.moveTo(px + r, py); x.arcTo(px + w, py, px + w, py + h, r); x.arcTo(px + w, py + h, px, py + h, r); x.arcTo(px, py + h, px, py, r); x.arcTo(px, py, px + w, py, r); x.closePath(); x.fillStyle = fill; x.fill(); }
+    // logo bars
+    rr(486, 120, 30, 60, 6, '#34C28F'); rr(525, 92, 30, 88, 6, '#34C28F'); rr(564, 60, 30, 120, 6, '#A78BFA');
+    x.textAlign = 'center'; x.fillStyle = '#FFFFFF'; x.font = 'bold 96px ' + serif; x.fillText('StockFound', W / 2, 290);
+    x.fillStyle = '#9AA0B5'; x.font = '40px ' + sans; x.fillText(t('share.tag'), W / 2, 350);
+    x.fillStyle = '#C4B5FD'; x.font = '600 46px ' + sans; x.fillText((d.title + ' \u00B7 ' + d.level).toLowerCase(), W / 2, 500);
+    x.fillStyle = '#34C28F'; x.font = 'bold 230px ' + sans; x.fillText(d.correct + '/' + d.total, W / 2, 720);
+    x.fillStyle = '#9AA0B5'; x.font = '48px ' + sans; x.fillText(t('share.correct'), W / 2, 790);
+    // answer bars
+    var n = d.answers.length || 1, bw = 54, gap = 18, total = n * bw + (n - 1) * gap, sx = (W - total) / 2, base = 960;
+    d.answers.forEach(function(ok, i){ var bh = ok ? 120 : 70; rr(sx + i * (bw + gap), base - bh, bw, bh, 10, ok ? '#8B5CF6' : '#5B5F78'); });
+    // metrics
+    x.fillStyle = '#FFFFFF'; x.font = 'bold 70px ' + sans; x.fillText('+' + d.xp, W / 2 - 220, 1100); x.fillText(d.streak + 'd', W / 2 + 220, 1100);
+    x.fillStyle = '#9AA0B5'; x.font = '36px ' + sans; x.fillText(t('share.score'), W / 2 - 220, 1150); x.fillText(t('share.streak'), W / 2 + 220, 1150);
+    x.fillStyle = '#FFFFFF'; x.font = '600 56px ' + sans; x.fillText('stockfound.app', W / 2, 1272);
+    return c;
+  }
+  function shareResult(){
+    if(!lastShare) return;
+    var go = function(){
+      var c = drawShareCard(lastShare);
+      var text = t('share.text', { c: lastShare.correct + '/' + lastShare.total });
+      c.toBlob(function(blob){
+        if(!blob) return;
+        var file = null;
+        try{ file = new File([blob], 'stockfound-result.png', { type:'image/png' }); }catch(e){}
+        try{ track('share-click'); }catch(e){}
+        if(file && navigator.canShare && navigator.canShare({ files:[file] }) && navigator.share){
+          navigator.share({ files:[file], text:text }).catch(function(){});
+        } else {
+          var url = URL.createObjectURL(blob), l = document.createElement('a');
+          l.href = url; l.download = 'stockfound-result.png'; document.body.appendChild(l); l.click(); document.body.removeChild(l);
+          setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+        }
+      }, 'image/png');
+    };
+    if(document.fonts && document.fonts.ready) document.fonts.ready.then(go); else go();
+  }
+  (function(){ var sb = document.getElementById('share-btn'); if(sb) sb.addEventListener('click', shareResult); })();
 
   function pickFriendlyVoice(){
     if(!('speechSynthesis' in window)) return null;

@@ -2214,6 +2214,67 @@ button#ins-legend-toggle{margin-top:26px !important;}
 #progress-screen #progress-unlockall-btn{margin-top:22px !important;}
 #progress-screen button.feedback-ic-btn{margin-top:12px !important;}
 #progress-screen .lang-toggle{margin:22px 0 0;}
+/* info icon in the table corner */
+.ins-table .ins-corner{position:sticky;}
+.ins-info{display:inline-block;vertical-align:middle;margin-right:7px;width:20px;height:20px;border-radius:50%;border:1.5px solid #C4B5FD;color:#C4B5FD;font:700 12px/17px 'IBM Plex Serif',Georgia,serif;font-style:italic;text-align:center;cursor:pointer;text-decoration:none !important;}
+.ins-info-list{margin:0;font-size:var(--fs-small);line-height:1.45;}
+.ins-info-list dt{font-weight:600;color:var(--ink);margin-top:8px;}
+.ins-info-list dd{margin:2px 0 0;color:var(--ink-soft);}
+/* real-data quiz charts */
+.q-charts{margin-top:14px;display:flex;flex-direction:column;gap:10px;}
+.q-charts-hint{margin:0;font-size:var(--fs-small);color:var(--ink-soft);}
+.q-chart{border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-raised);padding:8px 10px 4px;cursor:pointer;}
+.q-chart-head{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:var(--fs-small);}
+.q-chart-body{position:relative;}
+.q-chart-body svg{width:100%;height:auto;display:block;}
+.q-chart-body .ins-chart-tip{display:none !important;}
+/* stock of the day chip + favorites chip */
+#learn-screen .home-header{position:relative;}
+.sotd{position:absolute;top:2px;right:0;display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border:1px solid #C4B5FD;border-radius:999px;background:transparent;color:#C4B5FD;font-family:'IBM Plex Sans',sans-serif;font-size:11px;line-height:1.2;cursor:pointer;}
+.sotd.hidden{display:none !important;}
+.sotd svg{width:12px;height:12px;flex:none;}
+.ins-top-row{display:flex;gap:8px;align-items:stretch;margin:0 0 var(--sp-1);}
+.ins-top-row .ins-tools-toggle{margin:0;flex:1;min-width:0;width:auto;padding:0 10px;}
+.ins-top-row .ins-asof-inline{white-space:nowrap;font-size:11px;margin-left:auto;margin-right:6px;}
+.fav-chip{box-sizing:border-box;flex:none;width:var(--tap);min-height:var(--tap);border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-raised);color:#C4B5FD;font-size:18px;cursor:pointer;position:relative;}
+.fav-chip.hidden{display:none !important;}
+.fav-chip.has-new::after{content:'';position:absolute;top:7px;right:7px;width:7px;height:7px;border-radius:50%;background:var(--good);}
+.fav-ch-row{display:flex;align-items:center;gap:8px;width:100%;padding:9px 0;border:0;border-top:1px solid var(--line);background:none;color:var(--ink);font-family:'IBM Plex Sans',sans-serif;font-size:var(--fs-small);text-align:left;cursor:pointer;}
+.fav-ch-name{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;}
+.fav-ch-note{color:var(--ink-soft);font-size:11px;}
+.ins-hl-about{margin:8px 0 10px;font-size:var(--fs-small);line-height:1.4;color:var(--ink);}
+.badge-card{text-align:center;max-width:300px;padding:26px 22px 20px;}
+.badge-medal{display:flex;justify-content:center;margin-bottom:8px;animation:badgepop .5s ease-out;}
+.badge-kicker{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#C4B5FD;}
+.badge-title{font-family:'IBM Plex Serif',Georgia,serif;font-size:22px;margin:4px 0 6px;color:var(--ink);}
+.badge-desc{margin:0 0 16px;font-size:var(--fs-small);color:var(--ink-soft);}
+@keyframes badgepop{0%{transform:scale(.4);opacity:0}70%{transform:scale(1.12)}100%{transform:scale(1);opacity:1}}
+@media (prefers-reduced-motion:reduce){.badge-medal{animation:none}}
+#pc-badges-wrap.hidden{display:none !important;}
+.pcard-head-sm{font-size:var(--fs-small);margin-bottom:6px;}
+.pchip.pchip-sm{padding:3px 9px;font-size:12px;gap:5px;}
+.pchip-ph{border-style:dashed;opacity:.7;}
+.play-medal-hint{text-align:left;display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:12px;color:#C4B5FD;opacity:.85;}
+.play-medal-hint.hidden{display:none !important;}
+.sotd-card{max-width:340px;font-size:var(--fs-small);}
+.sotd-card .ins-chart-name{font-size:20px;}
+.sotd-card .ins-chart-sub{font-size:var(--fs-small);}
+.sotd-kicker{display:flex;align-items:center;gap:6px;margin-bottom:6px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#C4B5FD;}
+.sotd-kicker svg{width:14px;height:14px;}
+.sotd-about{margin:8px 0 10px;font-size:var(--fs-small);line-height:1.4;color:var(--ink-soft);}
+.sotd-spark{position:relative;height:64px;margin:4px 0 0;}
+.sotd-spark svg{width:100%;height:100%;display:block;}
+.sotd-dot{position:absolute;width:8px;height:8px;border-radius:50%;background:#6b72f0;transform:translate(-50%,-50%);}
+.sotd-cap{display:flex;align-items:center;gap:6px;margin:6px 0 12px;font-size:var(--fs-small);color:var(--ink-soft);}
+.sotd-cap b{color:var(--ink);font-weight:600;}
+.sotd-rows{display:flex;flex-direction:column;border-top:1px solid var(--line);}
+.sotd-rows > div{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:var(--fs-small);color:var(--ink-soft);}
+.sotd-ol{font-style:normal;color:var(--ink);text-align:right;max-width:62%;}
+.sotd-rows .ins-pill{font-size:var(--fs-small);max-width:60%;white-space:normal;text-align:right;}
+.ins-table th,.ins-table td{padding:5px 4px;}
+.ins-table .ins-rowh{min-width:104px;width:104px;max-width:104px;font-size:11.5px;padding-left:8px;}
+.ins-table .ins-corner{min-width:104px;width:104px;max-width:104px;}
+.ins-table td .ins-pill{padding:1px 3px;}
 /* 8. calmer text */
 p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.trade-result-desc,.whatif-compare-line{text-align:left;}
 .cross-link-note p,.trade-result-desc,.ins-asof,.big-sub,.progress-sub{font-size:var(--fs-small);}
@@ -2390,6 +2451,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       </div>
       <button class="primary go hidden" id="summary-next-btn" style="margin-bottom:8px;"></button>
       <button class="secondary-btn" id="back-home-btn" data-i18n="summary.backToPath">Back to path</button>
+      <button type="button" class="secondary-btn welcome-feedback-small feedback-ic-btn" id="share-btn"><span class="fb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4M8 8l4-4 4 4"/><path d="M5 13v6h14v-6"/></svg></span><span data-i18n="share.btn">Share result</span></button>
       <div class="install-tip hidden" id="summary-install-tip">
         <button type="button" class="secondary-btn welcome-feedback-small hidden install-btn"><img src="apple-touch-icon.png" alt="" width="28" height="28"><span data-i18n="install.tip">Tip: add StockFound to your phone</span></button>
       </div>
@@ -2402,6 +2464,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
     <div class="home-header">
       <h1 data-i18n="learn.title">Learn</h1>
       <p id="home-sub" data-i18n="home.defaultSub">5-minute quizzes, unlock new levels.</p>
+      <button type="button" id="sotd" class="sotd hidden"></button>
     </div>
     <div id="goals-note" class="goals-note hidden"></div>
     <div id="learn-progress" class="learn-progress"></div>
@@ -2478,6 +2541,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       </div>
 
       <div id="playdata-scenario" class="hidden">
+      <div id="play-medal-hint" class="play-medal-hint"><svg viewBox="0 0 64 64" width="14" height="14" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="6"/><rect x="18" y="34" width="8" height="12" rx="2" fill="#34C28F"/><rect x="28" y="26" width="8" height="20" rx="2" fill="#34C28F"/><rect x="38" y="18" width="8" height="28" rx="2" fill="currentColor"/></svg><span data-i18n="play.medalHint">Change a date + the strategy: earn a medal</span></div>
       <div class="play-box">
       <div class="play-stepper-wrap"><div class="play-stepper"><span class="play-sel-label" data-i18n="playdata.selectLabel">Select investment</span><select id="whatif-asset" class="ins-select">
               <optgroup label="ETFs" data-i18n-label="playdata.groupEtfs">
@@ -2622,6 +2686,11 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       <div class="pcard-sep"></div>
       <div class="pcard-head"><span data-i18n="progress.unlocksTitle">Unlocks</span></div>
       <div class="pchips" id="pc-unlocks"></div>
+      <div id="pc-badges-wrap">
+        <div class="pcard-sep"></div>
+        <div class="pcard-head pcard-head-sm"><span data-i18n="progress.badgesTitle">Medals</span></div>
+        <div class="pchips" id="pc-badges-chips"></div>
+      </div>
     </div>
     <button type="button" class="secondary-btn welcome-feedback-small feedback-ic-btn" id="progress-unlockall-btn"></button>
     <button type="button" class="secondary-btn welcome-feedback-small feedback-ic-btn" id="progress-feedback-btn"><span class="fb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></span><span data-i18n="welcome.feedback">Give feedback</span></button>
@@ -2699,7 +2768,10 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       <button class="subtab-btn active" id="ins-tab-table"><i class="sub-badge" data-n="2"></i><span data-i18n="guide.tabTable">All stocks table</span></button>
     </div>
         <div id="ins-table-view">
+    <div class="ins-top-row">
     <button type="button" class="ins-tools-toggle" id="ins-tools-toggle" aria-expanded="false"><span data-i18n="insights.tools">Search &amp; filter</span><span class="ins-asof-inline" id="ins-asof"></span><i class="chev" aria-hidden="true"></i></button>
+    <button type="button" id="fav-chip" class="fav-chip hidden" aria-label="Favorites: what changed" title="Favorites: what changed">&#9733;</button>
+    </div>
     <div id="ins-tools" class="ins-tools hidden">
     <div class="ins-search"><input type="search" id="ins-search" class="ins-search-input" data-i18n-placeholder="insights.search" placeholder="Search a stock…" autocomplete="off" aria-label="Search a stock"><div id="ins-search-results" class="ins-search-results hidden"></div></div>
     <div class="ins-controls">
