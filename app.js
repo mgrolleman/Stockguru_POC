@@ -1122,7 +1122,7 @@
       'quiz.notQuite': 'Not quite',
       'quiz.headStatus': '{level} \u00B7 question {n} of {total}',
       'quiz.eyebrow': '{section} \u00B7 {level} \u2014 question {n} of {total}',
-      'quiz.showSummary': 'Read/listen to summary first',
+      'quiz.showSummary': 'Read summary first',
       'quiz.hideSummary': 'Hide summary',
 
       'summary.dailyClose': 'Daily close',
@@ -1271,6 +1271,7 @@
       'feedback.thanks': 'Thanks — your feedback is saved.',
       'privacy.link': 'Privacy',
       'install.btn': 'Add on phone',
+      'install.tip': 'Tip: add StockFound to your phone',
       'install.iosTitle': 'Add on phone',
       'install.iosText': 'Tap the Share icon in Safari, then choose Add to Home Screen. You get a StockFound icon, like an app.',
       'install.andText': 'Open the Chrome menu (the three dots) and choose Add to Home screen or Install app.',
@@ -1432,7 +1433,7 @@
       'intro.play': 'Play lets you travel back in time with real market data. Pick an investment, such as an ETF, a stock, gold or crypto, and see what your money would have become over the last 3 years. Tap the line under the chart to choose when you bought and sold, compare buying once with buying monthly, and check the risk label to see how bumpy the ride was. Past results are no guarantee for the future.',
       'intro.guideTitle': 'Welcome to Guide',
       'intro.guide': 'Guide helps you find your own stock shortlist, the "Found" in StockFound. Pick an industry and follow the funnel: stocks drop out on financial health, competitor risk, future outlook and historical potential, until a shortlist remains. Tap any stock to see why it dropped out or stayed in, then tap See stock data to see the numbers behind it. In the All stocks table, tap a stock name to see its price chart.',
-      'intro.ok': 'Got it',
+      'intro.ok': 'Close',
       'disc.play': 'Education only, not financial advice.',
       'disc.guide': 'Education only, not financial advice.',
       'disc.table': 'Education only, not financial advice.',
@@ -1457,7 +1458,7 @@
       'learn.upNext': 'Up next',
       'learn.locked': 'Locked \u00B7 finish section {n} first',
       'learn.recommend': 'Recommended: complete section {n} first.',
-      'summary.nextVideo': 'Next: video of section {n}',
+      'summary.nextVideo': 'Next: video of {title}',
       'learn.watchIntro': 'Watch the video above first, then test yourself.',
       'nav.feedback': 'Feedback'
     },
@@ -1519,7 +1520,7 @@
       'quiz.notQuite': 'Niet helemaal',
       'quiz.headStatus': '{level} \u00B7 vraag {n} van {total}',
       'quiz.eyebrow': '{section} \u00B7 {level} \u2014 vraag {n} van {total}',
-      'quiz.showSummary': 'Lees/luister eerst de samenvatting',
+      'quiz.showSummary': 'Lees eerst de samenvatting',
       'quiz.hideSummary': 'Verberg samenvatting',
 
       'summary.dailyClose': 'Dagafsluiting',
@@ -1668,6 +1669,7 @@
       'feedback.thanks': 'Bedankt — je feedback is opgeslagen.',
       'privacy.link': 'Privacy',
       'install.btn': 'Zet op je telefoon',
+      'install.tip': 'Tip: zet StockFound op je telefoon',
       'install.iosTitle': 'Zet op je telefoon',
       'install.iosText': 'Tik in Safari op het Deel-icoon en kies Zet op beginscherm. Je krijgt een StockFound-icoon, net als een app.',
       'install.andText': 'Open het menu van Chrome (de drie puntjes) en kies Toevoegen aan startscherm of App installeren.',
@@ -1829,7 +1831,7 @@
       'intro.playTitle': 'Welkom bij Oefenen',
       'intro.guideTitle': 'Welkom bij Gids',
       'intro.guide': 'Gids helpt je om je eigen aandelen-shortlist te vinden, het \"Found\" in StockFound. Kies een industrie en volg de trechter: aandelen vallen af op financiële gezondheid, concurrentierisico, toekomstverwachting en historisch potentieel, tot er een shortlist overblijft. Tik op een aandeel om te zien waarom het afviel of bleef, en tik op Bekijk aandelendata voor de cijfers erachter. Tik in de tabel met alle aandelen op de naam van een aandeel om de koersgrafiek te zien.',
-      'intro.ok': 'Begrepen',
+      'intro.ok': 'Sluiten',
       'disc.play': 'Alleen educatie, geen financieel advies.',
       'disc.guide': 'Alleen educatie, geen financieel advies.',
       'disc.table': 'Alleen educatie, geen financieel advies.',
@@ -1854,7 +1856,7 @@
       'learn.upNext': 'Hierna',
       'learn.locked': 'Vergrendeld \u00B7 rond eerst onderdeel {n} af',
       'learn.recommend': 'Aanbevolen: rond eerst sectie {n} af.',
-      'summary.nextVideo': 'Volgende: video van sectie {n}',
+      'summary.nextVideo': 'Volgende: video van {title}',
       'learn.watchIntro': 'Bekijk eerst de video hierboven en test jezelf daarna.',
       'nav.feedback': 'Feedback'
     }
@@ -4799,6 +4801,27 @@
     window.scrollTo(0, 0);
   }
 
+  // every screen change and sub-tab switch starts at the top
+  (function(){
+    try{ if('scrollRestoration' in history) history.scrollRestoration = 'manual'; }catch(_){}
+    function top(){ window.scrollTo(0, 0); }
+    if(window.MutationObserver){
+      var mo = new MutationObserver(function(list){
+        for(var i = 0; i < list.length; i++){
+          var m = list[i], el = m.target;
+          if(/(^|\s)hidden(\s|$)/.test(m.oldValue || '') && !el.classList.contains('hidden')){ top(); return; }
+        }
+      });
+      Array.prototype.forEach.call(document.querySelectorAll('.screen'), function(s){
+        mo.observe(s, { attributes:true, attributeFilter:['class'], attributeOldValue:true });
+      });
+    }
+    document.addEventListener('click', function(e){
+      var b = e.target.closest && e.target.closest('.subtab-btn');
+      if(b) setTimeout(top, 0);
+    });
+  })();
+
   function syncLangButtons(){
     Array.prototype.forEach.call(document.querySelectorAll('.lang-btn[data-lang]'), function(btn){
       btn.classList.toggle('active', btn.dataset.lang === state.lang);
@@ -4964,6 +4987,7 @@
     els.questionText.textContent = q.q;
     els.optionsContainer.innerHTML = '';
     els.feedbackBox.className = 'feedback';
+    window.scrollTo(0, 0);
     els.continueBtn.textContent = t('quiz.check');
     els.continueBtn.disabled = true;
     els.continueBtn.classList.remove('go');
@@ -5109,13 +5133,20 @@
     els.learnMoreText.textContent = learnMoreSource.learnMore || '';
     els.learnMoreText.classList.add('hidden');
     els.learnMoreBtn.textContent = t('summary.learnMoreBtn');
-    els.speakBtn.textContent = t('summary.listenBtn');
 
     var nextBtn = document.getElementById('summary-next-btn');
     if(nextBtn){
       var hasNext = session.level === 'beginner' && session.unitIndex + 1 < SECTIONS.length;
       nextBtn.classList.toggle('hidden', !hasNext);
-      if(hasNext){ nextBtn.textContent = t('summary.nextVideo', { n:session.unitIndex + 2 }); nextBtn.dataset.next = String(session.unitIndex + 1); }
+      if(hasNext){ nextBtn.textContent = t('summary.nextVideo', { title:sectionTitle(session.unitIndex + 1) }); nextBtn.dataset.next = String(session.unitIndex + 1); }
+    }
+
+    var tipEl = document.getElementById('summary-install-tip');
+    if(tipEl){
+      var sa = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+      var showTip = !state.installHintSeen && !sa;
+      tipEl.classList.toggle('hidden', !showTip);
+      if(showTip){ state.installHintSeen = true; saveState(); }
     }
 
     navigateTo('summary');
@@ -5142,7 +5173,6 @@
   }
 
   if(!('speechSynthesis' in window)){
-    els.speakBtn.classList.add('hidden');
   }
 
   els.learnMoreBtn.addEventListener('click', function(){
@@ -5172,9 +5202,6 @@
     button.textContent = t('summary.stopBtn');
   }
 
-  els.speakBtn.addEventListener('click', function(){
-    speakToggle(els.speakBtn, function(){ return els.learnMoreText.textContent; });
-  });
 
   var MONTH_NAMES = {
     en: ['January','February','March','April','May','June','July','August','September','October','November','December'],

@@ -27,7 +27,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="StockFound">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -106,7 +106,7 @@
     background:transparent;
     display:flex;
     flex-direction:column;
-    padding-bottom:74px;
+    padding-bottom:59px;
   }
 
   h1,h2,h3{
@@ -1453,13 +1453,14 @@
     display:flex;
     flex-direction:column;
     align-items:center;
-    gap:4px;
-    padding:10px 4px 12px;
+    gap:2px;
+    padding:6px 4px 4px;
     background:none;
     border:none;
     cursor:pointer;
     font-family:'IBM Plex Sans', sans-serif;
-    font-size:var(--fs-body);
+    font-size:13px;
+    line-height:1.15;
     color:var(--ink-soft);
   }
 
@@ -1960,7 +1961,7 @@ button.primary,.secondary-btn,.quiz-intro-btn{min-height:var(--tap);padding:12px
 .ins-table th.ins-co{padding-top:2px;padding-bottom:4px;line-height:1.15;}
 .ins-table th.ins-co .ins-star{min-height:22px;height:22px;margin:0 auto;}
 #welcome-screen{padding:0;}
-#welcome-screen .welcome-wrap{min-height:calc(100vh - 45px - 74px);min-height:calc(100dvh - 45px - 74px);justify-content:center;padding-top:0;padding-bottom:0;}
+#welcome-screen .welcome-wrap{min-height:calc(100vh - 45px - 59px);min-height:calc(100dvh - 45px - 59px);justify-content:center;padding-top:0;padding-bottom:0;}
 #welcome-screen .welcome-mark{width:52px;height:52px;margin-bottom:20px;}
 #welcome-screen .welcome-kicker{margin-bottom:6px;}
 #welcome-screen .welcome-brand-title{font-size:44px;line-height:1.1;margin:0 0 20px;}
@@ -2130,7 +2131,7 @@ button#progress-unlockall-btn{display:flex !important;align-items:center;justify
 #allworld-chart,#spx-chart,#gold-chart,#btc-chart,#netflix-chart,#whatif-chart{aspect-ratio:460/258 !important;}
 #big-chart{height:calc((min(100vw,520px) - 66px) * 0.56 + 95px) !important;}
 #playdata-examples .play-box,#playdata-biggest .play-box{min-height:420px !important;}
-#progress-screen:not(.hidden){display:flex;flex-direction:column;min-height:calc(100vh - 45px - 74px);min-height:calc(100dvh - 45px - 74px);}
+#progress-screen:not(.hidden){display:flex;flex-direction:column;min-height:calc(100vh - 45px - 59px);min-height:calc(100dvh - 45px - 59px);}
 #progress-screen .pcard{padding:18px 16px;}
 #progress-screen .pbar-row{margin-bottom:12px;}
 #progress-screen #progress-unlockall-btn{margin-top:auto !important;}
@@ -2159,6 +2160,25 @@ button.install-btn.welcome-feedback-small.hidden{display:none !important;}
 /* same text colour for the small link buttons */
 button.welcome-feedback-small,button.install-btn,button#privacy-link,button#progress-unlockall-btn,button#progress-feedback-btn{color:var(--ink-soft) !important;}
 
+/* quiz: explanation lives in the floating bar, more room for the question */
+.continue-bar{bottom:48px !important;}
+.continue-bar #feedback-box{order:-1;margin:0;padding:10px 14px;line-height:1.45;max-height:36vh;overflow:auto;}
+.continue-bar #feedback-box .feedback-head{margin-bottom:3px;font-size:var(--fs-small);}
+.feedback.correct{background:linear-gradient(var(--tint-a-soft),var(--tint-a-soft)),var(--paper);}
+.feedback.incorrect{background:linear-gradient(var(--tint-b-soft),var(--tint-b-soft)),var(--paper);}
+#quiz-screen{padding-top:12px;}
+#quiz-screen:has(#feedback-box.show){padding-bottom:230px;}
+.quiz-card .quiz-head{padding-top:6px;padding-bottom:6px;min-height:0;}
+.quiz-card .quiz-body{padding:6px 14px 10px;}
+.quiz-card .question{margin-bottom:12px;line-height:1.3;}
+.quiz-card .option{padding:12px 16px;}
+.continue-bar #quiz-intro-toggle{min-height:32px !important;padding:4px 12px !important;}
+.continue-bar{padding-top:6px !important;}
+.install-tip{margin:4px 0 0;text-align:center;}
+.install-tip .install-btn{margin-top:4px !important;}
+.install-tip.hidden{display:none !important;}
+#summary-screen .summary{padding-top:8px;padding-bottom:16px;}
+#summary-screen .close-strip{margin-bottom:16px;}
 /* 8. calmer text */
 p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.trade-result-desc,.whatif-compare-line{text-align:left;}
 .cross-link-note p,.trade-result-desc,.ins-asof,.big-sub,.progress-sub{font-size:var(--fs-small);}
@@ -2286,20 +2306,19 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
         <div class="quiz-eyebrow hidden" id="quiz-eyebrow"></div>
         <div class="question" id="question-text"></div>
         <div class="options" id="options-container"></div>
-        <div class="feedback" id="feedback-box">
-          <div class="feedback-head" id="feedback-head"></div>
-          <div id="feedback-text"></div>
-        </div>
       </div>
     </div>
     <div class="continue-bar">
+      <div class="feedback" id="feedback-box">
+        <div class="feedback-head" id="feedback-head"></div>
+        <div id="feedback-text"></div>
+      </div>
       <button class="primary" id="continue-btn" disabled data-i18n="quiz.check">Check</button>
       <div id="quiz-intro-box" class="quiz-intro-box hidden">
         <button class="quiz-intro-btn" id="quiz-intro-toggle" data-i18n="quiz.showSummary">Read/listen to summary first</button>
         <div id="quiz-intro-block" class="hidden">
           <button class="summary-close" id="quiz-summary-close" aria-label="Close">&times;</button>
           <p id="quiz-intro-text" class="spx-chart-explainer" style="margin-top:10px;"></p>
-          <button class="quiz-intro-btn" id="quiz-intro-speak-btn" data-i18n="summary.listenBtn">Listen</button>
         </div>
       </div>
     </div>
@@ -2332,12 +2351,15 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
         <div class="lesson-feedback-label" data-i18n="summary.learnMoreQuestion">Want the fuller story behind this section?</div>
         <div class="learn-more-actions">
           <button class="secondary-btn" id="learn-more-btn" data-i18n="summary.learnMoreBtn">Learn more</button>
-          <button class="secondary-btn" id="speak-btn" data-i18n="summary.listenBtn">Listen</button>
         </div>
         <div class="learn-more-text hidden" id="learn-more-text"></div>
       </div>
       <button class="primary go hidden" id="summary-next-btn" style="margin-bottom:8px;"></button>
       <button class="secondary-btn" id="back-home-btn" data-i18n="summary.backToPath">Back to path</button>
+      <div class="install-tip hidden" id="summary-install-tip">
+        <button type="button" class="secondary-btn welcome-feedback-small hidden install-btn"><img src="apple-touch-icon.png" alt="" width="28" height="28"><span data-i18n="install.tip">Tip: add StockFound to your phone</span></button>
+      </div>
+
     </div>
   </div>
 
