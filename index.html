@@ -2151,11 +2151,13 @@ button#progress-unlockall-btn{display:flex !important;align-items:center;justify
 /* no focus ring on selects and steppers */
 select:focus,select:focus-visible,.play-stepper button:focus,.play-stepper button:focus-visible,.ins-select:focus,.whatif-field select:focus,.whatif-field input:focus{outline:none !important;box-shadow:none !important;}
 select,button,.funnel-chip{-webkit-tap-highlight-color:transparent;}
-#install-btn{margin-top:10px;display:flex;align-items:center;justify-content:center;gap:10px;}
-#install-btn img{width:28px;height:28px;border-radius:7px;flex:0 0 auto;box-shadow:0 0 0 1px rgba(255,255,255,.22);}
-#install-btn.hidden{display:none !important;}
+.install-btn{margin-top:10px;display:flex;align-items:center;justify-content:center;gap:10px;}
+.install-btn img{width:28px;height:28px;border-radius:7px;flex:0 0 auto;box-shadow:0 0 0 1px rgba(255,255,255,.22);}
+button.install-btn.welcome-feedback-small{display:flex !important;align-items:center;justify-content:center;gap:10px;margin:10px auto 0 !important;}
+button.install-btn.welcome-feedback-small.hidden{display:none !important;}
+.install-btn.hidden{display:none !important;}
 /* same text colour for the small link buttons */
-button.welcome-feedback-small,button#install-btn,button#privacy-link,button#progress-unlockall-btn,button#progress-feedback-btn{color:var(--ink-soft) !important;}
+button.welcome-feedback-small,button.install-btn,button#privacy-link,button#progress-unlockall-btn,button#progress-feedback-btn{color:var(--ink-soft) !important;}
 
 /* 8. calmer text */
 p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.trade-result-desc,.whatif-compare-line{text-align:left;}
@@ -2220,6 +2222,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
         </button>
       </div>
+      <button class="secondary-btn welcome-feedback-small hidden install-btn" id="welcome-install-btn"><img src="apple-touch-icon.png" alt="" width="28" height="28"><span data-i18n="install.btn">Add on phone</span></button>
       <button class="secondary-btn welcome-feedback-small" id="welcome-feedback-btn" data-i18n="welcome.feedback">Give feedback</button>
     </div>
   </div>
@@ -2573,7 +2576,7 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
         </button>
       </div>
     <button type="button" class="secondary-btn welcome-feedback-small" id="progress-unlockall-btn"></button>
-    <button type="button" class="secondary-btn welcome-feedback-small hidden" id="install-btn"><img src="apple-touch-icon.png" alt="" width="28" height="28"><span data-i18n="install.btn">Add on phone</span></button>
+    <button type="button" class="secondary-btn welcome-feedback-small hidden install-btn" id="install-btn"><img src="apple-touch-icon.png" alt="" width="28" height="28"><span data-i18n="install.btn">Add on phone</span></button>
     <button type="button" class="secondary-btn welcome-feedback-small" id="progress-feedback-btn">Give feedback</button>
   </div>
 

@@ -1271,7 +1271,7 @@
       'feedback.thanks': 'Thanks — your feedback is saved.',
       'privacy.link': 'Privacy',
       'install.btn': 'Add on phone',
-      'install.iosTitle': 'Add to home screen',
+      'install.iosTitle': 'Add on phone',
       'install.iosText': 'Tap the Share icon in Safari, then choose Add to Home Screen. You get a StockFound icon, like an app.',
       'install.andText': 'Open the Chrome menu (the three dots) and choose Add to Home screen or Install app.',
       'install.deskText': 'Open this page on your phone. Or on a computer, choose the install icon in the address bar of Chrome or Edge.',
@@ -1668,7 +1668,7 @@
       'feedback.thanks': 'Bedankt — je feedback is opgeslagen.',
       'privacy.link': 'Privacy',
       'install.btn': 'Zet op je telefoon',
-      'install.iosTitle': 'Zet op beginscherm',
+      'install.iosTitle': 'Zet op je telefoon',
       'install.iosText': 'Tik in Safari op het Deel-icoon en kies Zet op beginscherm. Je krijgt een StockFound-icoon, net als een app.',
       'install.andText': 'Open het menu van Chrome (de drie puntjes) en kies Toevoegen aan startscherm of App installeren.',
       'install.deskText': 'Open deze pagina op je telefoon. Of kies op je computer in Chrome of Edge het installatie-icoon in de adresbalk.',
@@ -3591,21 +3591,23 @@
     });
   })();
   (function(){
-    var btn = document.getElementById('install-btn'); if(!btn) return;
+    var btns = document.querySelectorAll('.install-btn'); if(!btns.length) return;
     var dp = null;
     var ua = navigator.userAgent || '';
     var ios = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
-    function show(){ if(!standalone) btn.classList.remove('hidden'); }
-    window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); dp = e; show(); });
-    window.addEventListener('appinstalled', function(){ dp = null; btn.classList.add('hidden'); try{ track('app-installed'); }catch(_){} });
-    show();
-    btn.addEventListener('click', function(){
-      try{ track('install-click'); }catch(_){}
-      if(dp){ var p = dp; p.prompt(); if(p.userChoice) p.userChoice.then(function(){ dp = null; btn.classList.add('hidden'); }); return; }
-      var android = /android/i.test(ua);
-      var txt = ios ? t('install.iosText') : (android ? t('install.andText') : t('install.deskText'));
-      openPlayModal('<h3 style="margin:0 0 6px;">' + t('install.iosTitle') + '</h3><p>' + txt + '</p><p>' + t('install.hint') + '</p>');
+    function setHidden(v){ Array.prototype.forEach.call(btns, function(b){ b.classList.toggle('hidden', v); }); }
+    if(!standalone) setHidden(false);
+    window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); dp = e; });
+    window.addEventListener('appinstalled', function(){ dp = null; setHidden(true); try{ track('app-installed'); }catch(_){} });
+    Array.prototype.forEach.call(btns, function(btn){
+      btn.addEventListener('click', function(){
+        try{ track('install-click'); }catch(_){}
+        if(dp){ var p = dp; p.prompt(); if(p.userChoice) p.userChoice.then(function(){ dp = null; setHidden(true); }); return; }
+        var android = /android/i.test(ua);
+        var txt = ios ? t('install.iosText') : (android ? t('install.andText') : t('install.deskText'));
+        openPlayModal('<h3 style="margin:0 0 6px;">' + t('install.iosTitle') + '</h3><p>' + txt + '</p><p>' + t('install.hint') + '</p>');
+      });
     });
   })();
   renderWelcomeVideo();
