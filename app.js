@@ -1283,7 +1283,7 @@
       'badge.first': "Earn your first medal",
       'badge.more': "{n} more to earn",
       'badge.unlocked': "Medal unlocked",
-      'badge.close': "Nice!",
+      'badge.close': "Collect award!",
       'progress.badgesTitle': "Medals",
       'fav.title': "Favorites: what changed",
       'fav.sinceVisit': "since your last visit",
@@ -1385,7 +1385,7 @@
       'insights.noFav': "No favorites yet. Tap the star next to a stock to save it.",
       'insights.th.stock': "Stock",
       'insights.info.title': 'Definitions',
-      'insights.info.body': '<dl class="ins-info-list"><dt>Guide score</dt><dd>Our own score, based on the drop vs the 3yr max, P/E, margin and outlook. Not advice.</dd><dt>Analysts rating</dt><dd>What the analysts who cover the stock say, from Sell to Strong Buy.</dd><dt>% vs 1yr / 3yr max</dt><dd>How far the price is below its highest price of that period.</dd><dt>% vs last week</dt><dd>The price change over the past week.</dd><dt>% vs 1yr min</dt><dd>How far the price is above its lowest price of the past year.</dd><dt>P/E</dt><dd>Price divided by expected yearly profit per share. Lower means cheaper compared to profit. P/E trail uses last year\'s real profit.</dd><dt>Margin %</dt><dd>The part of sales that is left as profit. Op. margin is before interest and tax.</dd><dt>EPS</dt><dd>Profit per share.</dd><dt>Revenue</dt><dd>Yearly sales, in billions of euros.</dd><dt>Future outlook</dt><dd>A short view on expected growth.</dd><dt>Dividend (ETFs)</dt><dd>Accumulating reinvests the payouts. Distributing pays them out to you.</dd></dl>',
+      'insights.info.body': '<dl class="ins-info-list"><dt>Guide score</dt><dd>Our own score from price drop, P/E, margin and outlook. Not advice.</dd><dt>Analysts rating</dt><dd>What analysts say, from Sell to Strong Buy.</dd><dt>% vs max / min / last week</dt><dd>How far the price is from its highest or lowest point in that period, or from a week ago.</dd><dt>P/E</dt><dd>Price compared to yearly profit per share. Lower means cheaper.</dd><dt>Margin %</dt><dd>The part of sales left as profit.</dd><dt>EPS \u00b7 Revenue</dt><dd>Profit per share \u00b7 yearly sales in billions.</dd><dt>Future outlook</dt><dd>Expected growth, in short.</dd></dl>',
       'insights.th.price': "Price",
       'insights.search': 'Search a stock\u2026',
       'insights.noResult': 'No stock found.',
@@ -1415,7 +1415,7 @@
       'insights.th.margin': "Margin %",
       'insights.th.opm': "Op. margin %",
       'insights.th.eps': "EPS",
-      'insights.th.rev': "Revenue (\u20AC billion)",
+      'insights.th.rev': "Revenue",
       'insights.th.rating': "Analysts rating",
       'insights.th.apprating': "Guide score",
       'insights.th.outlook': "Future outlook",
@@ -1713,7 +1713,7 @@
       'badge.first': "Haal je eerste medaille",
       'badge.more': "nog {n} te halen",
       'badge.unlocked': "Medaille behaald",
-      'badge.close': "Mooi!",
+      'badge.close': "Pak je medaille!",
       'progress.badgesTitle': "Medailles",
       'fav.title': "Favorieten: wat is er veranderd",
       'fav.sinceVisit': "sinds je vorige bezoek",
@@ -1815,7 +1815,7 @@
       'insights.noFav': "Nog geen favorieten. Tik op de ster naast een aandeel om het te bewaren.",
       'insights.th.stock': "Aandeel",
       'insights.info.title': 'Definities',
-      'insights.info.body': '<dl class="ins-info-list"><dt>Gids-score</dt><dd>Onze eigen score, op basis van de daling t.o.v. het 3-jaarsmaximum, de P/E, de marge en het vooruitzicht. Geen advies.</dd><dt>Analisten-rating</dt><dd>Wat de analisten die het aandeel volgen zeggen, van Sell tot Strong Buy.</dd><dt>% vs 1jr / 3jr max</dt><dd>Hoeveel de koers onder de hoogste koers van die periode zit.</dd><dt>% vs vorige week</dt><dd>De koersverandering over de afgelopen week.</dd><dt>% vs 1jr min</dt><dd>Hoeveel de koers boven de laagste koers van het afgelopen jaar zit.</dd><dt>P/E</dt><dd>Koers gedeeld door de verwachte jaarwinst per aandeel. Lager betekent goedkoper ten opzichte van de winst. P/E trail gebruikt de echte winst van vorig jaar.</dd><dt>Marge %</dt><dd>Het deel van de omzet dat overblijft als winst. Op. marge is voor rente en belasting.</dd><dt>EPS</dt><dd>Winst per aandeel.</dd><dt>Omzet</dt><dd>Jaaromzet, in miljarden euro.</dd><dt>Vooruitzicht</dt><dd>Een korte blik op de verwachte groei.</dd><dt>Dividend (ETF\'s)</dt><dd>Accumulerend herbelegt de uitkeringen. Uitkerend betaalt ze aan jou uit.</dd></dl>',
+      'insights.info.body': '<dl class="ins-info-list"><dt>Gids-score</dt><dd>Onze eigen score op basis van koersdaling, K/W, marge en vooruitzicht. Geen advies.</dd><dt>Analisten-rating</dt><dd>Wat analisten zeggen, van Sell tot Strong Buy.</dd><dt>% vs max / min / vorige week</dt><dd>Hoe ver de koers van het hoogste of laagste punt in die periode zit, of van een week geleden.</dd><dt>K/W</dt><dd>Koers ten opzichte van de jaarwinst per aandeel. Lager is goedkoper.</dd><dt>Marge %</dt><dd>Het deel van de omzet dat winst blijft.</dd><dt>WPA \u00b7 Omzet</dt><dd>Winst per aandeel \u00b7 jaaromzet in miljarden.</dd><dt>Vooruitzicht</dt><dd>Verwachte groei, in het kort.</dd></dl>',
       'insights.th.price': "Koers",
       'insights.search': 'Zoek een aandeel\u2026',
       'insights.noResult': 'Geen aandeel gevonden.',
@@ -1845,7 +1845,7 @@
       'insights.th.margin': "Marge %",
       'insights.th.opm': "Operat. marge %",
       'insights.th.eps': "WPA",
-      'insights.th.rev': "Omzet (\u20AC miljard)",
+      'insights.th.rev': "Omzet",
       'insights.th.rating': "Analisten-rating",
       'insights.th.apprating': "Gids-score",
       'insights.th.outlook': "Vooruitzicht",
@@ -3305,13 +3305,9 @@
     if(!kind) return;
     if(!state.playTweaks) state.playTweaks = {};
     state.playTweaks[kind] = true; saveState();
-    if(state.playTweaks.strategy && state.playTweaks.date){ awardBadge('play-tweak', 500); setTimeout(updatePlayMedalHint, 100); }
+    if(state.playTweaks.strategy && state.playTweaks.date){ awardBadge('play-tweak', 500); }
   }
-  function updatePlayMedalHint(){
-    var el = document.getElementById('play-medal-hint');
-    if(el) el.classList.toggle('hidden', !!(state.badges && state.badges['play-tweak']));
-  }
-  setTimeout(updatePlayMedalHint, 0);
+
 
   var NAME_VOTE_OPTIONS = ['FinBattle','FinRival','FinDuel','FinChallenge','FinRace','InvestBattle','StockRace','MoneyChamp','AlphaPlay'];
   var nameVoteSelected = {};
@@ -3687,7 +3683,7 @@
         if(dp){ var p = dp; p.prompt(); if(p.userChoice) p.userChoice.then(function(){ dp = null; setHidden(true); }); return; }
         var android = /android/i.test(ua);
         var txt = ios ? t('install.iosText') : (android ? t('install.andText') : t('install.deskText'));
-        openPlayModal('<h3 style="margin:0 0 6px;">' + t('install.iosTitle') + '</h3><p>' + txt + '</p><p>' + t('install.hint') + '</p>');
+        openPlayModal('<h3 style="margin:0 0 6px;">' + t('install.iosTitle') + '</h3><div class="phone-mock" aria-hidden="true"><svg viewBox="0 0 160 210" width="124" height="162"><rect x="6" y="4" width="148" height="202" rx="22" fill="#0B0D17" stroke="#3a3f55" stroke-width="4"/><rect x="58" y="12" width="44" height="7" rx="3.5" fill="#1b1f33"/><g fill="#1b1f33"><rect x="22" y="40" width="26" height="26" rx="7"/><rect x="67" y="40" width="26" height="26" rx="7"/><rect x="112" y="40" width="26" height="26" rx="7"/><rect x="22" y="84" width="26" height="26" rx="7"/><rect x="112" y="84" width="26" height="26" rx="7"/><rect x="22" y="128" width="26" height="26" rx="7"/><rect x="67" y="128" width="26" height="26" rx="7"/></g><defs><linearGradient id="phg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2250"/><stop offset="1" stop-color="#4c2f8f"/></linearGradient></defs><rect x="67" y="84" width="26" height="26" rx="7" fill="url(#phg)" stroke="#C4B5FD" stroke-width="1.5"/><rect x="73" y="98" width="4" height="7" rx="1" fill="#34C28F"/><rect x="78" y="94" width="4" height="11" rx="1" fill="#34C28F"/><rect x="83" y="89" width="4" height="16" rx="1" fill="#A78BFA"/><text x="80" y="124" text-anchor="middle" font-size="7" fill="#C4B5FD" font-family="IBM Plex Sans,sans-serif">StockFound</text><rect x="22" y="176" width="116" height="20" rx="10" fill="#1b1f33"/></svg></div><p>' + txt + '</p><p>' + t('install.hint') + '</p>');
       });
     });
   })();
@@ -4344,16 +4340,16 @@
       ['ins-th-rating','rating','eq',null,function(r){ return r.s.r || insNa(); }],
       ['ins-th-price','price',null,null,function(r){ return money(r.price); }],
       ['ins-th-drop1','drop1',null,null,function(r){ return pc(r.drop1, insDropCls); }],
+      ['ins-th-up1','up1','eq',null,function(r){ return pc(r.up1, insRetCls); }],
       ['ins-th-drop3','drop3',null,null,function(r){ return pc(r.drop3, insDropCls); }],
       ['ins-th-week','week',null,null,function(r){ return pc(r.week, insWeekCls); }],
-      ['ins-th-up1','up1','eq',null,function(r){ return pc(r.up1, insRetCls); }],
       ['ins-th-mo','mo','etf',null,function(r){ return pc(r.mo, insMonthCls); }],
       ['ins-th-pe','pe','eq',null,function(r){ return peCell(r.s.pe); }],
       ['ins-th-pet','pet','eq',null,function(r){ return peCell(r.s.pet); }],
       ['ins-th-mg','mg','eq',null,function(r){ return mCell(r.s.mg); }],
       ['ins-th-om','om','eq',null,function(r){ return mCell(r.s.om); }],
       ['ins-th-eps','eps','eq',null,function(r){ return r.eps === null ? insNa() : insFmtEur(r.eps); }],
-      ['ins-th-rev','rev','eq',null,function(r){ return r.rev === null ? insNa() : ('<span class="rev-val">' + String(Math.round(r.rev)) + '</span><span class="rev-bar"><i style="width:' + Math.max(3, r.rev / maxRev * 100).toFixed(0) + '%"></i></span>'); }],
+      ['ins-th-rev','rev','eq',null,function(r){ return r.rev === null ? insNa() : (r.rev >= 100 ? Math.round(r.rev) : Math.round(r.rev * 10) / 10).toLocaleString(state.lang === 'nl' ? 'nl-NL' : 'en-GB'); }],
       ['ins-th-outlook','outlook','eq','ins-comment',function(r){ return (state.lang === 'nl' ? r.s.cn : r.s.c) || insNa(); }],
       ['ins-th-acc','accr','etf',null,function(r){ var s = r.s; return s.acc ? insPill(t('insights.acc.' + s.acc), s.acc === 'Acc' ? 'good' : (s.acc === 'Dist' ? 'warn' : 'neu')) : insNa(); }],
       ['ins-th-r1','r1','etf',null,function(r){ return pc(r.r1, insRetCls); }],
@@ -4378,6 +4374,8 @@
     METRICS.forEach(function(m){
       var tr = document.createElement('tr');
       if(m[2]) tr.setAttribute('data-grp', m[2]);
+      if(['ins-th-price','ins-th-pe','ins-th-mg','ins-th-outlook'].indexOf(m[0]) !== -1) tr.className = 'ins-gstart';
+      if(m[0] === 'ins-th-app') tr.className = 'ins-hero';
       var rh = document.createElement('th');
       rh.className = 'ins-rowh ins-sortable'; rh.id = m[0]; rh.setAttribute('data-sk', m[1]);
       tr.appendChild(rh);
@@ -5004,7 +5002,6 @@
   }
 
   function renderProgress(){
-    try{ updatePlayMedalHint(); }catch(e){}
     try{ renderBadgeChips(); }catch(e){}
     var uab = document.getElementById('progress-unlockall-btn');
     if(uab){
@@ -5570,8 +5567,8 @@
     { id:'lvl-beginner', en:['Beginner complete','You finished all Beginner quizzes.'], nl:['Beginner voltooid','Je hebt alle Beginner-quizzen afgerond.'] },
     { id:'lvl-intermediate', en:['Intermediate complete','You finished all Intermediate quizzes.'], nl:['Intermediate voltooid','Je hebt alle Intermediate-quizzen afgerond.'] },
     { id:'lvl-advanced', en:['Advanced complete','You finished all Advanced quizzes.'], nl:['Advanced voltooid','Je hebt alle Advanced-quizzen afgerond.'] },
-    { id:'first-fav', en:['First favorite','You saved your first stock with the star.'], nl:['Eerste favoriet','Je hebt je eerste aandeel met de ster bewaard.'] },
-    { id:'play-tweak', en:['Play explorer','You changed both the dates and the strategy in Play.'], nl:['Play-ontdekker','Je hebt in Play zowel de datums als de strategie aangepast.'] },
+    { id:'first-fav', en:['Favorite selection','You saved your first stock with the star.'], nl:['Favorietenselectie','Je hebt je eerste aandeel met de ster bewaard.'] },
+    { id:'play-tweak', en:['Play explorer','Great that you are playing with the data!'], nl:['Play-ontdekker','Mooi dat je met de data speelt!'] },
     { id:'streak7', en:['7 days in a row','You learned 7 days in a row.'], nl:['7 dagen op rij','Je hebt 7 dagen op rij geleerd.'] }
   ];
   var badgeQueue = [], badgeShowing = false;
