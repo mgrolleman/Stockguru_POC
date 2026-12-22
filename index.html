@@ -1952,7 +1952,7 @@ button.primary,.secondary-btn,.quiz-intro-btn{min-height:var(--tap);padding:12px
 #experience-screen .didyouknow{margin:0 0 10px;padding:10px 12px;}
 #experience-screen .didyouknow-title{margin-bottom:4px;}
 #experience-screen .didyouknow-stat{margin-bottom:0;font-size:var(--fs-small);}
-#experience-screen .learn-video{margin:34px 0 40px !important;}
+#experience-screen .learn-video{margin:14px 0 4px !important;}
 #experience-screen .howitworks-line{margin:0 0 6px;font-size:var(--fs-small);line-height:1.4;}
 #experience-screen .welcome-disclaimer{margin:4px 0 0;font-size:11px;}
 #experience-continue-btn{margin-top:12px !important;}
@@ -2311,6 +2311,35 @@ button#ins-legend-toggle{margin-top:26px !important;}
 .ins-table tr:not(.ins-hero) td .ins-pill.good,.ins-table tr:not(.ins-hero) td .ins-pill.warn,.ins-table tr:not(.ins-hero) td .ins-pill.bad,.ins-table tr:not(.ins-hero) td .ins-pill.neu{background:transparent;border:0;padding:0;min-width:0;font-weight:600;}
 .ins-table td{font-variant-numeric:tabular-nums;}
 .ins-table tr.ins-hero td .ins-pill{padding:2px 6px;}
+#experience-screen .welcome-wrap{padding-left:0;padding-right:0;}
+#experience-screen .didyouknow{padding-left:14px;padding-right:14px;}
+#experience-screen #experience-continue-btn{width:100%;}
+/* progress screen: clean actions */
+#progress-screen .home-header{position:relative;}
+#progress-screen .home-header .lang-toggle{position:absolute;right:0;top:10px;margin:0 !important;gap:8px;display:flex !important;}
+#progress-screen .home-header .lang-btn svg{width:26px;height:17px;}
+#progress-screen .progress-proceed-link{display:block;width:100%;margin:12px 0 0;padding:10px 0 0;border:0;border-top:1px solid var(--line);border-radius:0;background:none;color:#C4B5FD;font-family:'IBM Plex Sans',sans-serif;font-size:var(--fs-small);text-align:center;cursor:pointer;min-height:0;}
+#progress-screen .progress-proceed-link::after{content:' \203A';}
+.progress-actions{display:flex;justify-content:space-around;align-items:flex-start;gap:6px;margin:14px 0 0;}
+.progress-actions > button{display:flex !important;flex-direction:column;align-items:center;gap:6px;width:33%;min-height:0 !important;margin:0 !important;padding:4px 2px !important;border:0 !important;background:none !important;color:var(--ink-soft) !important;font-family:'IBM Plex Sans',sans-serif;font-size:11px !important;line-height:1.25;text-align:center !important;cursor:pointer;}
+.progress-actions > button .fb-ic,.progress-actions > button img{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--paper-raised);border:1px solid var(--line);}
+.progress-actions > button img{padding:0;object-fit:cover;border:0;box-shadow:0 0 0 1px rgba(255,255,255,.22);}
+.progress-actions > button.hidden{display:none !important;}
+.progress-actions > button.on .fb-ic{color:#C4B5FD;}
+#playdata-screen .tab-intro .tab-intro-ok,#guide-screen .tab-intro .tab-intro-ok,.tab-intro .tab-intro-ok{display:block;width:auto;margin:0;padding:6px 0;text-align:left !important;}
+.progress-actions > button > span:not(.fb-ic){max-width:96px;}
+.badge-card,.badge-card *{text-align:center !important;}
+.badge-card .badge-desc{margin-left:auto;margin-right:auto;max-width:240px;}
+.badge-card .badge-ok{width:100%;}
+.progress-actions{display:grid !important;grid-template-columns:repeat(3,1fr);align-items:start;}
+#progress-screen .progress-actions > button{margin:0 !important;width:100%;padding:0 !important;white-space:nowrap;}
+.progress-actions > button > span:not(.fb-ic){max-width:none;white-space:nowrap;}
+.progress-actions > button.on .fb-ic{position:relative;}
+.progress-actions > button.on .fb-ic::after{content:'\2713';position:absolute;top:-5px;right:-5px;width:16px;height:16px;border-radius:50%;background:#34C28F;color:#0B0D17;font-size:10px;line-height:16px;text-align:center;font-weight:700;}
+.ins-top-row .ins-tools-toggle,.ins-top-row #fav-chip{min-height:40px;}
+body.ins-open .guide-tabs{margin-bottom:8px;}
+@media (min-height:600px){body.ins-open .ins-wrap{max-height:calc(100vh - 207px) !important;max-height:calc(100dvh - 207px) !important;}}
+#progress-screen .progress-actions > #progress-unlockall-btn,#progress-screen .progress-actions > #progress-feedback-btn,#progress-screen .progress-actions > #install-btn{margin:0 !important;min-height:0 !important;}
 /* 8. calmer text */
 p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.trade-result-desc,.whatif-compare-line{text-align:left;}
 .cross-link-note p,.trade-result-desc,.ins-asof,.big-sub,.progress-sub{font-size:var(--fs-small);}
@@ -2388,7 +2417,6 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
       <div class="didyouknow">
         <div class="didyouknow-title" data-i18n="experience.howTitle">How StockFound works</div>
         <p class="howitworks-line" data-i18n-html="experience.name"><strong>Foundation</strong> to learn, <strong>Found</strong> for your potential investment.</p>
-        <div class="how-flow"><span data-i18n="nav.goals">Goals</span><i>›</i><span data-i18n="nav.learn">Learn</span><i>›</i><span data-i18n="nav.play">Play</span><i>›</i><span data-i18n="nav.guide">Guide</span></div>
         <div class="learn-video" style="margin:12px 0 4px;"><span id="welcome-video-slot"></span></div>
       </div>
       <button class="primary go" id="experience-continue-btn" style="margin-top:24px;" disabled>Continue</button>
@@ -2702,7 +2730,16 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
 
   <!-- PROGRESS SCREEN -->
   <div id="progress-screen" class="screen hidden">
-    <div class="home-header"><h1 id="progress-headline" data-i18n="progress.headline">Your progress</h1></div>
+    <div class="home-header"><h1 id="progress-headline" data-i18n="progress.headline">Your progress</h1>
+<div class="lang-toggle">
+        <button class="lang-btn active" data-lang="en" aria-label="English">
+          <svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#00247d"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#cf142b" stroke-width="2"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6"/><path d="M15 0V20M0 10H30" stroke="#cf142b" stroke-width="3"/></svg>
+        </button>
+        <button class="lang-btn" data-lang="nl" aria-label="Nederlands">
+          <svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#21468B"/><rect width="30" height="13.33" fill="#FFFFFF"/><rect width="30" height="6.66" fill="#AE1C28"/></svg>
+        </button>
+      </div>
+</div>
     <div class="pcard">
       <div class="pcard-head"><span data-i18n="progress.levelTitle">Level</span><b id="pc-level">Beginner</b></div>
       <div class="pbar-row"><span class="pbar-label" data-i18n="progress.levelBeginner">Beginner</span><div class="pbar"><i id="pb-beginner"></i></div><span class="pbar-n" id="pn-beginner">0/6</span></div>
@@ -2719,19 +2756,13 @@ p,.feedback,.wip-wrap p,.howitworks-line,.learn-more-text,.cross-link-note p,.tr
         <div class="pcard-head pcard-head-sm"><span data-i18n="progress.badgesTitle">Medals</span></div>
         <div class="pchips" id="pc-badges-chips"></div>
       </div>
+      <button type="button" class="progress-proceed progress-proceed-link" id="progress-proceed" data-i18n="progress.proceed">Proceed with achieving your next level!</button>
     </div>
-    <button type="button" class="progress-proceed progress-proceed-sm" id="progress-proceed" data-i18n="progress.proceed">Proceed with achieving your next level!</button>
-    <button type="button" class="secondary-btn welcome-feedback-small feedback-ic-btn" id="progress-unlockall-btn"></button>
+    <div class="progress-actions">
     <button type="button" class="secondary-btn welcome-feedback-small feedback-ic-btn" id="progress-feedback-btn"><span class="fb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></span><span data-i18n="welcome.feedback">Give feedback</span></button>
-<div class="lang-toggle" style="margin-top:22px;">
-        <button class="lang-btn active" data-lang="en" aria-label="English">
-          <svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#00247d"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#cf142b" stroke-width="2"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6"/><path d="M15 0V20M0 10H30" stroke="#cf142b" stroke-width="3"/></svg>
-        </button>
-        <button class="lang-btn" data-lang="nl" aria-label="Nederlands">
-          <svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#21468B"/><rect width="30" height="13.33" fill="#FFFFFF"/><rect width="30" height="6.66" fill="#AE1C28"/></svg>
-        </button>
-        <button type="button" class="install-ic hidden install-btn" id="install-btn" aria-label="Add on phone" title="Add on phone"><img src="apple-touch-icon.png" alt="" width="30" height="30"><span data-i18n="install.btn">Add on phone</span></button>
-      </div>
+    <button type="button" class="install-ic hidden install-btn" id="install-btn" aria-label="Add on phone" title="Add on phone"><img src="apple-touch-icon.png" alt="" width="30" height="30"><span data-i18n="install.btn">Add on phone</span></button>
+    <button type="button" class="secondary-btn welcome-feedback-small feedback-ic-btn" id="progress-unlockall-btn"></button>
+    </div>
   </div>
 
   <!-- GUIDE SCREEN -->

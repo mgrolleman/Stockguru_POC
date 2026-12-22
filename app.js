@@ -1458,7 +1458,7 @@
       'hook.numbers': 'Learn about {section} & unlock all stocks data \u203A',
       'hook.guide': 'Learn this in {section} \u203A',
       'nudge.next': 'Continue learn',
-      'progress.unlockAll': 'Unlock all functionality',
+      'progress.unlockAll': 'Unlock functionality',
       'progress.relock': 'Back to unlocking step by step',
       'intro.playTitle': 'Welcome to Play',
       'intro.play': 'Play lets you travel back in time with real market data. Pick an investment, such as an ETF, a stock, gold or crypto, and see what your money would have become over the last 3 years. Tap the line under the chart to choose when you bought and sold, compare buying once with buying monthly, and check the risk label to see how bumpy the ride was. Past results are no guarantee for the future.',
@@ -1888,7 +1888,7 @@
       'hook.numbers': 'Leer over {section} & ontgrendel alle aandelendata \u203A',
       'hook.guide': 'Leer dit bij {section} \u203A',
       'nudge.next': 'Verder leren',
-      'progress.unlockAll': 'Alle functies ontgrendelen',
+      'progress.unlockAll': 'Ontgrendel functies',
       'progress.relock': 'Terug naar stap voor stap ontgrendelen',
       'intro.play': 'Met Oefenen reis je terug in de tijd met echte marktdata. Kies een belegging, zoals een ETF, aandeel, goud of crypto, en zie wat je geld de afgelopen 3 jaar zou zijn geworden. Tik op de lijn onder de grafiek om te kiezen wanneer je kocht en verkocht, vergelijk eenmalig kopen met maandelijks kopen, en bekijk het risicolabel om te zien hoe wild de rit was. Resultaten uit het verleden bieden geen garantie voor de toekomst.',
       'intro.playTitle': 'Welkom bij Oefenen',
@@ -5006,7 +5006,7 @@
     var uab = document.getElementById('progress-unlockall-btn');
     if(uab){
       uab.innerHTML = '<span class="fb-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span><span></span>';
-      uab.querySelector('span:not(.fb-ic)').textContent = t('progress.unlockAll') + (state.unlockAll ? ' \u2713' : '');
+      uab.querySelector('span:not(.fb-ic)').textContent = t('progress.unlockAll');
       uab.classList.toggle('on', !!state.unlockAll);
       uab.setAttribute('aria-pressed', state.unlockAll ? 'true' : 'false');
     }
