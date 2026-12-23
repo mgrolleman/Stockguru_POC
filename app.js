@@ -1340,7 +1340,7 @@
       'progress.headlineDone': 'Learning progress & score',
       'progress.pointsTitle': 'Points',
       'progress.unlocksTitle': 'Unlocks',
-      'progress.unlockHint': 'Play unlocks after Beginner, Guide after Intermediate in Markets and Numbers.',
+      'progress.unlockHint': "Play unlocks after the first three Beginner quizzes, Guide after all Beginner, the stocks table after three Intermediate.",
       'progress.proceed': 'Proceed with achieving your next level!',
       'progress.levelTitle': 'Level',
       'progress.levelCap': 'Beginner, intermediate, advanced',
@@ -1472,17 +1472,23 @@
       'disc.progress': 'Education only, not financial advice.',
       'video.play': 'Watch video',
       'video.note': 'Loads YouTube (privacy mode) when you press play.',
-      'lock.title': 'Guide unlocks after 2 quizzes',
-      'lock.sub': 'Finish Intermediate in Markets and Numbers ({n}/{total} done). These are the sections the Guide builds on.',
+      'lock.title': "All stocks table unlocks after 3 quizzes",
+      'lock.sub': "Finish Intermediate in the first three sections ({n}/{total} done). Then you can explore real stock data.",
       'lock.start': 'Start quiz',
       'lock.done': 'Done',
-      'lock.hint': 'Intermediate here counts towards unlocking Guide ({n}/{total})',
+      'lock.hint': "Intermediate here counts towards unlocking the All stocks table ({n}/{total})",
       'lock.cardSub': 'Guide unlocks next \u00B7 {n}/{total} quizzes',
       'lock.rowSub': 'Unlocks after 2 Intermediate quizzes',
       'learn.next.titlePlay': 'Play unlocked',
-      'nudge.guide': 'Unlock Guide: {section} \u00B7 Intermediate ({n}/{total}) \u203A',
-      'progress.unlockGuide': 'Guide unlocks after Intermediate in Markets and Numbers ({n}/{total}).',
-      'summary.congratsGuide': 'Guide unlocked! Find it in the tab bar below.',
+      'nudge.guide': "Unlock All stocks table: {section} · Intermediate ({n}/{total}) ›",
+      'progress.unlockGuide': "All stocks table unlocks after Intermediate in the first three sections ({n}/{total}).",
+      'summary.congratsGuide': "All stocks table unlocked! Find it in Guide.",
+      'summary.congratsPlay': "Play unlocked! Find it in the tab bar below.",
+      'lock.guideTitle': "Visual guide unlocks after Beginner",
+      'lock.guideSub': "Finish all Beginner quizzes ({n}/{total} done).",
+      'progress.unlockVisual': "Guide unlocks after all Beginner quizzes ({n}/{total}).",
+      'install.doneTitle': "Already on your phone",
+      'install.doneText': "You are already using StockFound as an app. Nice!",
       'learn.begDone': 'Beginner \u2713 \u00B7 try Intermediate',
       'learn.intDone': 'Intermediate \u2713 \u00B7 try Advanced',
       'learn.allDone': 'All levels completed',
@@ -1770,7 +1776,7 @@
       'progress.headlineDone': 'Leervoortgang & score',
       'progress.pointsTitle': 'Punten',
       'progress.unlocksTitle': 'Ontgrendeld',
-      'progress.unlockHint': 'Oefenen ontgrendelt na Beginner, Gids na Intermediate bij Markten en Cijfers.',
+      'progress.unlockHint': "Oefenen ontgrendelt na de eerste drie Beginner-quizzen, Gids na alle Beginner, de tabel na drie Intermediate.",
       'progress.proceed': 'Ga door met het bereiken van je volgende niveau!',
       'progress.levelTitle': 'Niveau',
       'progress.levelCap': 'Beginner, intermediate, advanced',
@@ -1902,17 +1908,23 @@
       'disc.progress': 'Alleen educatie, geen financieel advies.',
       'video.play': 'Video afspelen',
       'video.note': 'Laadt YouTube (privacymodus) zodra je op play drukt.',
-      'lock.title': 'Gids ontgrendelt na 2 quizzen',
-      'lock.sub': 'Rond Intermediate af bij Markten en Cijfers ({n}/{total} klaar). Dat zijn de onderdelen waar de Gids op bouwt.',
+      'lock.title': "Alle aandelen-tabel ontgrendelt na 3 quizzen",
+      'lock.sub': "Rond Intermediate af in de eerste drie onderdelen ({n}/{total} klaar). Dan kun je echte aandelendata verkennen.",
       'lock.start': 'Start quiz',
       'lock.done': 'Klaar',
-      'lock.hint': 'Intermediate hier telt mee voor het ontgrendelen van Gids ({n}/{total})',
+      'lock.hint': "Intermediate hier telt mee voor het ontgrendelen van de Alle aandelen-tabel ({n}/{total})",
       'lock.cardSub': 'Gids volgt \u00B7 {n}/{total} quizzen',
       'lock.rowSub': 'Ontgrendelt na 2 Intermediate-quizzen',
       'learn.next.titlePlay': 'Oefenen ontgrendeld',
-      'nudge.guide': 'Ontgrendel Gids: {section} \u00B7 Intermediate ({n}/{total}) \u203A',
-      'progress.unlockGuide': 'Gids ontgrendelt na Intermediate bij Markten en Cijfers ({n}/{total}).',
-      'summary.congratsGuide': 'Gids ontgrendeld! Je vindt die in de balk onderaan.',
+      'nudge.guide': "Ontgrendel de tabel: {section} · Intermediate ({n}/{total}) ›",
+      'progress.unlockGuide': "Alle aandelen-tabel ontgrendelt na Intermediate in de eerste drie onderdelen ({n}/{total}).",
+      'summary.congratsGuide': "Alle aandelen-tabel ontgrendeld! Je vindt die bij Gids.",
+      'summary.congratsPlay': "Oefenen ontgrendeld! Je vindt het in de balk onderaan.",
+      'lock.guideTitle': "Visuele gids ontgrendelt na Beginner",
+      'lock.guideSub': "Rond alle Beginner-quizzen af ({n}/{total} klaar).",
+      'progress.unlockVisual': "Gids ontgrendelt na alle Beginner-quizzen ({n}/{total}).",
+      'install.doneTitle': "Staat al op je telefoon",
+      'install.doneText': "Je gebruikt StockFound al als app. Top!",
       'learn.begDone': 'Beginner \u2713 \u00B7 probeer Intermediate',
       'learn.intDone': 'Intermediate \u2713 \u00B7 probeer Advanced',
       'learn.allDone': 'Alle niveaus afgerond',
@@ -2241,21 +2253,34 @@
   }
 
   // Play opens after Beginner (all six). Guide opens after Intermediate in Markets (1) and Numbers (2).
-  var GUIDE_NEED = [1, 2];
-  function playUnlocked(){ return !!state.unlockAll || isAllBeginnerDone(); }
+  var PLAY_NEED = [0, 1, 2];
+  var GUIDE_NEED = [0, 1, 2];
+  function playDoneCount(){
+    var n = 0;
+    PLAY_NEED.forEach(function(i){ if(getProgress(i).beginnerDone) n++; });
+    return n;
+  }
+  function playUnlocked(){ return !!state.unlockAll || playDoneCount() === PLAY_NEED.length; }
+  function beginnerDoneCount(){
+    var n = 0;
+    for(var i = 0; i < SECTIONS.length; i++){ if(getProgress(i).beginnerDone) n++; }
+    return n;
+  }
+  // Visual guide: all Beginner quizzes. All stocks table: also the first three Intermediate quizzes.
+  function visualUnlocked(){ return !!state.unlockAll || isAllBeginnerDone(); }
   function advancedUnlocked(){ return playUnlocked(); }
   function guideDoneCount(){
     var n = 0;
     GUIDE_NEED.forEach(function(i){ if(getProgress(i).intermediateDone) n++; });
     return n;
   }
-  function guideUnlocked(){ return !!state.unlockAll || (playUnlocked() && guideDoneCount() === GUIDE_NEED.length); }
+  function guideUnlocked(){ return !!state.unlockAll || (visualUnlocked() && guideDoneCount() === GUIDE_NEED.length); }
   function nextGuideStep(){
     for(var k = 0; k < GUIDE_NEED.length; k++){ if(!getProgress(GUIDE_NEED[k]).intermediateDone) return GUIDE_NEED[k]; }
     return null;
   }
   function applyNavLock(){
-    var open = playUnlocked(), gOpen = guideUnlocked();
+    var open = playUnlocked(), gOpen = visualUnlocked();
     [els.navPlay, els.navGuide].forEach(function(b){ if(b) b.classList.toggle('hidden', !open); });
     if(els.bottomNav) els.bottomNav.classList.toggle('nav-two', !open);
     if(!state.navSeen) state.navSeen = {};
@@ -2263,24 +2288,37 @@
     if(els.navGuide){
       els.navGuide.classList.toggle('is-new', gOpen && !state.navSeen.guide);
       els.navGuide.classList.toggle('locked', open && !gOpen);
+      applyTableLock();
       var lk = els.navGuide.querySelector('.nav-lock');
       if(!lk){ lk = document.createElement('span'); lk.className = 'nav-lock'; lk.innerHTML = lockSVG(); els.navGuide.appendChild(lk); }
     }
   }
-  function showGuideLock(){
-    var n = guideDoneCount();
-    openPlayModal('<h3 style="margin:0 0 6px;">' + t('lock.title') + '</h3><p>' + t('lock.sub', { n:n, total:GUIDE_NEED.length }) + '</p><div class="guide-lock-list"></div>');
+  function applyTableLock(){
+    var tb = document.getElementById('guide-tab-table'); if(!tb) return;
+    var lockedT = !guideUnlocked();
+    tb.classList.toggle('locked', lockedT);
+    var sp = tb.querySelector('.tab-lock');
+    if(lockedT && !sp){ sp = document.createElement('span'); sp.className = 'tab-lock'; sp.innerHTML = lockSVG(); tb.appendChild(sp); }
+    if(!lockedT && sp) sp.parentNode.removeChild(sp);
+  }
+  function showGuideLock(kind){
+    var tableKind = kind === 'table';
+    var n = tableKind ? guideDoneCount() : beginnerDoneCount(), total = tableKind ? GUIDE_NEED.length : SECTIONS.length;
+    openPlayModal('<h3 style="margin:0 0 6px;">' + t(tableKind ? 'lock.title' : 'lock.guideTitle') + '</h3><p>' + t(tableKind ? 'lock.sub' : 'lock.guideSub', { n:n, total:total }) + '</p><div class="guide-lock-list"></div>');
     var host = document.querySelector('#play-modal-body .guide-lock-list');
     if(!host) return;
-    GUIDE_NEED.forEach(function(idx){
-      var done = getProgress(idx).intermediateDone;
+    var idxs = tableKind ? GUIDE_NEED : [0,1,2,3,4,5];
+    idxs.forEach(function(idx){
+      var done = tableKind ? getProgress(idx).intermediateDone : getProgress(idx).beginnerDone;
+      if(!tableKind && (done || host.children.length >= 3)) return;
       var b = document.createElement('button');
       b.type = 'button'; b.className = 'learn-next-row';
       b.innerHTML = '<span class="lnr-icon"></span><span class="lnr-text"><b></b><small></small></span><span class="lnr-arrow">&#8250;</span>';
       b.querySelector('.lnr-icon').innerHTML = done ? '<span style="color:#C4B5FD;font-size:18px;">\u2713</span>' : lockSVG();
-      b.querySelector('b').textContent = sectionTitle(idx) + ' \u00B7 Intermediate';
+      b.querySelector('b').textContent = sectionTitle(idx) + (tableKind ? ' \u00B7 Intermediate' : ' \u00B7 Beginner');
       b.querySelector('small').textContent = done ? t('lock.done') : t('lock.start');
-      b.addEventListener('click', function(){ closePlayModal(); if(done) goLearnSection(idx); else startLesson(idx, 'intermediate'); });
+      var canStart = tableKind ? getProgress(idx).beginnerDone : (idx === learnCurrentIndex());
+      b.addEventListener('click', function(){ closePlayModal(); if(done || !canStart) goLearnSection(idx); else startLesson(idx, tableKind ? 'intermediate' : 'beginner'); });
       host.appendChild(b);
     });
   }
@@ -3674,13 +3712,14 @@
     var ios = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
     function setHidden(v){ Array.prototype.forEach.call(btns, function(b){ b.classList.toggle('hidden', v); }); }
-    if(!standalone) setHidden(false);
+    setHidden(false);
     window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); dp = e; });
-    window.addEventListener('appinstalled', function(){ dp = null; setHidden(true); try{ track('app-installed'); }catch(_){} });
+    window.addEventListener('appinstalled', function(){ dp = null; try{ track('app-installed'); }catch(_){} });
     Array.prototype.forEach.call(btns, function(btn){
       btn.addEventListener('click', function(){
         try{ track('install-click'); }catch(_){}
-        if(dp){ var p = dp; p.prompt(); if(p.userChoice) p.userChoice.then(function(){ dp = null; setHidden(true); }); return; }
+        if(standalone){ openPlayModal('<h3 style="margin:0 0 6px;">' + t('install.doneTitle') + '</h3><p>' + t('install.doneText') + '</p>'); return; }
+        if(dp){ var p = dp; p.prompt(); if(p.userChoice) p.userChoice.then(function(){ dp = null; }); return; }
         var android = /android/i.test(ua);
         var txt = ios ? t('install.iosText') : (android ? t('install.andText') : t('install.deskText'));
         openPlayModal('<h3 style="margin:0 0 6px;">' + t('install.iosTitle') + '</h3><div class="phone-mock" aria-hidden="true"><svg viewBox="0 0 160 210" width="124" height="162"><rect x="6" y="4" width="148" height="202" rx="22" fill="#0B0D17" stroke="#3a3f55" stroke-width="4"/><rect x="58" y="12" width="44" height="7" rx="3.5" fill="#1b1f33"/><g fill="#1b1f33"><rect x="22" y="40" width="26" height="26" rx="7"/><rect x="67" y="40" width="26" height="26" rx="7"/><rect x="112" y="40" width="26" height="26" rx="7"/><rect x="22" y="84" width="26" height="26" rx="7"/><rect x="112" y="84" width="26" height="26" rx="7"/><rect x="22" y="128" width="26" height="26" rx="7"/><rect x="67" y="128" width="26" height="26" rx="7"/></g><defs><linearGradient id="phg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2250"/><stop offset="1" stop-color="#4c2f8f"/></linearGradient></defs><rect x="67" y="84" width="26" height="26" rx="7" fill="url(#phg)" stroke="#C4B5FD" stroke-width="1.5"/><rect x="73" y="98" width="4" height="7" rx="1" fill="#34C28F"/><rect x="78" y="94" width="4" height="11" rx="1" fill="#34C28F"/><rect x="83" y="89" width="4" height="16" rx="1" fill="#A78BFA"/><text x="80" y="124" text-anchor="middle" font-size="7" fill="#C4B5FD" font-family="IBM Plex Sans,sans-serif">StockFound</text><rect x="22" y="176" width="116" height="20" rx="10" fill="#1b1f33"/></svg></div><p>' + txt + '</p><p>' + t('install.hint') + '</p>');
@@ -3935,14 +3974,14 @@
           tierRow.appendChild(btn);
         });
         body.appendChild(tierRow);
-        if(playUnlocked() && !guideUnlocked() && GUIDE_NEED.indexOf(i) !== -1 && !prog.intermediateDone){
+        if(visualUnlocked() && !guideUnlocked() && GUIDE_NEED.indexOf(i) !== -1 && !prog.intermediateDone){
           var gh = document.createElement('p');
           gh.className = 'learn-unlock-hint';
           gh.innerHTML = lockSVG() + '<span></span>';
           gh.querySelector('span').textContent = t('lock.hint', { n:guideDoneCount(), total:GUIDE_NEED.length });
           body.appendChild(gh);
         }
-        var lk0 = LEARN_LINKS[i], lk = (lk0 && playUnlocked() && (lk0[0] === 'play' || guideUnlocked())) ? lk0 : null;
+        var lk0 = LEARN_LINKS[i], lk = (lk0 && playUnlocked() && (lk0[0] === 'play' || (lk0[0] === 'guidebig' ? guideUnlocked() : visualUnlocked()))) ? lk0 : null;
         if(lk){
           var lb = document.createElement('button');
           lb.type = 'button'; lb.className = 'play-link learn-link';
@@ -3974,7 +4013,7 @@
         '<div class="learn-next-body hidden">' +
         '<button type="button" class="learn-next-row" data-go="playdata"><span class="lnr-icon"></span><span class="lnr-text"><b></b><small></small></span><span class="lnr-arrow">&#8250;</span></button>' +
         '<button type="button" class="learn-next-row" data-go="guide"><span class="lnr-icon"></span><span class="lnr-text"><b></b><small></small></span><span class="lnr-arrow">&#8250;</span></button></div>';
-      var gOpenCard = guideUnlocked();
+      var gOpenCard = visualUnlocked();
       nx.querySelector('.learn-card-title').textContent = t(gOpenCard ? 'learn.next.title' : 'learn.next.titlePlay');
       nx.querySelector('.learn-card-status').textContent = gOpenCard ? t('learn.next.sub') : t('lock.cardSub', { n:guideDoneCount(), total:GUIDE_NEED.length });
       var nhead = nx.querySelector('.learn-head'), nbody = nx.querySelector('.learn-next-body');
@@ -3990,7 +4029,7 @@
       rows[1].querySelector('b').textContent = t('nav.guide'); rows[1].querySelector('small').textContent = gOpenCard ? t('learn.next.guide') : t('lock.rowSub');
       if(!gOpenCard){ rows[1].classList.add('is-locked'); rows[1].querySelector('.lnr-icon').innerHTML = lockSVG(); }
       rows[0].addEventListener('click', function(){ navigateTo('playdata'); });
-      rows[1].addEventListener('click', function(){ if(guideUnlocked()) navigateTo('guide'); else showGuideLock(); });
+      rows[1].addEventListener('click', function(){ if(visualUnlocked()) navigateTo('guide'); else showGuideLock('guide'); });
       list.appendChild(nx);
     }
     learnForceOpen = -1;
@@ -4687,7 +4726,7 @@
 
   (function(){
     var on = function(id, fn){ var el = document.getElementById(id); if(el) el.addEventListener('click', fn); };
-    on('guide-tab-table', function(){ pendingInsView = 'table'; navigateTo('insights'); });
+    on('guide-tab-table', function(){ if(!guideUnlocked()){ showGuideLock('table'); return; } pendingInsView = 'table'; navigateTo('insights'); });
     on('guide-tab-big', function(){ pendingInsView = 'big'; navigateTo('insights'); });
     on('ins-tab-table', function(){ setInsView('table'); });
     on('ins-tab-big', function(){ setInsView('big'); });
@@ -4975,7 +5014,7 @@
   function goLearnSection(idx){ learnToggled = {}; learnForceOpen = idx; navigateTo('learn'); }
   var GUIDE_LEARN = [2, 1, 2, 1];
   function updateNudges(){
-    var ns = nextLearnStep(), gs = (playUnlocked() && !guideUnlocked()) ? nextGuideStep() : null;
+    var ns = nextLearnStep(), gs = (visualUnlocked() && !guideUnlocked()) ? nextGuideStep() : null;
     ['play-nudge','guide-nudge'].forEach(function(id){
       var b = document.getElementById(id); if(!b) return;
       if(gs !== null){
@@ -5031,19 +5070,19 @@
     var box = document.getElementById('pc-unlocks');
     if(box){
       box.innerHTML = '';
-      var pOpen = playUnlocked(), gOpen = guideUnlocked();
+      var pOpen = playUnlocked(), gOpen = visualUnlocked(), tOpen = guideUnlocked();
       ['play','guide'].forEach(function(k){
         var open = k === 'play' ? pOpen : gOpen;
         var c = document.createElement('span');
         c.className = 'pchip' + (open ? ' on' : '');
         c.innerHTML = (open ? '\u2713' : lockSVG()) + '<span></span>';
-        c.querySelector('span').textContent = t('nav.' + k) + ((k === 'guide' && pOpen && !gOpen) ? ' ' + guideDoneCount() + '/' + GUIDE_NEED.length : '');
+        c.querySelector('span').textContent = t('nav.' + k) + ((k === 'guide' && pOpen && !gOpen) ? ' ' + beginnerDoneCount() + '/' + SECTIONS.length : '');
         box.appendChild(c);
       });
-      if(!gOpen){
+      if(!tOpen){
         var hint = document.createElement('span');
         hint.className = 'pbar-n'; hint.style.cssText = 'flex:1 1 100%;text-align:left;font-family:inherit;';
-        hint.textContent = pOpen ? t('progress.unlockGuide', { n:guideDoneCount(), total:GUIDE_NEED.length }) : t('progress.unlockHint');
+        hint.textContent = !pOpen ? t('progress.unlockHint') : (!gOpen ? t('progress.unlockVisual', { n:beginnerDoneCount(), total:SECTIONS.length }) : t('progress.unlockGuide', { n:guideDoneCount(), total:GUIDE_NEED.length }));
         box.appendChild(hint);
       }
     }
@@ -5083,7 +5122,7 @@
     ['play','guide'].forEach(function(k){ var old = document.getElementById('tab-intro-' + k); if(old && k !== key) old.parentNode.removeChild(old); });
     if(!key) return;
     if(!state.introSeen) state.introSeen = {};
-    var ok = key === 'play' ? playUnlocked() : guideUnlocked();
+    var ok = key === 'play' ? playUnlocked() : visualUnlocked();
     var el = document.getElementById('tab-intro-' + key);
     if(!ok || state.introSeen[key]){ if(el) el.parentNode.removeChild(el); return; }
     if(el) return;
@@ -5116,7 +5155,8 @@
   function navigateTo(target){
     if(target === 'home') target = 'learn';
     if(target === 'playdata' && !playUnlocked()) target = 'learn';
-    if((target === 'guide' || target === 'insights') && !guideUnlocked()) target = 'learn';
+    if(target === 'guide' && !visualUnlocked()) target = 'learn';
+    if(target === 'insights' && !guideUnlocked()) target = visualUnlocked() ? 'guide' : 'learn';
     applyNavLock();
     currentScreenTarget = target;
     if(target !== 'summary') stopSpeaking();
@@ -5186,7 +5226,7 @@
 
     var navTarget = (target === 'quiz' || target === 'summary') ? 'learn' : (target === 'insights' ? 'guide' : target);
     showTabIntro(navTarget);
-    if((navTarget === 'playdata' && playUnlocked()) || (navTarget === 'guide' && guideUnlocked())){
+    if((navTarget === 'playdata' && playUnlocked()) || (navTarget === 'guide' && visualUnlocked())){
       if(!state.navSeen) state.navSeen = {};
       var seenKey = navTarget === 'playdata' ? 'play' : 'guide';
       if(!state.navSeen[seenKey]){ state.navSeen[seenKey] = true; saveState(); applyNavLock(); }
@@ -5311,7 +5351,7 @@
 
   [els.navGoals, els.navLearn, els.navPlay, els.navGuide].forEach(function(btn){
     btn.addEventListener('click', function(){
-      if(btn === els.navGuide && playUnlocked() && !guideUnlocked()){ showGuideLock(); return; }
+      if(btn === els.navGuide && playUnlocked() && !visualUnlocked()){ showGuideLock('guide'); return; }
       navigateTo(btn.dataset.target);
     });
   });
@@ -5486,6 +5526,7 @@
 
     var wasAllBeginnerDoneBefore = isAllBeginnerDone();
     var wasGuideOpenBefore = guideUnlocked();
+    var wasPlayOpenBefore = playUnlocked();
 
     var prog = getProgress(session.unitIndex);
     if(session.level === 'beginner'){
@@ -5502,6 +5543,7 @@
     var isAllBeginnerDoneNow = isAllBeginnerDone();
     var justCompletedAllBeginner = isAllBeginnerDoneNow && !wasAllBeginnerDoneBefore;
     var justGuide = guideUnlocked() && !wasGuideOpenBefore;
+    var justPlay = playUnlocked() && !wasPlayOpenBefore;
 
     saveState();
     updateTopbar();
@@ -5519,7 +5561,9 @@
     els.sumXp.textContent = '+' + earnedScore;
     els.sumStreak.textContent = state.streak + 'd';
     try{
-      if(levelAllDone(session.level)) awardBadge('lvl-' + session.level, 900);
+      if(justPlay) awardBadge('unlock-play', 900);
+      if(justGuide) awardBadge('unlock-table', 900);
+      if(levelAllDone(session.level)) awardBadge('lvl-' + session.level, 1400);
       if(state.streak >= 7) awardBadge('streak7', 900);
     }catch(e){}
     lastShare = { title:sectionTitle(session.unitIndex), level:session.level, correct:correctCount, total:total, xp:earnedScore, streak:state.streak, answers:session.answers.slice() };
@@ -5527,6 +5571,9 @@
     var isGettingStarted = session.unitIndex === 5 && session.level === 'beginner';
     if(justGuide){
       els.congratsBanner.textContent = t('summary.congratsGuide');
+      els.congratsBanner.classList.add('show');
+    } else if(justPlay && !justCompletedAllBeginner){
+      els.congratsBanner.textContent = t('summary.congratsPlay');
       els.congratsBanner.classList.add('show');
     } else if(justCompletedAllBeginner){
       els.congratsBanner.textContent = t('summary.congratsAll');
@@ -5567,6 +5614,8 @@
     { id:'lvl-beginner', en:['Beginner complete','You finished all Beginner quizzes.'], nl:['Beginner voltooid','Je hebt alle Beginner-quizzen afgerond.'] },
     { id:'lvl-intermediate', en:['Intermediate complete','You finished all Intermediate quizzes.'], nl:['Intermediate voltooid','Je hebt alle Intermediate-quizzen afgerond.'] },
     { id:'lvl-advanced', en:['Advanced complete','You finished all Advanced quizzes.'], nl:['Advanced voltooid','Je hebt alle Advanced-quizzen afgerond.'] },
+    { id:'unlock-play', en:['Play unlocked','You finished the first three Beginner quizzes.'], nl:['Oefenen ontgrendeld','Je hebt de eerste drie Beginner-quizzen afgerond.'] },
+    { id:'unlock-table', en:['All stocks table unlocked','You finished the first three Intermediate quizzes.'], nl:['Alle aandelen-tabel ontgrendeld','Je hebt de eerste drie Intermediate-quizzen afgerond.'] },
     { id:'first-fav', en:['Favorite selection','You saved your first stock with the star.'], nl:['Favorietenselectie','Je hebt je eerste aandeel met de ster bewaard.'] },
     { id:'play-tweak', en:['Play explorer','Great that you are playing with the data!'], nl:['Play-ontdekker','Mooi dat je met de data speelt!'] },
     { id:'streak7', en:['7 days in a row','You learned 7 days in a row.'], nl:['7 dagen op rij','Je hebt 7 dagen op rij geleerd.'] }
